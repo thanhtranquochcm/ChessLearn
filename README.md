@@ -1,10 +1,12 @@
 # Tempo
 
-Run npm ci and npm run dev with Node 22 or newer. Open http://localhost:3000. Guest practice is available without credentials. Click or drag pieces, or type coordinates such as e2e4 or a7a8n and press Enter. The board starts with the side to move facing you in puzzles.
+On Windows, download Tempo Chess from the [GitHub Releases page](https://github.com/thanhtranquochcm/ChessLearn/releases/latest) to use it as a desktop app. It opens in its own window and includes the app server and chess assets; you do not need to start a server or open localhost.
+
+For source development, run `npm ci` and `npm run dev` with Node 22 or newer, then open http://localhost:3000. Guest practice is available without credentials. Click or drag pieces, or type coordinates such as e2e4 or a7a8n and press Enter. The board starts with the side to move facing you in puzzles.
 
 ## Windows desktop app
 
-Install `release/Tempo Chess Setup 1.0.0.exe` to add Tempo Chess to the desktop and Start menu. The installer includes Chromium, the local app server, lessons, puzzles, and Stockfish, so users do not need Node.js or a running website. Play offers Beginner, Intermediate, and Advanced opponents; the choice is saved on the device. Guest practice works offline. Account sign-in and saved learner records require an internet connection and a build configured with the Supabase public settings described below. Guest progress and unfinished games are temporary, just as on the website.
+Download and run `Tempo Chess Setup 1.0.0.exe` from the [GitHub Releases page](https://github.com/thanhtranquochcm/ChessLearn/releases/latest) to add Tempo Chess to the desktop and Start menu. The installer includes Chromium, the local app server, lessons, puzzles, and Stockfish, so users do not need Node.js or a running website. Play offers Beginner, Intermediate, and Advanced opponents; the choice is saved on the device. Guest practice works offline. Account sign-in and saved learner records require an internet connection and a build configured with the Supabase public settings described below. Guest progress and unfinished games are temporary, just as on the website.
 
 From source, use Node 22 or newer and run:
 
