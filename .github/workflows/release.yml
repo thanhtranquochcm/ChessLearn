@@ -1,0 +1,108 @@
+name: Windows Release
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release version without the v prefix, for example 1.0.0"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+env:
+  NEXT_TELEMETRY_DISABLED: "1"
+
+jobs:
+  release:
+    name: Build Windows installer
+    runs-on: windows-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.x
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Resolve release version
+        id: version
+        shell: pwsh
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          REF_NAME: ${{ github.ref_name }}
+          INPUT_VERSION: ${{ inputs.version }}
+        run: |
+          if ($env:EVENT_NAME -eq "workflow_dispatch") {
+            $version = $env:INPUT_VERSION
+          } else {
+            $version = $env:REF_NAME
+            if ($version.StartsWith("v")) {
+              $version = $version.Substring(1)
+            }
+          }
+
+          if ($version -notmatch '^\d+\.\d+\.\d+$') {
+            throw "Release version must use the form X.Y.Z. Received: $version"
+          }
+
+          "version=$version" >> $env:GITHUB_OUTPUT
+          "VERSION=$version" >> $env:GITHUB_ENV
+
+      - name: Set desktop package version
+        shell: pwsh
+        run: |
+          $path = "desktop/package.json"
+          $package = Get-Content $path -Raw | ConvertFrom-Json
+          $package.version = $env:VERSION
+          $package | ConvertTo-Json -Depth 20 | Set-Content -Path $path -Encoding utf8
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Build production app
+        run: npm run build
+
+      - name: Build Windows installer
+        run: npm run desktop:pack
+
+      - name: Create installer checksum
+        shell: pwsh
+        run: |
+          $installers = @(Get-ChildItem -Path release -File -Filter *.exe)
+          if ($installers.Count -eq 0) {
+            throw "No Windows installer was produced in the release directory."
+          }
+
+          $checksums = foreach ($installer in $installers) {
+            $hash = (Get-FileHash -Path $installer.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+            "$hash  $($installer.Name)"
+          }
+          $checksums | Set-Content -Path release/SHA256SUMS.txt -Encoding utf8
+
+      - name: Publish GitHub Release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET_REF: ${{ github.sha }}
+        run: |
+          $tag = "v$env:VERSION"
+          $assets = @(Get-ChildItem -Path release -File |
+            Where-Object { $_.Extension -in @('.exe', '.blockmap', '.yml', '.txt') } |
+            ForEach-Object { $_.FullName })
+          gh release create $tag @assets --target $env:TARGET_REF --title "Tempo Chess $tag" --generate-notes
