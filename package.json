@@ -7,7 +7,7 @@
     "build": "next build --webpack",
     "desktop:prepare": "npm run build && node scripts/prepare-desktop.mjs",
     "desktop": "npm run desktop:prepare && electron desktop",
-    "desktop:pack": "npm run desktop:prepare && electron-builder --win nsis",
+    "desktop:pack": "npm run desktop:prepare && electron-builder --win nsis --publish never",
     "start": "next start",
     "test": "tsx --test tests/*.test.ts",
     "import:puzzles": "tsx scripts/import-puzzles.mts",
