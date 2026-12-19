@@ -1,0 +1,253 @@
+{
+  "id": "qg-accepted",
+  "openingId": "queens-gambit",
+  "name": "Queen's Gambit Accepted",
+  "nameVi": "Chấp nhận Gambit Hậu",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "queens-gambit:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "queens-gambit:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "queens-gambit",
+      "lineId": "qg-accepted",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "d2d4",
+      "expectedByLine": {
+        "qg-accepted": "d2d4"
+      },
+      "nextNodeId": "queens-gambit:rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "e2e4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "e4 là nước mở đầu hoàn toàn tốt; nó chỉ dẫn đến khai cuộc khác."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Đi tốt biên trước khi tranh trung tâm nhường không gian cho Đen."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "d2d4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+          "uci": "d7d5",
+          "weight": 1,
+          "lineId": "qg-accepted",
+          "nextNodeId": "queens-gambit:rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d4: Use the pawn to contest or reinforce central squares. The Queen's Gambit Accepted line shows one way to carry out this plan.",
+        "vi": "Nước d4: Chiếm trung tâm bằng tốt d. Chấp nhận Gambit Hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d2",
+          "to": "d4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d2",
+        "d4"
+      ]
+    },
+    {
+      "id": "queens-gambit:rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "openingId": "queens-gambit",
+      "lineId": "qg-accepted",
+      "fenKey": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "c2c4",
+      "expectedByLine": {
+        "qg-accepted": "c2c4"
+      },
+      "nextNodeId": "queens-gambit:rnbqkbnr/ppp1pppp/8/8/2pP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c2c4",
+          "fenKey": "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+          "uci": "d5c4",
+          "weight": 1,
+          "lineId": "qg-accepted",
+          "nextNodeId": "queens-gambit:rnbqkbnr/ppp1pppp/8/8/2pP4/8/PP2PPPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "c4: Use the pawn to contest or reinforce central squares. The Queen's Gambit Accepted line shows one way to carry out this plan.",
+        "vi": "Nước c4: Thách thức trung tâm bằng tốt c. Chấp nhận Gambit Hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c2",
+          "to": "c4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c2",
+        "c4"
+      ]
+    },
+    {
+      "id": "queens-gambit:rnbqkbnr/ppp1pppp/8/8/2pP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "openingId": "queens-gambit",
+      "lineId": "qg-accepted",
+      "fenKey": "rnbqkbnr/ppp1pppp/8/8/2pP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "e2e3",
+      "expectedByLine": {
+        "qg-accepted": "e2e3"
+      },
+      "nextNodeId": "queens-gambit:rnbqkb1r/ppp1pppp/5n2/8/2pP4/4P3/PP3PPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e2e3",
+          "fenKey": "rnbqkbnr/ppp1pppp/8/8/2pP4/4P3/PP3PPP/RNBQKBNR b KQkq -",
+          "uci": "g8f6",
+          "weight": 1,
+          "lineId": "qg-accepted",
+          "nextNodeId": "queens-gambit:rnbqkb1r/ppp1pppp/5n2/8/2pP4/4P3/PP3PPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e3: Use the pawn to contest or reinforce central squares. The Queen's Gambit Accepted line shows one way to carry out this plan.",
+        "vi": "Nước e3: Phát triển mã và hỗ trợ ô d5. Chấp nhận Gambit Hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e2",
+          "to": "e3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "queens-gambit:rnbqkb1r/ppp1pppp/5n2/8/2pP4/4P3/PP3PPP/RNBQKBNR w KQkq -",
+      "openingId": "queens-gambit",
+      "lineId": "qg-accepted",
+      "fenKey": "rnbqkb1r/ppp1pppp/5n2/8/2pP4/4P3/PP3PPP/RNBQKBNR w KQkq -",
+      "expectedUci": "f1c4",
+      "expectedByLine": {
+        "qg-accepted": "f1c4"
+      },
+      "nextNodeId": "queens-gambit:rnbqkb1r/ppp2ppp/4pn2/8/2BP4/4P3/PP3PPP/RNBQK1NR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f1c4",
+          "fenKey": "rnbqkb1r/ppp1pppp/5n2/8/2BP4/4P3/PP3PPP/RNBQK1NR b KQkq -",
+          "uci": "e7e6",
+          "weight": 1,
+          "lineId": "qg-accepted",
+          "nextNodeId": "queens-gambit:rnbqkb1r/ppp2ppp/4pn2/8/2BP4/4P3/PP3PPP/RNBQK1NR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bxc4: Develop the bishop onto an active diagonal. The Queen's Gambit Accepted line shows one way to carry out this plan.",
+        "vi": "Nước Bxc4: Phát triển tượng để ghim hoặc gây sức ép lên mã. Chấp nhận Gambit Hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f1",
+          "to": "c4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f1",
+        "c4"
+      ]
+    },
+    {
+      "id": "queens-gambit:rnbqkb1r/ppp2ppp/4pn2/8/2BP4/4P3/PP3PPP/RNBQK1NR w KQkq -",
+      "openingId": "queens-gambit",
+      "lineId": "qg-accepted",
+      "fenKey": "rnbqkb1r/ppp2ppp/4pn2/8/2BP4/4P3/PP3PPP/RNBQK1NR w KQkq -",
+      "expectedUci": "g1f3",
+      "expectedByLine": {
+        "qg-accepted": "g1f3"
+      },
+      "nextNodeId": "queens-gambit:rnbqkb1r/pp3ppp/4pn2/2p5/2BP4/4PN2/PP3PPP/RNBQK2R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g1f3",
+          "fenKey": "rnbqkb1r/ppp2ppp/4pn2/8/2BP4/4PN2/PP3PPP/RNBQK2R b KQkq -",
+          "uci": "c7c5",
+          "weight": 1,
+          "lineId": "qg-accepted",
+          "nextNodeId": "queens-gambit:rnbqkb1r/pp3ppp/4pn2/2p5/2BP4/4PN2/PP3PPP/RNBQK2R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf3: Develop the knight toward the center and increase its influence. The Queen's Gambit Accepted line shows one way to carry out this plan.",
+        "vi": "Nước Nf3: Củng cố trung tâm và mở đường nhập thành. Chấp nhận Gambit Hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g1",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g1",
+        "f3"
+      ]
+    },
+    {
+      "id": "queens-gambit:rnbqkb1r/pp3ppp/4pn2/2p5/2BP4/4PN2/PP3PPP/RNBQK2R w KQkq -",
+      "openingId": "queens-gambit",
+      "lineId": "qg-accepted",
+      "fenKey": "rnbqkb1r/pp3ppp/4pn2/2p5/2BP4/4PN2/PP3PPP/RNBQK2R w KQkq -",
+      "expectedUci": "e1g1",
+      "expectedByLine": {
+        "qg-accepted": "e1g1"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e1g1",
+          "fenKey": "rnbqkb1r/pp3ppp/4pn2/2p5/2BP4/4PN2/PP3PPP/RNBQ1RK1 b kq -",
+          "uci": "b8c6",
+          "weight": 1,
+          "lineId": "qg-accepted"
+        }
+      ],
+      "explanation": {
+        "en": "O-O: O-O secures the king and connects the rooks.",
+        "vi": "Nước O-O: Hoàn tất phát triển quân nhẹ. Chấp nhận Gambit Hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e1",
+          "to": "g1",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e1",
+        "g1"
+      ]
+    }
+  ]
+}

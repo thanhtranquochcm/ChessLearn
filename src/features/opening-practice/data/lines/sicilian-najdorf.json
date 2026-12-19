@@ -1,0 +1,245 @@
+{
+  "id": "sicilian-najdorf",
+  "openingId": "sicilian-defense",
+  "name": "Najdorf",
+  "nameVi": "Najdorf",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+  "rootNodeId": "sicilian-defense:rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+  "nodes": [
+    {
+      "id": "sicilian-defense:rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "openingId": "sicilian-defense",
+      "lineId": "sicilian-najdorf",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "expectedUci": "c7c5",
+      "expectedByLine": {
+        "sicilian-najdorf": "c7c5"
+      },
+      "nextNodeId": "sicilian-defense:rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "e7e5",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "...e5 là lựa chọn hợp lệ, nhưng tạo cấu trúc mở khác với Sicilian."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a7a6",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "...a6 chưa tranh trung tâm. Hãy phản công ngay bằng tốt c."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "c7c5",
+          "fenKey": "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+          "uci": "g1f3",
+          "weight": 1,
+          "lineId": "sicilian-najdorf",
+          "nextNodeId": "sicilian-defense:rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "c5: Use the pawn to contest or reinforce central squares. The Najdorf line shows one way to carry out this plan.",
+        "vi": "Nước c5: Phản công trung tâm từ cánh hậu. Najdorf là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c7",
+          "to": "c5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c7",
+        "c5"
+      ]
+    },
+    {
+      "id": "sicilian-defense:rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -",
+      "openingId": "sicilian-defense",
+      "lineId": "sicilian-najdorf",
+      "fenKey": "rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -",
+      "expectedUci": "d7d6",
+      "expectedByLine": {
+        "sicilian-najdorf": "d7d6"
+      },
+      "nextNodeId": "sicilian-defense:rnbqkbnr/pp2pppp/3p4/2p5/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d7d6",
+          "fenKey": "rnbqkbnr/pp2pppp/3p4/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+          "uci": "d2d4",
+          "weight": 1,
+          "lineId": "sicilian-najdorf",
+          "nextNodeId": "sicilian-defense:rnbqkbnr/pp2pppp/3p4/2p5/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d6: Use the pawn to contest or reinforce central squares. The Najdorf line shows one way to carry out this plan.",
+        "vi": "Nước d6: Phát triển mã và tăng sức ép lên d4. Najdorf là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d7",
+          "to": "d6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d7",
+        "d6"
+      ]
+    },
+    {
+      "id": "sicilian-defense:rnbqkbnr/pp2pppp/3p4/2p5/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "openingId": "sicilian-defense",
+      "lineId": "sicilian-najdorf",
+      "fenKey": "rnbqkbnr/pp2pppp/3p4/2p5/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "expectedUci": "c5d4",
+      "expectedByLine": {
+        "sicilian-najdorf": "c5d4"
+      },
+      "nextNodeId": "sicilian-defense:rnbqkbnr/pp2pppp/3p4/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c5d4",
+          "fenKey": "rnbqkbnr/pp2pppp/3p4/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+          "uci": "f3d4",
+          "weight": 1,
+          "lineId": "sicilian-najdorf",
+          "nextNodeId": "sicilian-defense:rnbqkbnr/pp2pppp/3p4/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "cxd4: Use the pawn to contest or reinforce central squares. The Najdorf line shows one way to carry out this plan.",
+        "vi": "Nước cxd4: Chuẩn bị đổi tốt trung tâm vào thời điểm thuận lợi. Najdorf là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c5",
+          "to": "d4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c5",
+        "d4"
+      ]
+    },
+    {
+      "id": "sicilian-defense:rnbqkbnr/pp2pppp/3p4/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq -",
+      "openingId": "sicilian-defense",
+      "lineId": "sicilian-najdorf",
+      "fenKey": "rnbqkbnr/pp2pppp/3p4/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq -",
+      "expectedUci": "g8f6",
+      "expectedByLine": {
+        "sicilian-najdorf": "g8f6"
+      },
+      "nextNodeId": "sicilian-defense:rnbqkb1r/pp2pppp/3p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g8f6",
+          "fenKey": "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq -",
+          "uci": "b1c3",
+          "weight": 1,
+          "lineId": "sicilian-najdorf",
+          "nextNodeId": "sicilian-defense:rnbqkb1r/pp2pppp/3p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf6: Develop the knight toward the center and increase its influence. The Najdorf line shows one way to carry out this plan.",
+        "vi": "Nước Nf6: Phát triển mã đến ô trung tâm mạnh. Najdorf là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g8",
+          "to": "f6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g8",
+        "f6"
+      ]
+    },
+    {
+      "id": "sicilian-defense:rnbqkb1r/pp2pppp/3p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq -",
+      "openingId": "sicilian-defense",
+      "lineId": "sicilian-najdorf",
+      "fenKey": "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq -",
+      "expectedUci": "a7a6",
+      "expectedByLine": {
+        "sicilian-najdorf": "a7a6"
+      },
+      "nextNodeId": "sicilian-defense:rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "a7a6",
+          "fenKey": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq -",
+          "uci": "c1e3",
+          "weight": 1,
+          "lineId": "sicilian-najdorf",
+          "nextNodeId": "sicilian-defense:rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "a6: Use the pawn to contest or reinforce central squares. The Najdorf line shows one way to carry out this plan.",
+        "vi": "Nước a6: Củng cố cánh hậu hoặc chuẩn bị đẩy ...e5. Najdorf là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "a7",
+          "to": "a6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "a7",
+        "a6"
+      ]
+    },
+    {
+      "id": "sicilian-defense:rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b KQkq -",
+      "openingId": "sicilian-defense",
+      "lineId": "sicilian-najdorf",
+      "fenKey": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b KQkq -",
+      "expectedUci": "e7e5",
+      "expectedByLine": {
+        "sicilian-najdorf": "e7e5"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [],
+      "explanation": {
+        "en": "e5: Use the pawn to contest or reinforce central squares. The Najdorf line shows one way to carry out this plan.",
+        "vi": "Nước e5: Mở trung tâm khi quân đã sẵn sàng. Najdorf là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e7",
+          "to": "e5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e7",
+        "e5"
+      ]
+    }
+  ]
+}

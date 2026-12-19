@@ -1,0 +1,253 @@
+{
+  "id": "london-classical",
+  "openingId": "london-system",
+  "name": "Classical Setup",
+  "nameVi": "Biến cổ điển",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "london-system:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "london-system:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-classical",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "d2d4",
+      "expectedByLine": {
+        "london-classical": "d2d4"
+      },
+      "nextNodeId": "london-system:rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "e2e4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "e4 cũng là cách chiếm trung tâm, nhưng không tạo thành hệ thống London."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Đi tốt biên trước khi phát triển làm mất nhịp quan trọng của khai cuộc."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "d2d4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+          "uci": "d7d5",
+          "weight": 1,
+          "lineId": "london-classical",
+          "nextNodeId": "london-system:rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d4: Use the pawn to contest or reinforce central squares. The Classical Setup line shows one way to carry out this plan.",
+        "vi": "Nước d4: Chiếm trung tâm bằng tốt d. Biến cổ điển là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d2",
+          "to": "d4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d2",
+        "d4"
+      ]
+    },
+    {
+      "id": "london-system:rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-classical",
+      "fenKey": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "c1f4",
+      "expectedByLine": {
+        "london-classical": "c1f4"
+      },
+      "nextNodeId": "london-system:rnbqkb1r/ppp1pppp/5n2/3p4/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c1f4",
+          "fenKey": "rnbqkbnr/ppp1pppp/8/3p4/3P1B2/8/PPP1PPPP/RN1QKBNR b KQkq -",
+          "uci": "g8f6",
+          "weight": 1,
+          "lineId": "london-classical",
+          "nextNodeId": "london-system:rnbqkb1r/ppp1pppp/5n2/3p4/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bf4: Develop the bishop onto an active diagonal. The Classical Setup line shows one way to carry out this plan.",
+        "vi": "Nước Bf4: Đưa tượng c1 ra ngoài chuỗi tốt. Biến cổ điển là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c1",
+          "to": "f4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c1",
+        "f4"
+      ]
+    },
+    {
+      "id": "london-system:rnbqkb1r/ppp1pppp/5n2/3p4/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-classical",
+      "fenKey": "rnbqkb1r/ppp1pppp/5n2/3p4/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq -",
+      "expectedUci": "e2e3",
+      "expectedByLine": {
+        "london-classical": "e2e3"
+      },
+      "nextNodeId": "london-system:rnbqkb1r/ppp2ppp/4pn2/3p4/3P1B2/4P3/PPP2PPP/RN1QKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e2e3",
+          "fenKey": "rnbqkb1r/ppp1pppp/5n2/3p4/3P1B2/4P3/PPP2PPP/RN1QKBNR b KQkq -",
+          "uci": "e7e6",
+          "weight": 1,
+          "lineId": "london-classical",
+          "nextNodeId": "london-system:rnbqkb1r/ppp2ppp/4pn2/3p4/3P1B2/4P3/PPP2PPP/RN1QKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e3: Use the pawn to contest or reinforce central squares. The Classical Setup line shows one way to carry out this plan.",
+        "vi": "Nước e3: Củng cố trung tâm và mở đường cho tượng f1. Biến cổ điển là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e2",
+          "to": "e3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "london-system:rnbqkb1r/ppp2ppp/4pn2/3p4/3P1B2/4P3/PPP2PPP/RN1QKBNR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-classical",
+      "fenKey": "rnbqkb1r/ppp2ppp/4pn2/3p4/3P1B2/4P3/PPP2PPP/RN1QKBNR w KQkq -",
+      "expectedUci": "f1d3",
+      "expectedByLine": {
+        "london-classical": "f1d3"
+      },
+      "nextNodeId": "london-system:rnbqkb1r/pp3ppp/4pn2/2pp4/3P1B2/3BP3/PPP2PPP/RN1QK1NR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f1d3",
+          "fenKey": "rnbqkb1r/ppp2ppp/4pn2/3p4/3P1B2/3BP3/PPP2PPP/RN1QK1NR b KQkq -",
+          "uci": "c7c5",
+          "weight": 1,
+          "lineId": "london-classical",
+          "nextNodeId": "london-system:rnbqkb1r/pp3ppp/4pn2/2pp4/3P1B2/3BP3/PPP2PPP/RN1QK1NR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bd3: Develop the bishop onto an active diagonal. The Classical Setup line shows one way to carry out this plan.",
+        "vi": "Nước Bd3: Xây dựng cấu trúc tốt hỗ trợ tượng f4. Biến cổ điển là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f1",
+          "to": "d3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f1",
+        "d3"
+      ]
+    },
+    {
+      "id": "london-system:rnbqkb1r/pp3ppp/4pn2/2pp4/3P1B2/3BP3/PPP2PPP/RN1QK1NR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-classical",
+      "fenKey": "rnbqkb1r/pp3ppp/4pn2/2pp4/3P1B2/3BP3/PPP2PPP/RN1QK1NR w KQkq -",
+      "expectedUci": "c2c3",
+      "expectedByLine": {
+        "london-classical": "c2c3"
+      },
+      "nextNodeId": "london-system:r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P1B2/2PBP3/PP3PPP/RN1QK1NR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c2c3",
+          "fenKey": "rnbqkb1r/pp3ppp/4pn2/2pp4/3P1B2/2PBP3/PP3PPP/RN1QK1NR b KQkq -",
+          "uci": "b8c6",
+          "weight": 1,
+          "lineId": "london-classical",
+          "nextNodeId": "london-system:r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P1B2/2PBP3/PP3PPP/RN1QK1NR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "c3: Use the pawn to contest or reinforce central squares. The Classical Setup line shows one way to carry out this plan.",
+        "vi": "Nước c3: Đưa mã đến ô phát triển tự nhiên. Biến cổ điển là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c2",
+          "to": "c3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "london-system:r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P1B2/2PBP3/PP3PPP/RN1QK1NR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-classical",
+      "fenKey": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P1B2/2PBP3/PP3PPP/RN1QK1NR w KQkq -",
+      "expectedUci": "b1d2",
+      "expectedByLine": {
+        "london-classical": "b1d2"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b1d2",
+          "fenKey": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P1B2/2PBP3/PP1N1PPP/R2QK1NR b KQkq -",
+          "uci": "f8d6",
+          "weight": 1,
+          "lineId": "london-classical"
+        }
+      ],
+      "explanation": {
+        "en": "Nd2: Develop the knight toward the center and increase its influence. The Classical Setup line shows one way to carry out this plan.",
+        "vi": "Nước Nd2: Tiếp tục hoàn thiện thế trận trước khi mở trung tâm. Biến cổ điển là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b1",
+          "to": "d2",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b1",
+        "d2"
+      ]
+    }
+  ]
+}

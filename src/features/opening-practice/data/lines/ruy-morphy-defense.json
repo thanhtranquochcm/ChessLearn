@@ -1,0 +1,253 @@
+{
+  "id": "ruy-morphy-defense",
+  "openingId": "ruy-lopez",
+  "name": "Morphy Defense",
+  "nameVi": "Phòng thủ Morphy",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "ruy-lopez:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "ruy-lopez:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-morphy-defense",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "e2e4",
+      "expectedByLine": {
+        "ruy-morphy-defense": "e2e4"
+      },
+      "nextNodeId": "ruy-lopez:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "d2d4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "d4 là lựa chọn hợp lệ để tranh trung tâm, dù không đi vào cấu trúc Ruy Lopez."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Đi tốt biên trước khi phát triển quân làm mất nhịp. Hãy tranh trung tâm trước."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "e2e4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+          "uci": "e7e5",
+          "weight": 1,
+          "lineId": "ruy-morphy-defense",
+          "nextNodeId": "ruy-lopez:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e4: Use the pawn to contest or reinforce central squares. The Morphy Defense line shows one way to carry out this plan.",
+        "vi": "Nước e4: Chiếm trung tâm bằng tốt e. Phòng thủ Morphy là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e2",
+        "e4"
+      ]
+    },
+    {
+      "id": "ruy-lopez:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-morphy-defense",
+      "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "expectedUci": "g1f3",
+      "expectedByLine": {
+        "ruy-morphy-defense": "g1f3"
+      },
+      "nextNodeId": "ruy-lopez:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g1f3",
+          "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -",
+          "uci": "b8c6",
+          "weight": 1,
+          "lineId": "ruy-morphy-defense",
+          "nextNodeId": "ruy-lopez:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf3: Develop the knight toward the center and increase its influence. The Morphy Defense line shows one way to carry out this plan.",
+        "vi": "Nước Nf3: Phát triển mã và gây sức ép lên tốt e5. Phòng thủ Morphy là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g1",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g1",
+        "f3"
+      ]
+    },
+    {
+      "id": "ruy-lopez:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-morphy-defense",
+      "fenKey": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "expectedUci": "f1b5",
+      "expectedByLine": {
+        "ruy-morphy-defense": "f1b5"
+      },
+      "nextNodeId": "ruy-lopez:r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f1b5",
+          "fenKey": "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq -",
+          "uci": "a7a6",
+          "weight": 1,
+          "lineId": "ruy-morphy-defense",
+          "nextNodeId": "ruy-lopez:r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bb5: Develop the bishop onto an active diagonal. The Morphy Defense line shows one way to carry out this plan.",
+        "vi": "Nước Bb5: Tượng gây áp lực lên mã bảo vệ trung tâm. Phòng thủ Morphy là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f1",
+          "to": "b5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f1",
+        "b5"
+      ]
+    },
+    {
+      "id": "ruy-lopez:r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-morphy-defense",
+      "fenKey": "r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "expectedUci": "b5a4",
+      "expectedByLine": {
+        "ruy-morphy-defense": "b5a4"
+      },
+      "nextNodeId": "ruy-lopez:r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b5a4",
+          "fenKey": "r1bqkbnr/1ppp1ppp/p1n5/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R b KQkq -",
+          "uci": "g8f6",
+          "weight": 1,
+          "lineId": "ruy-morphy-defense",
+          "nextNodeId": "ruy-lopez:r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Ba4: Develop the bishop onto an active diagonal. The Morphy Defense line shows one way to carry out this plan.",
+        "vi": "Nước Ba4: Lùi tượng về ô an toàn mà vẫn duy trì sức ép. Phòng thủ Morphy là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b5",
+          "to": "a4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b5",
+        "a4"
+      ]
+    },
+    {
+      "id": "ruy-lopez:r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-morphy-defense",
+      "fenKey": "r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "expectedUci": "e1g1",
+      "expectedByLine": {
+        "ruy-morphy-defense": "e1g1"
+      },
+      "nextNodeId": "ruy-lopez:r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 w kq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e1g1",
+          "fenKey": "r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 b kq -",
+          "uci": "f8e7",
+          "weight": 1,
+          "lineId": "ruy-morphy-defense",
+          "nextNodeId": "ruy-lopez:r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 w kq -"
+        }
+      ],
+      "explanation": {
+        "en": "O-O: O-O secures the king and connects the rooks.",
+        "vi": "Nước O-O: Nhập thành để kết nối xe và bảo vệ vua. Phòng thủ Morphy là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e1",
+          "to": "g1",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e1",
+        "g1"
+      ]
+    },
+    {
+      "id": "ruy-lopez:r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 w kq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-morphy-defense",
+      "fenKey": "r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 w kq -",
+      "expectedUci": "f1e1",
+      "expectedByLine": {
+        "ruy-morphy-defense": "f1e1"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f1e1",
+          "fenKey": "r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQR1K1 b kq -",
+          "uci": "b7b5",
+          "weight": 1,
+          "lineId": "ruy-morphy-defense"
+        }
+      ],
+      "explanation": {
+        "en": "Re1: Improve the piece while keeping the position coordinated. The Morphy Defense line shows one way to carry out this plan.",
+        "vi": "Nước Re1: Chuẩn bị củng cố trung tâm bằng xe và tốt cánh hậu. Phòng thủ Morphy là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f1",
+          "to": "e1",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f1",
+        "e1"
+      ]
+    }
+  ]
+}

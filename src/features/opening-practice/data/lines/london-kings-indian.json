@@ -1,0 +1,253 @@
+{
+  "id": "london-kings-indian",
+  "openingId": "london-system",
+  "name": "King's Indian Fianchetto",
+  "nameVi": "Fianchetto kiểu Ấn Độ của Vua",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "london-system:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "london-system:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-kings-indian",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "d2d4",
+      "expectedByLine": {
+        "london-kings-indian": "d2d4"
+      },
+      "nextNodeId": "london-system:rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "e2e4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "e4 cũng là cách chiếm trung tâm, nhưng không tạo thành hệ thống London."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Đi tốt biên trước khi phát triển làm mất nhịp quan trọng của khai cuộc."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "d2d4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+          "uci": "g8f6",
+          "weight": 1,
+          "lineId": "london-kings-indian",
+          "nextNodeId": "london-system:rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d4: Use the pawn to contest or reinforce central squares. The King's Indian Fianchetto line shows one way to carry out this plan.",
+        "vi": "Nước d4: Chiếm trung tâm bằng tốt d. Fianchetto kiểu Ấn Độ của Vua là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d2",
+          "to": "d4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d2",
+        "d4"
+      ]
+    },
+    {
+      "id": "london-system:rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-kings-indian",
+      "fenKey": "rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "c1f4",
+      "expectedByLine": {
+        "london-kings-indian": "c1f4"
+      },
+      "nextNodeId": "london-system:rnbqkb1r/pppppp1p/5np1/8/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c1f4",
+          "fenKey": "rnbqkb1r/pppppppp/5n2/8/3P1B2/8/PPP1PPPP/RN1QKBNR b KQkq -",
+          "uci": "g7g6",
+          "weight": 1,
+          "lineId": "london-kings-indian",
+          "nextNodeId": "london-system:rnbqkb1r/pppppp1p/5np1/8/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bf4: Develop the bishop onto an active diagonal. The King's Indian Fianchetto line shows one way to carry out this plan.",
+        "vi": "Nước Bf4: Đưa tượng c1 ra ngoài chuỗi tốt. Fianchetto kiểu Ấn Độ của Vua là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c1",
+          "to": "f4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c1",
+        "f4"
+      ]
+    },
+    {
+      "id": "london-system:rnbqkb1r/pppppp1p/5np1/8/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-kings-indian",
+      "fenKey": "rnbqkb1r/pppppp1p/5np1/8/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq -",
+      "expectedUci": "e2e3",
+      "expectedByLine": {
+        "london-kings-indian": "e2e3"
+      },
+      "nextNodeId": "london-system:rnbqk2r/ppppppbp/5np1/8/3P1B2/4P3/PPP2PPP/RN1QKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e2e3",
+          "fenKey": "rnbqkb1r/pppppp1p/5np1/8/3P1B2/4P3/PPP2PPP/RN1QKBNR b KQkq -",
+          "uci": "f8g7",
+          "weight": 1,
+          "lineId": "london-kings-indian",
+          "nextNodeId": "london-system:rnbqk2r/ppppppbp/5np1/8/3P1B2/4P3/PPP2PPP/RN1QKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e3: Use the pawn to contest or reinforce central squares. The King's Indian Fianchetto line shows one way to carry out this plan.",
+        "vi": "Nước e3: Củng cố trung tâm và mở đường cho tượng f1. Fianchetto kiểu Ấn Độ của Vua là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e2",
+          "to": "e3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "london-system:rnbqk2r/ppppppbp/5np1/8/3P1B2/4P3/PPP2PPP/RN1QKBNR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-kings-indian",
+      "fenKey": "rnbqk2r/ppppppbp/5np1/8/3P1B2/4P3/PPP2PPP/RN1QKBNR w KQkq -",
+      "expectedUci": "c2c3",
+      "expectedByLine": {
+        "london-kings-indian": "c2c3"
+      },
+      "nextNodeId": "london-system:rnbq1rk1/ppppppbp/5np1/8/3P1B2/2P1P3/PP3PPP/RN1QKBNR w KQ -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c2c3",
+          "fenKey": "rnbqk2r/ppppppbp/5np1/8/3P1B2/2P1P3/PP3PPP/RN1QKBNR b KQkq -",
+          "uci": "e8g8",
+          "weight": 1,
+          "lineId": "london-kings-indian",
+          "nextNodeId": "london-system:rnbq1rk1/ppppppbp/5np1/8/3P1B2/2P1P3/PP3PPP/RN1QKBNR w KQ -"
+        }
+      ],
+      "explanation": {
+        "en": "c3: Use the pawn to contest or reinforce central squares. The King's Indian Fianchetto line shows one way to carry out this plan.",
+        "vi": "Nước c3: Xây dựng cấu trúc tốt hỗ trợ tượng f4. Fianchetto kiểu Ấn Độ của Vua là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c2",
+          "to": "c3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "london-system:rnbq1rk1/ppppppbp/5np1/8/3P1B2/2P1P3/PP3PPP/RN1QKBNR w KQ -",
+      "openingId": "london-system",
+      "lineId": "london-kings-indian",
+      "fenKey": "rnbq1rk1/ppppppbp/5np1/8/3P1B2/2P1P3/PP3PPP/RN1QKBNR w KQ -",
+      "expectedUci": "b1d2",
+      "expectedByLine": {
+        "london-kings-indian": "b1d2"
+      },
+      "nextNodeId": "london-system:rnbq1rk1/ppp1ppbp/3p1np1/8/3P1B2/2P1P3/PP1N1PPP/R2QKBNR w KQ -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b1d2",
+          "fenKey": "rnbq1rk1/ppppppbp/5np1/8/3P1B2/2P1P3/PP1N1PPP/R2QKBNR b KQ -",
+          "uci": "d7d6",
+          "weight": 1,
+          "lineId": "london-kings-indian",
+          "nextNodeId": "london-system:rnbq1rk1/ppp1ppbp/3p1np1/8/3P1B2/2P1P3/PP1N1PPP/R2QKBNR w KQ -"
+        }
+      ],
+      "explanation": {
+        "en": "Nd2: Develop the knight toward the center and increase its influence. The King's Indian Fianchetto line shows one way to carry out this plan.",
+        "vi": "Nước Nd2: Đưa mã đến ô phát triển tự nhiên. Fianchetto kiểu Ấn Độ của Vua là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b1",
+          "to": "d2",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b1",
+        "d2"
+      ]
+    },
+    {
+      "id": "london-system:rnbq1rk1/ppp1ppbp/3p1np1/8/3P1B2/2P1P3/PP1N1PPP/R2QKBNR w KQ -",
+      "openingId": "london-system",
+      "lineId": "london-kings-indian",
+      "fenKey": "rnbq1rk1/ppp1ppbp/3p1np1/8/3P1B2/2P1P3/PP1N1PPP/R2QKBNR w KQ -",
+      "expectedUci": "g1f3",
+      "expectedByLine": {
+        "london-kings-indian": "g1f3"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g1f3",
+          "fenKey": "rnbq1rk1/ppp1ppbp/3p1np1/8/3P1B2/2P1PN2/PP1N1PPP/R2QKB1R b KQ -",
+          "uci": "c7c5",
+          "weight": 1,
+          "lineId": "london-kings-indian"
+        }
+      ],
+      "explanation": {
+        "en": "Ngf3: Develop the knight toward the center and increase its influence. The King's Indian Fianchetto line shows one way to carry out this plan.",
+        "vi": "Nước Ngf3: Tiếp tục hoàn thiện thế trận trước khi mở trung tâm. Fianchetto kiểu Ấn Độ của Vua là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g1",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g1",
+        "f3"
+      ]
+    }
+  ]
+}

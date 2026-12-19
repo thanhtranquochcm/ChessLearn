@@ -1,0 +1,245 @@
+{
+  "id": "slav-semi-slav",
+  "openingId": "slav-defense",
+  "name": "Semi-Slav",
+  "nameVi": "Semi-Slav",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1",
+  "rootNodeId": "slav-defense:rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+  "nodes": [
+    {
+      "id": "slav-defense:rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+      "openingId": "slav-defense",
+      "lineId": "slav-semi-slav",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+      "expectedUci": "d7d5",
+      "expectedByLine": {
+        "slav-semi-slav": "d7d5"
+      },
+      "nextNodeId": "slav-defense:rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "g8f6",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "...Nf6 là nước phát triển tốt, nhưng chưa tạo cấu trúc Slav."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a7a6",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "...a6 chưa bảo vệ trung tâm. Hãy xây dựng thế trận bằng ...d5 và ...c6."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "d7d5",
+          "fenKey": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+          "uci": "c2c4",
+          "weight": 1,
+          "lineId": "slav-semi-slav",
+          "nextNodeId": "slav-defense:rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d5: Use the pawn to contest or reinforce central squares. The Semi-Slav line shows one way to carry out this plan.",
+        "vi": "Nước d5: Chiếm trung tâm bằng ...d5. Semi-Slav là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d7",
+          "to": "d5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d7",
+        "d5"
+      ]
+    },
+    {
+      "id": "slav-defense:rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "openingId": "slav-defense",
+      "lineId": "slav-semi-slav",
+      "fenKey": "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "expectedUci": "c7c6",
+      "expectedByLine": {
+        "slav-semi-slav": "c7c6"
+      },
+      "nextNodeId": "slav-defense:rnbqkbnr/pp2pppp/2p5/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c7c6",
+          "fenKey": "rnbqkbnr/pp2pppp/2p5/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+          "uci": "b1c3",
+          "weight": 1,
+          "lineId": "slav-semi-slav",
+          "nextNodeId": "slav-defense:rnbqkbnr/pp2pppp/2p5/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "c6: Use the pawn to contest or reinforce central squares. The Semi-Slav line shows one way to carry out this plan.",
+        "vi": "Nước c6: Bảo vệ tốt d5 mà vẫn mở đường cho tượng c8. Semi-Slav là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c7",
+          "to": "c6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c7",
+        "c6"
+      ]
+    },
+    {
+      "id": "slav-defense:rnbqkbnr/pp2pppp/2p5/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "openingId": "slav-defense",
+      "lineId": "slav-semi-slav",
+      "fenKey": "rnbqkbnr/pp2pppp/2p5/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "expectedUci": "g8f6",
+      "expectedByLine": {
+        "slav-semi-slav": "g8f6"
+      },
+      "nextNodeId": "slav-defense:rnbqkb1r/pp2pppp/2p2n2/3p4/2PP4/2N1P3/PP3PPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g8f6",
+          "fenKey": "rnbqkb1r/pp2pppp/2p2n2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+          "uci": "e2e3",
+          "weight": 1,
+          "lineId": "slav-semi-slav",
+          "nextNodeId": "slav-defense:rnbqkb1r/pp2pppp/2p2n2/3p4/2PP4/2N1P3/PP3PPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf6: Develop the knight toward the center and increase its influence. The Semi-Slav line shows one way to carry out this plan.",
+        "vi": "Nước Nf6: Phát triển mã đến ô tự nhiên. Semi-Slav là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g8",
+          "to": "f6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g8",
+        "f6"
+      ]
+    },
+    {
+      "id": "slav-defense:rnbqkb1r/pp2pppp/2p2n2/3p4/2PP4/2N1P3/PP3PPP/R1BQKBNR b KQkq -",
+      "openingId": "slav-defense",
+      "lineId": "slav-semi-slav",
+      "fenKey": "rnbqkb1r/pp2pppp/2p2n2/3p4/2PP4/2N1P3/PP3PPP/R1BQKBNR b KQkq -",
+      "expectedUci": "e7e6",
+      "expectedByLine": {
+        "slav-semi-slav": "e7e6"
+      },
+      "nextNodeId": "slav-defense:rnbqkb1r/pp3ppp/2p1pn2/3p4/2PP4/2N1PN2/PP3PPP/R1BQKB1R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e7e6",
+          "fenKey": "rnbqkb1r/pp3ppp/2p1pn2/3p4/2PP4/2N1P3/PP3PPP/R1BQKBNR w KQkq -",
+          "uci": "g1f3",
+          "weight": 1,
+          "lineId": "slav-semi-slav",
+          "nextNodeId": "slav-defense:rnbqkb1r/pp3ppp/2p1pn2/3p4/2PP4/2N1PN2/PP3PPP/R1BQKB1R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e6: Use the pawn to contest or reinforce central squares. The Semi-Slav line shows one way to carry out this plan.",
+        "vi": "Nước e6: Phát triển quân trước khi lấy tốt c4. Semi-Slav là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e7",
+          "to": "e6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e7",
+        "e6"
+      ]
+    },
+    {
+      "id": "slav-defense:rnbqkb1r/pp3ppp/2p1pn2/3p4/2PP4/2N1PN2/PP3PPP/R1BQKB1R b KQkq -",
+      "openingId": "slav-defense",
+      "lineId": "slav-semi-slav",
+      "fenKey": "rnbqkb1r/pp3ppp/2p1pn2/3p4/2PP4/2N1PN2/PP3PPP/R1BQKB1R b KQkq -",
+      "expectedUci": "b8d7",
+      "expectedByLine": {
+        "slav-semi-slav": "b8d7"
+      },
+      "nextNodeId": "slav-defense:r1bqkb1r/pp1n1ppp/2p1pn2/3p4/2PP4/2NBPN2/PP3PPP/R1BQK2R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b8d7",
+          "fenKey": "r1bqkb1r/pp1n1ppp/2p1pn2/3p4/2PP4/2N1PN2/PP3PPP/R1BQKB1R w KQkq -",
+          "uci": "f1d3",
+          "weight": 1,
+          "lineId": "slav-semi-slav",
+          "nextNodeId": "slav-defense:r1bqkb1r/pp1n1ppp/2p1pn2/3p4/2PP4/2NBPN2/PP3PPP/R1BQK2R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nbd7: Develop the knight toward the center and increase its influence. The Semi-Slav line shows one way to carry out this plan.",
+        "vi": "Nước Nbd7: Chuẩn bị phát triển tượng c8 ra ngoài chuỗi tốt. Semi-Slav là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b8",
+          "to": "d7",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b8",
+        "d7"
+      ]
+    },
+    {
+      "id": "slav-defense:r1bqkb1r/pp1n1ppp/2p1pn2/3p4/2PP4/2NBPN2/PP3PPP/R1BQK2R b KQkq -",
+      "openingId": "slav-defense",
+      "lineId": "slav-semi-slav",
+      "fenKey": "r1bqkb1r/pp1n1ppp/2p1pn2/3p4/2PP4/2NBPN2/PP3PPP/R1BQK2R b KQkq -",
+      "expectedUci": "d5c4",
+      "expectedByLine": {
+        "slav-semi-slav": "d5c4"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [],
+      "explanation": {
+        "en": "dxc4: Use the pawn to contest or reinforce central squares. The Semi-Slav line shows one way to carry out this plan.",
+        "vi": "Nước dxc4: Chọn thời điểm thích hợp để đổi hoặc giữ trung tâm. Semi-Slav là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d5",
+          "to": "c4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d5",
+        "c4"
+      ]
+    }
+  ]
+}

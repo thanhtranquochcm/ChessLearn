@@ -1,0 +1,245 @@
+{
+  "id": "french-winawer",
+  "openingId": "french-defense",
+  "name": "Winawer",
+  "nameVi": "Winawer",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+  "rootNodeId": "french-defense:rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+  "nodes": [
+    {
+      "id": "french-defense:rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "openingId": "french-defense",
+      "lineId": "french-winawer",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "expectedUci": "e7e6",
+      "expectedByLine": {
+        "french-winawer": "e7e6"
+      },
+      "nextNodeId": "french-defense:rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "c7c6",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "...c6 là nước chắc chắn nhưng dẫn đến cấu trúc Caro-Kann."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a7a6",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "...a6 không thách thức trung tâm. Hãy hỗ trợ ...d5 bằng ...e6."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "e7e6",
+          "fenKey": "rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+          "uci": "d2d4",
+          "weight": 1,
+          "lineId": "french-winawer",
+          "nextNodeId": "french-defense:rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e6: Use the pawn to contest or reinforce central squares. The Winawer line shows one way to carry out this plan.",
+        "vi": "Nước e6: Chuẩn bị thách thức trung tâm bằng ...d5. Winawer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e7",
+          "to": "e6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e7",
+        "e6"
+      ]
+    },
+    {
+      "id": "french-defense:rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "openingId": "french-defense",
+      "lineId": "french-winawer",
+      "fenKey": "rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "expectedUci": "d7d5",
+      "expectedByLine": {
+        "french-winawer": "d7d5"
+      },
+      "nextNodeId": "french-defense:rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d7d5",
+          "fenKey": "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+          "uci": "b1c3",
+          "weight": 1,
+          "lineId": "french-winawer",
+          "nextNodeId": "french-defense:rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d5: Use the pawn to contest or reinforce central squares. The Winawer line shows one way to carry out this plan.",
+        "vi": "Nước d5: Đặt tốt vào trung tâm để tạo chuỗi tốt. Winawer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d7",
+          "to": "d5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d7",
+        "d5"
+      ]
+    },
+    {
+      "id": "french-defense:rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq -",
+      "openingId": "french-defense",
+      "lineId": "french-winawer",
+      "fenKey": "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq -",
+      "expectedUci": "f8b4",
+      "expectedByLine": {
+        "french-winawer": "f8b4"
+      },
+      "nextNodeId": "french-defense:rnbqk1nr/ppp2ppp/4p3/3pP3/1b1P4/2N5/PPP2PPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f8b4",
+          "fenKey": "rnbqk1nr/ppp2ppp/4p3/3p4/1b1PP3/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+          "uci": "e4e5",
+          "weight": 1,
+          "lineId": "french-winawer",
+          "nextNodeId": "french-defense:rnbqk1nr/ppp2ppp/4p3/3pP3/1b1P4/2N5/PPP2PPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bb4: Develop the bishop onto an active diagonal. The Winawer line shows one way to carry out this plan.",
+        "vi": "Nước Bb4: Phát triển quân và gây sức ép lên trung tâm Trắng. Winawer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f8",
+          "to": "b4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f8",
+        "b4"
+      ]
+    },
+    {
+      "id": "french-defense:rnbqk1nr/ppp2ppp/4p3/3pP3/1b1P4/2N5/PPP2PPP/R1BQKBNR b KQkq -",
+      "openingId": "french-defense",
+      "lineId": "french-winawer",
+      "fenKey": "rnbqk1nr/ppp2ppp/4p3/3pP3/1b1P4/2N5/PPP2PPP/R1BQKBNR b KQkq -",
+      "expectedUci": "c7c5",
+      "expectedByLine": {
+        "french-winawer": "c7c5"
+      },
+      "nextNodeId": "french-defense:rnbqk1nr/pp3ppp/4p3/2ppP3/1b1P4/P1N5/1PP2PPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c7c5",
+          "fenKey": "rnbqk1nr/pp3ppp/4p3/2ppP3/1b1P4/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+          "uci": "a2a3",
+          "weight": 1,
+          "lineId": "french-winawer",
+          "nextNodeId": "french-defense:rnbqk1nr/pp3ppp/4p3/2ppP3/1b1P4/P1N5/1PP2PPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "c5: Use the pawn to contest or reinforce central squares. The Winawer line shows one way to carry out this plan.",
+        "vi": "Nước c5: Chuẩn bị phản công bằng ...c5. Winawer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c7",
+          "to": "c5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c7",
+        "c5"
+      ]
+    },
+    {
+      "id": "french-defense:rnbqk1nr/pp3ppp/4p3/2ppP3/1b1P4/P1N5/1PP2PPP/R1BQKBNR b KQkq -",
+      "openingId": "french-defense",
+      "lineId": "french-winawer",
+      "fenKey": "rnbqk1nr/pp3ppp/4p3/2ppP3/1b1P4/P1N5/1PP2PPP/R1BQKBNR b KQkq -",
+      "expectedUci": "b4c3",
+      "expectedByLine": {
+        "french-winawer": "b4c3"
+      },
+      "nextNodeId": "french-defense:rnbqk1nr/pp3ppp/4p3/2ppP3/3P4/P1P5/2P2PPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b4c3",
+          "fenKey": "rnbqk1nr/pp3ppp/4p3/2ppP3/3P4/P1b5/1PP2PPP/R1BQKBNR w KQkq -",
+          "uci": "b2c3",
+          "weight": 1,
+          "lineId": "french-winawer",
+          "nextNodeId": "french-defense:rnbqk1nr/pp3ppp/4p3/2ppP3/3P4/P1P5/2P2PPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bxc3+: Develop the bishop onto an active diagonal. The Winawer line shows one way to carry out this plan.",
+        "vi": "Nước Bxc3+: Phát triển quân nhẹ và giữ cấu trúc tốt. Winawer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b4",
+          "to": "c3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b4",
+        "c3"
+      ]
+    },
+    {
+      "id": "french-defense:rnbqk1nr/pp3ppp/4p3/2ppP3/3P4/P1P5/2P2PPP/R1BQKBNR b KQkq -",
+      "openingId": "french-defense",
+      "lineId": "french-winawer",
+      "fenKey": "rnbqk1nr/pp3ppp/4p3/2ppP3/3P4/P1P5/2P2PPP/R1BQKBNR b KQkq -",
+      "expectedUci": "b8c6",
+      "expectedByLine": {
+        "french-winawer": "b8c6"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [],
+      "explanation": {
+        "en": "Nc6: Develop the knight toward the center and increase its influence. The Winawer line shows one way to carry out this plan.",
+        "vi": "Nước Nc6: Đổi quân trung tâm khi có lợi. Winawer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b8",
+          "to": "c6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b8",
+        "c6"
+      ]
+    }
+  ]
+}

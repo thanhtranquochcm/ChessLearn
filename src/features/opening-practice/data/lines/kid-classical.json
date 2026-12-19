@@ -1,0 +1,245 @@
+{
+  "id": "kid-classical",
+  "openingId": "kings-indian-defense",
+  "name": "Classical",
+  "nameVi": "Classical",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1",
+  "rootNodeId": "kings-indian-defense:rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+  "nodes": [
+    {
+      "id": "kings-indian-defense:rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+      "openingId": "kings-indian-defense",
+      "lineId": "kid-classical",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+      "expectedUci": "g8f6",
+      "expectedByLine": {
+        "kid-classical": "g8f6"
+      },
+      "nextNodeId": "kings-indian-defense:rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "d7d5",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "...d5 là cách tranh trung tâm tốt, nhưng dẫn đến cấu trúc khai cuộc khác."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a7a6",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "...a6 không phát triển quân và không phản công trung tâm. Hãy bắt đầu bằng ...Nf6."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "g8f6",
+          "fenKey": "rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+          "uci": "c2c4",
+          "weight": 1,
+          "lineId": "kid-classical",
+          "nextNodeId": "kings-indian-defense:rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf6: Develop the knight toward the center and increase its influence. The Classical line shows one way to carry out this plan.",
+        "vi": "Nước Nf6: Phát triển mã và kiểm soát e4. Classical là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g8",
+          "to": "f6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g8",
+        "f6"
+      ]
+    },
+    {
+      "id": "kings-indian-defense:rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "openingId": "kings-indian-defense",
+      "lineId": "kid-classical",
+      "fenKey": "rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "expectedUci": "g7g6",
+      "expectedByLine": {
+        "kid-classical": "g7g6"
+      },
+      "nextNodeId": "kings-indian-defense:rnbqkb1r/pppppp1p/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g7g6",
+          "fenKey": "rnbqkb1r/pppppp1p/5np1/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+          "uci": "b1c3",
+          "weight": 1,
+          "lineId": "kid-classical",
+          "nextNodeId": "kings-indian-defense:rnbqkb1r/pppppp1p/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "g6: Use the pawn to contest or reinforce central squares. The Classical line shows one way to carry out this plan.",
+        "vi": "Nước g6: Chuẩn bị fianchetto tượng cánh vua. Classical là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g7",
+          "to": "g6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g7",
+        "g6"
+      ]
+    },
+    {
+      "id": "kings-indian-defense:rnbqkb1r/pppppp1p/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "openingId": "kings-indian-defense",
+      "lineId": "kid-classical",
+      "fenKey": "rnbqkb1r/pppppp1p/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "expectedUci": "f8g7",
+      "expectedByLine": {
+        "kid-classical": "f8g7"
+      },
+      "nextNodeId": "kings-indian-defense:rnbqk2r/ppppppbp/5np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f8g7",
+          "fenKey": "rnbqk2r/ppppppbp/5np1/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+          "uci": "e2e4",
+          "weight": 1,
+          "lineId": "kid-classical",
+          "nextNodeId": "kings-indian-defense:rnbqk2r/ppppppbp/5np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bg7: Develop the bishop onto an active diagonal. The Classical line shows one way to carry out this plan.",
+        "vi": "Nước Bg7: Đưa tượng lên đường chéo dài. Classical là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f8",
+          "to": "g7",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f8",
+        "g7"
+      ]
+    },
+    {
+      "id": "kings-indian-defense:rnbqk2r/ppppppbp/5np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR b KQkq -",
+      "openingId": "kings-indian-defense",
+      "lineId": "kid-classical",
+      "fenKey": "rnbqk2r/ppppppbp/5np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR b KQkq -",
+      "expectedUci": "d7d6",
+      "expectedByLine": {
+        "kid-classical": "d7d6"
+      },
+      "nextNodeId": "kings-indian-defense:rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d7d6",
+          "fenKey": "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq -",
+          "uci": "g1f3",
+          "weight": 1,
+          "lineId": "kid-classical",
+          "nextNodeId": "kings-indian-defense:rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d6: Use the pawn to contest or reinforce central squares. The Classical line shows one way to carry out this plan.",
+        "vi": "Nước d6: Hỗ trợ trung tâm bằng ...d6. Classical là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d7",
+          "to": "d6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d7",
+        "d6"
+      ]
+    },
+    {
+      "id": "kings-indian-defense:rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq -",
+      "openingId": "kings-indian-defense",
+      "lineId": "kid-classical",
+      "fenKey": "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq -",
+      "expectedUci": "e8g8",
+      "expectedByLine": {
+        "kid-classical": "e8g8"
+      },
+      "nextNodeId": "kings-indian-defense:rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R b KQ -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e8g8",
+          "fenKey": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP3PPP/R1BQKB1R w KQ -",
+          "uci": "f1e2",
+          "weight": 1,
+          "lineId": "kid-classical",
+          "nextNodeId": "kings-indian-defense:rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R b KQ -"
+        }
+      ],
+      "explanation": {
+        "en": "O-O: O-O secures the king and connects the rooks.",
+        "vi": "Nước O-O: Nhập thành để bảo vệ vua. Classical là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e8",
+          "to": "g8",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e8",
+        "g8"
+      ]
+    },
+    {
+      "id": "kings-indian-defense:rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R b KQ -",
+      "openingId": "kings-indian-defense",
+      "lineId": "kid-classical",
+      "fenKey": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R b KQ -",
+      "expectedUci": "e7e5",
+      "expectedByLine": {
+        "kid-classical": "e7e5"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [],
+      "explanation": {
+        "en": "e5: Use the pawn to contest or reinforce central squares. The Classical line shows one way to carry out this plan.",
+        "vi": "Nước e5: Phản công trung tâm bằng ...e5 hoặc ...c5. Classical là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e7",
+          "to": "e5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e7",
+        "e5"
+      ]
+    }
+  ]
+}

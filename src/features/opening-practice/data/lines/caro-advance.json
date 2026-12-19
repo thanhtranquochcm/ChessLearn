@@ -1,0 +1,245 @@
+{
+  "id": "caro-advance",
+  "openingId": "caro-kann",
+  "name": "Advance",
+  "nameVi": "Advance",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+  "rootNodeId": "caro-kann:rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+  "nodes": [
+    {
+      "id": "caro-kann:rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "openingId": "caro-kann",
+      "lineId": "caro-advance",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "expectedUci": "c7c6",
+      "expectedByLine": {
+        "caro-advance": "c7c6"
+      },
+      "nextNodeId": "caro-kann:rnbqkbnr/pp1ppppp/2p5/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "e7e6",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "...e6 là cách phòng thủ chắc chắn, nhưng hình thành French Defense."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a7a6",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "...a6 không tranh trung tâm. Hãy chuẩn bị ...d5 bằng ...c6."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "c7c6",
+          "fenKey": "rnbqkbnr/pp1ppppp/2p5/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+          "uci": "d2d4",
+          "weight": 1,
+          "lineId": "caro-advance",
+          "nextNodeId": "caro-kann:rnbqkbnr/pp1ppppp/2p5/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "c6: Use the pawn to contest or reinforce central squares. The Advance line shows one way to carry out this plan.",
+        "vi": "Nước c6: Hỗ trợ ...d5 mà không khóa tượng c8. Advance là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c7",
+          "to": "c6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c7",
+        "c6"
+      ]
+    },
+    {
+      "id": "caro-kann:rnbqkbnr/pp1ppppp/2p5/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "openingId": "caro-kann",
+      "lineId": "caro-advance",
+      "fenKey": "rnbqkbnr/pp1ppppp/2p5/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "expectedUci": "d7d5",
+      "expectedByLine": {
+        "caro-advance": "d7d5"
+      },
+      "nextNodeId": "caro-kann:rnbqkbnr/pp2pppp/2p5/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d7d5",
+          "fenKey": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+          "uci": "e4e5",
+          "weight": 1,
+          "lineId": "caro-advance",
+          "nextNodeId": "caro-kann:rnbqkbnr/pp2pppp/2p5/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d5: Use the pawn to contest or reinforce central squares. The Advance line shows one way to carry out this plan.",
+        "vi": "Nước d5: Thách thức tốt trung tâm của Trắng. Advance là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d7",
+          "to": "d5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d7",
+        "d5"
+      ]
+    },
+    {
+      "id": "caro-kann:rnbqkbnr/pp2pppp/2p5/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "openingId": "caro-kann",
+      "lineId": "caro-advance",
+      "fenKey": "rnbqkbnr/pp2pppp/2p5/3pP3/3P4/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "expectedUci": "c8f5",
+      "expectedByLine": {
+        "caro-advance": "c8f5"
+      },
+      "nextNodeId": "caro-kann:rn1qkbnr/pp2pppp/2p5/3pPb2/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c8f5",
+          "fenKey": "rn1qkbnr/pp2pppp/2p5/3pPb2/3P4/8/PPP2PPP/RNBQKBNR w KQkq -",
+          "uci": "g1f3",
+          "weight": 1,
+          "lineId": "caro-advance",
+          "nextNodeId": "caro-kann:rn1qkbnr/pp2pppp/2p5/3pPb2/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bf5: Develop the bishop onto an active diagonal. The Advance line shows one way to carry out this plan.",
+        "vi": "Nước Bf5: Phát triển quân nhẹ và giữ cấu trúc tốt vững. Advance là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c8",
+          "to": "f5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c8",
+        "f5"
+      ]
+    },
+    {
+      "id": "caro-kann:rn1qkbnr/pp2pppp/2p5/3pPb2/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "openingId": "caro-kann",
+      "lineId": "caro-advance",
+      "fenKey": "rn1qkbnr/pp2pppp/2p5/3pPb2/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "expectedUci": "e7e6",
+      "expectedByLine": {
+        "caro-advance": "e7e6"
+      },
+      "nextNodeId": "caro-kann:rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/5N2/PPP1BPPP/RNBQK2R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e7e6",
+          "fenKey": "rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+          "uci": "f1e2",
+          "weight": 1,
+          "lineId": "caro-advance",
+          "nextNodeId": "caro-kann:rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/5N2/PPP1BPPP/RNBQK2R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e6: Use the pawn to contest or reinforce central squares. The Advance line shows one way to carry out this plan.",
+        "vi": "Nước e6: Đưa tượng ra ngoài chuỗi tốt trước khi đóng vị trí. Advance là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e7",
+          "to": "e6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e7",
+        "e6"
+      ]
+    },
+    {
+      "id": "caro-kann:rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/5N2/PPP1BPPP/RNBQK2R b KQkq -",
+      "openingId": "caro-kann",
+      "lineId": "caro-advance",
+      "fenKey": "rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/5N2/PPP1BPPP/RNBQK2R b KQkq -",
+      "expectedUci": "c6c5",
+      "expectedByLine": {
+        "caro-advance": "c6c5"
+      },
+      "nextNodeId": "caro-kann:rn1qkbnr/pp3ppp/4p3/2ppPb2/3P4/5N2/PPP1BPPP/RNBQ1RK1 b kq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c6c5",
+          "fenKey": "rn1qkbnr/pp3ppp/4p3/2ppPb2/3P4/5N2/PPP1BPPP/RNBQK2R w KQkq -",
+          "uci": "e1g1",
+          "weight": 1,
+          "lineId": "caro-advance",
+          "nextNodeId": "caro-kann:rn1qkbnr/pp3ppp/4p3/2ppPb2/3P4/5N2/PPP1BPPP/RNBQ1RK1 b kq -"
+        }
+      ],
+      "explanation": {
+        "en": "c5: Use the pawn to contest or reinforce central squares. The Advance line shows one way to carry out this plan.",
+        "vi": "Nước c5: Tạo sức ép lên trung tâm bằng ...c5 hoặc ...e6. Advance là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c6",
+          "to": "c5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c6",
+        "c5"
+      ]
+    },
+    {
+      "id": "caro-kann:rn1qkbnr/pp3ppp/4p3/2ppPb2/3P4/5N2/PPP1BPPP/RNBQ1RK1 b kq -",
+      "openingId": "caro-kann",
+      "lineId": "caro-advance",
+      "fenKey": "rn1qkbnr/pp3ppp/4p3/2ppPb2/3P4/5N2/PPP1BPPP/RNBQ1RK1 b kq -",
+      "expectedUci": "b8c6",
+      "expectedByLine": {
+        "caro-advance": "b8c6"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [],
+      "explanation": {
+        "en": "Nc6: Develop the knight toward the center and increase its influence. The Advance line shows one way to carry out this plan.",
+        "vi": "Nước Nc6: Hoàn tất phát triển trước khi đổi quân. Advance là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b8",
+          "to": "c6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b8",
+        "c6"
+      ]
+    }
+  ]
+}

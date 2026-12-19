@@ -1,0 +1,8 @@
+{
+  "name": "tempo-chess-desktop",
+  "version": "1.0.0",
+  "description": "Tempo Chess — lessons, puzzles and practice with Stockfish",
+  "author": "Tempo contributors",
+  "license": "GPL-3.0-or-later",
+  "main": "main.cjs"
+}

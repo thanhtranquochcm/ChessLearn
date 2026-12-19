@@ -1,0 +1,253 @@
+{
+  "id": "vienna-falkbeer",
+  "openingId": "vienna-game",
+  "name": "Falkbeer Variation",
+  "nameVi": "Biến Falkbeer",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "vienna-game:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "vienna-game:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "vienna-game",
+      "lineId": "vienna-falkbeer",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "e2e4",
+      "expectedByLine": {
+        "vienna-falkbeer": "e2e4"
+      },
+      "nextNodeId": "vienna-game:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "d2d4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "d4 là cách mở trung tâm tốt, nhưng sẽ chuyển sang khai cuộc khác."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Tốt biên không gây sức ép lên trung tâm. Hãy phát triển hoặc chiếm không gian."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "e2e4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+          "uci": "e7e5",
+          "weight": 1,
+          "lineId": "vienna-falkbeer",
+          "nextNodeId": "vienna-game:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e4: Use the pawn to contest or reinforce central squares. The Falkbeer Variation line shows one way to carry out this plan.",
+        "vi": "Nước e4: Chiếm trung tâm và mở đường phát triển. Biến Falkbeer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e2",
+        "e4"
+      ]
+    },
+    {
+      "id": "vienna-game:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "openingId": "vienna-game",
+      "lineId": "vienna-falkbeer",
+      "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "expectedUci": "b1c3",
+      "expectedByLine": {
+        "vienna-falkbeer": "b1c3"
+      },
+      "nextNodeId": "vienna-game:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b1c3",
+          "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq -",
+          "uci": "b8c6",
+          "weight": 1,
+          "lineId": "vienna-falkbeer",
+          "nextNodeId": "vienna-game:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nc3: Develop the knight toward the center and increase its influence. The Falkbeer Variation line shows one way to carry out this plan.",
+        "vi": "Nước Nc3: Phát triển mã đến c3, hỗ trợ các ô trung tâm. Biến Falkbeer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b1",
+          "to": "c3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b1",
+        "c3"
+      ]
+    },
+    {
+      "id": "vienna-game:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq -",
+      "openingId": "vienna-game",
+      "lineId": "vienna-falkbeer",
+      "fenKey": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq -",
+      "expectedUci": "f2f4",
+      "expectedByLine": {
+        "vienna-falkbeer": "f2f4"
+      },
+      "nextNodeId": "vienna-game:r1bqk1nr/pppp1ppp/2n5/2b1p3/4PP2/2N5/PPPP2PP/R1BQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f2f4",
+          "fenKey": "r1bqkbnr/pppp1ppp/2n5/4p3/4PP2/2N5/PPPP2PP/R1BQKBNR b KQkq -",
+          "uci": "f8c5",
+          "weight": 1,
+          "lineId": "vienna-falkbeer",
+          "nextNodeId": "vienna-game:r1bqk1nr/pppp1ppp/2n5/2b1p3/4PP2/2N5/PPPP2PP/R1BQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "f4: Use the pawn to contest or reinforce central squares. The Falkbeer Variation line shows one way to carry out this plan.",
+        "vi": "Nước f4: Chuẩn bị mở cánh vua bằng tốt f. Biến Falkbeer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f2",
+          "to": "f4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f2",
+        "f4"
+      ]
+    },
+    {
+      "id": "vienna-game:r1bqk1nr/pppp1ppp/2n5/2b1p3/4PP2/2N5/PPPP2PP/R1BQKBNR w KQkq -",
+      "openingId": "vienna-game",
+      "lineId": "vienna-falkbeer",
+      "fenKey": "r1bqk1nr/pppp1ppp/2n5/2b1p3/4PP2/2N5/PPPP2PP/R1BQKBNR w KQkq -",
+      "expectedUci": "g1f3",
+      "expectedByLine": {
+        "vienna-falkbeer": "g1f3"
+      },
+      "nextNodeId": "vienna-game:r1bqk1nr/ppp2ppp/2np4/2b1p3/4PP2/2N2N2/PPPP2PP/R1BQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g1f3",
+          "fenKey": "r1bqk1nr/pppp1ppp/2n5/2b1p3/4PP2/2N2N2/PPPP2PP/R1BQKB1R b KQkq -",
+          "uci": "d7d6",
+          "weight": 1,
+          "lineId": "vienna-falkbeer",
+          "nextNodeId": "vienna-game:r1bqk1nr/ppp2ppp/2np4/2b1p3/4PP2/2N2N2/PPPP2PP/R1BQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf3: Develop the knight toward the center and increase its influence. The Falkbeer Variation line shows one way to carry out this plan.",
+        "vi": "Nước Nf3: Phát triển quân và giữ trung tâm vững. Biến Falkbeer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g1",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g1",
+        "f3"
+      ]
+    },
+    {
+      "id": "vienna-game:r1bqk1nr/ppp2ppp/2np4/2b1p3/4PP2/2N2N2/PPPP2PP/R1BQKB1R w KQkq -",
+      "openingId": "vienna-game",
+      "lineId": "vienna-falkbeer",
+      "fenKey": "r1bqk1nr/ppp2ppp/2np4/2b1p3/4PP2/2N2N2/PPPP2PP/R1BQKB1R w KQkq -",
+      "expectedUci": "f1c4",
+      "expectedByLine": {
+        "vienna-falkbeer": "f1c4"
+      },
+      "nextNodeId": "vienna-game:r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1PP2/2N2N2/PPPP2PP/R1BQK2R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f1c4",
+          "fenKey": "r1bqk1nr/ppp2ppp/2np4/2b1p3/2B1PP2/2N2N2/PPPP2PP/R1BQK2R b KQkq -",
+          "uci": "g8f6",
+          "weight": 1,
+          "lineId": "vienna-falkbeer",
+          "nextNodeId": "vienna-game:r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1PP2/2N2N2/PPPP2PP/R1BQK2R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bc4: Develop the bishop onto an active diagonal. The Falkbeer Variation line shows one way to carry out this plan.",
+        "vi": "Nước Bc4: Đưa tượng ra vị trí chủ động. Biến Falkbeer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f1",
+          "to": "c4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f1",
+        "c4"
+      ]
+    },
+    {
+      "id": "vienna-game:r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1PP2/2N2N2/PPPP2PP/R1BQK2R w KQkq -",
+      "openingId": "vienna-game",
+      "lineId": "vienna-falkbeer",
+      "fenKey": "r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1PP2/2N2N2/PPPP2PP/R1BQK2R w KQkq -",
+      "expectedUci": "d2d3",
+      "expectedByLine": {
+        "vienna-falkbeer": "d2d3"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d2d3",
+          "fenKey": "r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1PP2/2NP1N2/PPP3PP/R1BQK2R b KQkq -",
+          "uci": "c8g4",
+          "weight": 1,
+          "lineId": "vienna-falkbeer"
+        }
+      ],
+      "explanation": {
+        "en": "d3: Use the pawn to contest or reinforce central squares. The Falkbeer Variation line shows one way to carry out this plan.",
+        "vi": "Nước d3: Củng cố trung tâm trước khi triển khai kế hoạch tiếp theo. Biến Falkbeer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d2",
+          "to": "d3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d2",
+        "d3"
+      ]
+    }
+  ]
+}

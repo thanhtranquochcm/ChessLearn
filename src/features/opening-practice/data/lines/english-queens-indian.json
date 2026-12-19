@@ -1,0 +1,253 @@
+{
+  "id": "english-queens-indian",
+  "openingId": "english-opening",
+  "name": "Queen's Indian Transposition",
+  "nameVi": "Chuyển thế Queen's Indian",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "english-opening:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "english-opening:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-queens-indian",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "c2c4",
+      "expectedByLine": {
+        "english-queens-indian": "c2c4"
+      },
+      "nextNodeId": "english-opening:rnbqkbnr/pppp1ppp/4p3/8/2P5/8/PP1PPPPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "d2d4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "d4 là lựa chọn trung tâm mạnh, nhưng không còn là English Opening."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Tốt biên chưa giúp kiểm soát d5. Hãy phát triển thế trận từ trung tâm hoặc cánh."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "c2c4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/2P5/8/PP1PPPPP/RNBQKBNR b KQkq -",
+          "uci": "e7e6",
+          "weight": 1,
+          "lineId": "english-queens-indian",
+          "nextNodeId": "english-opening:rnbqkbnr/pppp1ppp/4p3/8/2P5/8/PP1PPPPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "c4: Use the pawn to contest or reinforce central squares. The Queen's Indian Transposition line shows one way to carry out this plan.",
+        "vi": "Nước c4: Kiểm soát d5 từ cánh thay vì chiếm trung tâm ngay. Chuyển thế Queen's Indian là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c2",
+          "to": "c4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c2",
+        "c4"
+      ]
+    },
+    {
+      "id": "english-opening:rnbqkbnr/pppp1ppp/4p3/8/2P5/8/PP1PPPPP/RNBQKBNR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-queens-indian",
+      "fenKey": "rnbqkbnr/pppp1ppp/4p3/8/2P5/8/PP1PPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "b1c3",
+      "expectedByLine": {
+        "english-queens-indian": "b1c3"
+      },
+      "nextNodeId": "english-opening:rnbqkbnr/ppp2ppp/4p3/3p4/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b1c3",
+          "fenKey": "rnbqkbnr/pppp1ppp/4p3/8/2P5/2N5/PP1PPPPP/R1BQKBNR b KQkq -",
+          "uci": "d7d5",
+          "weight": 1,
+          "lineId": "english-queens-indian",
+          "nextNodeId": "english-opening:rnbqkbnr/ppp2ppp/4p3/3p4/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nc3: Develop the knight toward the center and increase its influence. The Queen's Indian Transposition line shows one way to carry out this plan.",
+        "vi": "Nước Nc3: Phát triển mã để tăng sức ép lên trung tâm. Chuyển thế Queen's Indian là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b1",
+          "to": "c3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b1",
+        "c3"
+      ]
+    },
+    {
+      "id": "english-opening:rnbqkbnr/ppp2ppp/4p3/3p4/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-queens-indian",
+      "fenKey": "rnbqkbnr/ppp2ppp/4p3/3p4/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq -",
+      "expectedUci": "c4d5",
+      "expectedByLine": {
+        "english-queens-indian": "c4d5"
+      },
+      "nextNodeId": "english-opening:rnbqkbnr/ppp2ppp/8/3p4/8/2N5/PP1PPPPP/R1BQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c4d5",
+          "fenKey": "rnbqkbnr/ppp2ppp/4p3/3P4/8/2N5/PP1PPPPP/R1BQKBNR b KQkq -",
+          "uci": "e6d5",
+          "weight": 1,
+          "lineId": "english-queens-indian",
+          "nextNodeId": "english-opening:rnbqkbnr/ppp2ppp/8/3p4/8/2N5/PP1PPPPP/R1BQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "cxd5: Use the pawn to contest or reinforce central squares. The Queen's Indian Transposition line shows one way to carry out this plan.",
+        "vi": "Nước cxd5: Chuẩn bị fianchetto và kiểm soát đường chéo dài. Chuyển thế Queen's Indian là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c4",
+          "to": "d5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c4",
+        "d5"
+      ]
+    },
+    {
+      "id": "english-opening:rnbqkbnr/ppp2ppp/8/3p4/8/2N5/PP1PPPPP/R1BQKBNR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-queens-indian",
+      "fenKey": "rnbqkbnr/ppp2ppp/8/3p4/8/2N5/PP1PPPPP/R1BQKBNR w KQkq -",
+      "expectedUci": "d2d4",
+      "expectedByLine": {
+        "english-queens-indian": "d2d4"
+      },
+      "nextNodeId": "english-opening:rnbqkb1r/ppp2ppp/5n2/3p4/3P4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d2d4",
+          "fenKey": "rnbqkbnr/ppp2ppp/8/3p4/3P4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+          "uci": "g8f6",
+          "weight": 1,
+          "lineId": "english-queens-indian",
+          "nextNodeId": "english-opening:rnbqkb1r/ppp2ppp/5n2/3p4/3P4/2N5/PP2PPPP/R1BQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d4: Use the pawn to contest or reinforce central squares. The Queen's Indian Transposition line shows one way to carry out this plan.",
+        "vi": "Nước d4: Mở cột c hoặc d để quân hoạt động. Chuyển thế Queen's Indian là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d2",
+          "to": "d4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d2",
+        "d4"
+      ]
+    },
+    {
+      "id": "english-opening:rnbqkb1r/ppp2ppp/5n2/3p4/3P4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-queens-indian",
+      "fenKey": "rnbqkb1r/ppp2ppp/5n2/3p4/3P4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+      "expectedUci": "g1f3",
+      "expectedByLine": {
+        "english-queens-indian": "g1f3"
+      },
+      "nextNodeId": "english-opening:rnbqk2r/ppp1bppp/5n2/3p4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g1f3",
+          "fenKey": "rnbqkb1r/ppp2ppp/5n2/3p4/3P4/2N2N2/PP2PPPP/R1BQKB1R b KQkq -",
+          "uci": "f8e7",
+          "weight": 1,
+          "lineId": "english-queens-indian",
+          "nextNodeId": "english-opening:rnbqk2r/ppp1bppp/5n2/3p4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf3: Develop the knight toward the center and increase its influence. The Queen's Indian Transposition line shows one way to carry out this plan.",
+        "vi": "Nước Nf3: Đưa tượng lên đường chéo dài. Chuyển thế Queen's Indian là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g1",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g1",
+        "f3"
+      ]
+    },
+    {
+      "id": "english-opening:rnbqk2r/ppp1bppp/5n2/3p4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-queens-indian",
+      "fenKey": "rnbqk2r/ppp1bppp/5n2/3p4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq -",
+      "expectedUci": "c1g5",
+      "expectedByLine": {
+        "english-queens-indian": "c1g5"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c1g5",
+          "fenKey": "rnbqk2r/ppp1bppp/5n2/3p2B1/3P4/2N2N2/PP2PPPP/R2QKB1R b KQkq -",
+          "uci": "e8g8",
+          "weight": 1,
+          "lineId": "english-queens-indian"
+        }
+      ],
+      "explanation": {
+        "en": "Bg5: Develop the bishop onto an active diagonal. The Queen's Indian Transposition line shows one way to carry out this plan.",
+        "vi": "Nước Bg5: Hoàn thiện phát triển và giữ các lựa chọn linh hoạt. Chuyển thế Queen's Indian là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c1",
+          "to": "g5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c1",
+        "g5"
+      ]
+    }
+  ]
+}

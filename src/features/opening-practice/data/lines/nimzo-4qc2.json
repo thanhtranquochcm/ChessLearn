@@ -1,0 +1,245 @@
+{
+  "id": "nimzo-4qc2",
+  "openingId": "nimzo-indian-defense",
+  "name": "4.Qc2",
+  "nameVi": "4.Qc2",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1",
+  "rootNodeId": "nimzo-indian-defense:rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+  "nodes": [
+    {
+      "id": "nimzo-indian-defense:rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+      "openingId": "nimzo-indian-defense",
+      "lineId": "nimzo-4qc2",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+      "expectedUci": "g8f6",
+      "expectedByLine": {
+        "nimzo-4qc2": "g8f6"
+      },
+      "nextNodeId": "nimzo-indian-defense:rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "e7e6",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "...e6 là nước phát triển hợp lý, nhưng chưa ghim mã c3 như Nimzo-Indian."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a7a6",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "...a6 không khai thác thế đứng của mã c3. Hãy phát triển mã và ghim quân đối phương."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "g8f6",
+          "fenKey": "rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+          "uci": "c2c4",
+          "weight": 1,
+          "lineId": "nimzo-4qc2",
+          "nextNodeId": "nimzo-indian-defense:rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf6: Develop the knight toward the center and increase its influence. The 4.Qc2 line shows one way to carry out this plan.",
+        "vi": "Nước Nf6: Phát triển mã và kiểm soát e4. 4.Qc2 là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g8",
+          "to": "f6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g8",
+        "f6"
+      ]
+    },
+    {
+      "id": "nimzo-indian-defense:rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "openingId": "nimzo-indian-defense",
+      "lineId": "nimzo-4qc2",
+      "fenKey": "rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "expectedUci": "e7e6",
+      "expectedByLine": {
+        "nimzo-4qc2": "e7e6"
+      },
+      "nextNodeId": "nimzo-indian-defense:rnbqkb1r/pppp1ppp/4pn2/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e7e6",
+          "fenKey": "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+          "uci": "b1c3",
+          "weight": 1,
+          "lineId": "nimzo-4qc2",
+          "nextNodeId": "nimzo-indian-defense:rnbqkb1r/pppp1ppp/4pn2/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e6: Use the pawn to contest or reinforce central squares. The 4.Qc2 line shows one way to carry out this plan.",
+        "vi": "Nước e6: Mở đường cho tượng c8 và hỗ trợ ...Bb4. 4.Qc2 là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e7",
+          "to": "e6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e7",
+        "e6"
+      ]
+    },
+    {
+      "id": "nimzo-indian-defense:rnbqkb1r/pppp1ppp/4pn2/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "openingId": "nimzo-indian-defense",
+      "lineId": "nimzo-4qc2",
+      "fenKey": "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "expectedUci": "f8b4",
+      "expectedByLine": {
+        "nimzo-4qc2": "f8b4"
+      },
+      "nextNodeId": "nimzo-indian-defense:rnbqk2r/pppp1ppp/4pn2/8/1bPP4/2N5/PPQ1PPPP/R1B1KBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f8b4",
+          "fenKey": "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+          "uci": "d1c2",
+          "weight": 1,
+          "lineId": "nimzo-4qc2",
+          "nextNodeId": "nimzo-indian-defense:rnbqk2r/pppp1ppp/4pn2/8/1bPP4/2N5/PPQ1PPPP/R1B1KBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bb4: Develop the bishop onto an active diagonal. The 4.Qc2 line shows one way to carry out this plan.",
+        "vi": "Nước Bb4: Ghim mã c3 để gây sức ép lên trung tâm. 4.Qc2 là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f8",
+          "to": "b4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f8",
+        "b4"
+      ]
+    },
+    {
+      "id": "nimzo-indian-defense:rnbqk2r/pppp1ppp/4pn2/8/1bPP4/2N5/PPQ1PPPP/R1B1KBNR b KQkq -",
+      "openingId": "nimzo-indian-defense",
+      "lineId": "nimzo-4qc2",
+      "fenKey": "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/2N5/PPQ1PPPP/R1B1KBNR b KQkq -",
+      "expectedUci": "d7d5",
+      "expectedByLine": {
+        "nimzo-4qc2": "d7d5"
+      },
+      "nextNodeId": "nimzo-indian-defense:rnbqk2r/ppp2ppp/4pn2/3P4/1b1P4/2N5/PPQ1PPPP/R1B1KBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d7d5",
+          "fenKey": "rnbqk2r/ppp2ppp/4pn2/3p4/1bPP4/2N5/PPQ1PPPP/R1B1KBNR w KQkq -",
+          "uci": "c4d5",
+          "weight": 1,
+          "lineId": "nimzo-4qc2",
+          "nextNodeId": "nimzo-indian-defense:rnbqk2r/ppp2ppp/4pn2/3P4/1b1P4/2N5/PPQ1PPPP/R1B1KBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d5: Use the pawn to contest or reinforce central squares. The 4.Qc2 line shows one way to carry out this plan.",
+        "vi": "Nước d5: Chọn cấu trúc phù hợp trước khi đổi tượng. 4.Qc2 là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d7",
+          "to": "d5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d7",
+        "d5"
+      ]
+    },
+    {
+      "id": "nimzo-indian-defense:rnbqk2r/ppp2ppp/4pn2/3P4/1b1P4/2N5/PPQ1PPPP/R1B1KBNR b KQkq -",
+      "openingId": "nimzo-indian-defense",
+      "lineId": "nimzo-4qc2",
+      "fenKey": "rnbqk2r/ppp2ppp/4pn2/3P4/1b1P4/2N5/PPQ1PPPP/R1B1KBNR b KQkq -",
+      "expectedUci": "e6d5",
+      "expectedByLine": {
+        "nimzo-4qc2": "e6d5"
+      },
+      "nextNodeId": "nimzo-indian-defense:rnbqk2r/ppp2ppp/5n2/3p4/1b1P4/2N5/PPQBPPPP/R3KBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e6d5",
+          "fenKey": "rnbqk2r/ppp2ppp/5n2/3p4/1b1P4/2N5/PPQ1PPPP/R1B1KBNR w KQkq -",
+          "uci": "c1d2",
+          "weight": 1,
+          "lineId": "nimzo-4qc2",
+          "nextNodeId": "nimzo-indian-defense:rnbqk2r/ppp2ppp/5n2/3p4/1b1P4/2N5/PPQBPPPP/R3KBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "exd5: Use the pawn to contest or reinforce central squares. The 4.Qc2 line shows one way to carry out this plan.",
+        "vi": "Nước exd5: Phản công trung tâm bằng ...d5 hoặc ...c5. 4.Qc2 là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e6",
+          "to": "d5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e6",
+        "d5"
+      ]
+    },
+    {
+      "id": "nimzo-indian-defense:rnbqk2r/ppp2ppp/5n2/3p4/1b1P4/2N5/PPQBPPPP/R3KBNR b KQkq -",
+      "openingId": "nimzo-indian-defense",
+      "lineId": "nimzo-4qc2",
+      "fenKey": "rnbqk2r/ppp2ppp/5n2/3p4/1b1P4/2N5/PPQBPPPP/R3KBNR b KQkq -",
+      "expectedUci": "b4e7",
+      "expectedByLine": {
+        "nimzo-4qc2": "b4e7"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [],
+      "explanation": {
+        "en": "Be7: Develop the bishop onto an active diagonal. The 4.Qc2 line shows one way to carry out this plan.",
+        "vi": "Nước Be7: Hoàn tất phát triển quân trước khi mở vị trí. 4.Qc2 là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b4",
+          "to": "e7",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b4",
+        "e7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "id": "nimzo-rubinstein",
+  "openingId": "nimzo-indian-defense",
+  "name": "Rubinstein",
+  "nameVi": "Rubinstein",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1",
+  "rootNodeId": "nimzo-indian-defense:rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+  "nodes": [
+    {
+      "id": "nimzo-indian-defense:rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+      "openingId": "nimzo-indian-defense",
+      "lineId": "nimzo-rubinstein",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+      "expectedUci": "g8f6",
+      "expectedByLine": {
+        "nimzo-rubinstein": "g8f6"
+      },
+      "nextNodeId": "nimzo-indian-defense:rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "e7e6",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "...e6 là nước phát triển hợp lý, nhưng chưa ghim mã c3 như Nimzo-Indian."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a7a6",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "...a6 không khai thác thế đứng của mã c3. Hãy phát triển mã và ghim quân đối phương."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "g8f6",
+          "fenKey": "rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+          "uci": "c2c4",
+          "weight": 1,
+          "lineId": "nimzo-rubinstein",
+          "nextNodeId": "nimzo-indian-defense:rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf6: Develop the knight toward the center and increase its influence. The Rubinstein line shows one way to carry out this plan.",
+        "vi": "Nước Nf6: Phát triển mã và kiểm soát e4. Rubinstein là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g8",
+          "to": "f6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g8",
+        "f6"
+      ]
+    },
+    {
+      "id": "nimzo-indian-defense:rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "openingId": "nimzo-indian-defense",
+      "lineId": "nimzo-rubinstein",
+      "fenKey": "rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "expectedUci": "e7e6",
+      "expectedByLine": {
+        "nimzo-rubinstein": "e7e6"
+      },
+      "nextNodeId": "nimzo-indian-defense:rnbqkb1r/pppp1ppp/4pn2/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e7e6",
+          "fenKey": "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+          "uci": "b1c3",
+          "weight": 1,
+          "lineId": "nimzo-rubinstein",
+          "nextNodeId": "nimzo-indian-defense:rnbqkb1r/pppp1ppp/4pn2/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e6: Use the pawn to contest or reinforce central squares. The Rubinstein line shows one way to carry out this plan.",
+        "vi": "Nước e6: Mở đường cho tượng c8 và hỗ trợ ...Bb4. Rubinstein là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e7",
+          "to": "e6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e7",
+        "e6"
+      ]
+    },
+    {
+      "id": "nimzo-indian-defense:rnbqkb1r/pppp1ppp/4pn2/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "openingId": "nimzo-indian-defense",
+      "lineId": "nimzo-rubinstein",
+      "fenKey": "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "expectedUci": "f8b4",
+      "expectedByLine": {
+        "nimzo-rubinstein": "f8b4"
+      },
+      "nextNodeId": "nimzo-indian-defense:rnbqk2r/pppp1ppp/4pn2/8/1bPP4/P1N5/1P2PPPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f8b4",
+          "fenKey": "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+          "uci": "a2a3",
+          "weight": 1,
+          "lineId": "nimzo-rubinstein",
+          "nextNodeId": "nimzo-indian-defense:rnbqk2r/pppp1ppp/4pn2/8/1bPP4/P1N5/1P2PPPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bb4: Develop the bishop onto an active diagonal. The Rubinstein line shows one way to carry out this plan.",
+        "vi": "Nước Bb4: Ghim mã c3 để gây sức ép lên trung tâm. Rubinstein là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f8",
+          "to": "b4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f8",
+        "b4"
+      ]
+    },
+    {
+      "id": "nimzo-indian-defense:rnbqk2r/pppp1ppp/4pn2/8/1bPP4/P1N5/1P2PPPP/R1BQKBNR b KQkq -",
+      "openingId": "nimzo-indian-defense",
+      "lineId": "nimzo-rubinstein",
+      "fenKey": "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/P1N5/1P2PPPP/R1BQKBNR b KQkq -",
+      "expectedUci": "b4c3",
+      "expectedByLine": {
+        "nimzo-rubinstein": "b4c3"
+      },
+      "nextNodeId": "nimzo-indian-defense:rnbqk2r/pppp1ppp/4pn2/8/2PP4/P1P5/4PPPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b4c3",
+          "fenKey": "rnbqk2r/pppp1ppp/4pn2/8/2PP4/P1b5/1P2PPPP/R1BQKBNR w KQkq -",
+          "uci": "b2c3",
+          "weight": 1,
+          "lineId": "nimzo-rubinstein",
+          "nextNodeId": "nimzo-indian-defense:rnbqk2r/pppp1ppp/4pn2/8/2PP4/P1P5/4PPPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bxc3+: Develop the bishop onto an active diagonal. The Rubinstein line shows one way to carry out this plan.",
+        "vi": "Nước Bxc3+: Chọn cấu trúc phù hợp trước khi đổi tượng. Rubinstein là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b4",
+          "to": "c3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b4",
+        "c3"
+      ]
+    },
+    {
+      "id": "nimzo-indian-defense:rnbqk2r/pppp1ppp/4pn2/8/2PP4/P1P5/4PPPP/R1BQKBNR b KQkq -",
+      "openingId": "nimzo-indian-defense",
+      "lineId": "nimzo-rubinstein",
+      "fenKey": "rnbqk2r/pppp1ppp/4pn2/8/2PP4/P1P5/4PPPP/R1BQKBNR b KQkq -",
+      "expectedUci": "d7d5",
+      "expectedByLine": {
+        "nimzo-rubinstein": "d7d5"
+      },
+      "nextNodeId": "nimzo-indian-defense:rnbqk2r/ppp2ppp/4pn2/3p4/2PP4/P1P1P3/5PPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d7d5",
+          "fenKey": "rnbqk2r/ppp2ppp/4pn2/3p4/2PP4/P1P5/4PPPP/R1BQKBNR w KQkq -",
+          "uci": "e2e3",
+          "weight": 1,
+          "lineId": "nimzo-rubinstein",
+          "nextNodeId": "nimzo-indian-defense:rnbqk2r/ppp2ppp/4pn2/3p4/2PP4/P1P1P3/5PPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d5: Use the pawn to contest or reinforce central squares. The Rubinstein line shows one way to carry out this plan.",
+        "vi": "Nước d5: Phản công trung tâm bằng ...d5 hoặc ...c5. Rubinstein là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d7",
+          "to": "d5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d7",
+        "d5"
+      ]
+    },
+    {
+      "id": "nimzo-indian-defense:rnbqk2r/ppp2ppp/4pn2/3p4/2PP4/P1P1P3/5PPP/R1BQKBNR b KQkq -",
+      "openingId": "nimzo-indian-defense",
+      "lineId": "nimzo-rubinstein",
+      "fenKey": "rnbqk2r/ppp2ppp/4pn2/3p4/2PP4/P1P1P3/5PPP/R1BQKBNR b KQkq -",
+      "expectedUci": "c7c5",
+      "expectedByLine": {
+        "nimzo-rubinstein": "c7c5"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [],
+      "explanation": {
+        "en": "c5: Use the pawn to contest or reinforce central squares. The Rubinstein line shows one way to carry out this plan.",
+        "vi": "Nước c5: Hoàn tất phát triển quân trước khi mở vị trí. Rubinstein là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c7",
+          "to": "c5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c7",
+        "c5"
+      ]
+    }
+  ]
+}

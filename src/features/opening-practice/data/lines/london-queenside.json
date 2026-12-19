@@ -1,0 +1,253 @@
+{
+  "id": "london-queenside",
+  "openingId": "london-system",
+  "name": "Queenside Pressure",
+  "nameVi": "Sức ép cánh hậu",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "london-system:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "london-system:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-queenside",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "d2d4",
+      "expectedByLine": {
+        "london-queenside": "d2d4"
+      },
+      "nextNodeId": "london-system:rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "e2e4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "e4 cũng là cách chiếm trung tâm, nhưng không tạo thành hệ thống London."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Đi tốt biên trước khi phát triển làm mất nhịp quan trọng của khai cuộc."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "d2d4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+          "uci": "d7d5",
+          "weight": 1,
+          "lineId": "london-queenside",
+          "nextNodeId": "london-system:rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d4: Use the pawn to contest or reinforce central squares. The Queenside Pressure line shows one way to carry out this plan.",
+        "vi": "Nước d4: Chiếm trung tâm bằng tốt d. Sức ép cánh hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d2",
+          "to": "d4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d2",
+        "d4"
+      ]
+    },
+    {
+      "id": "london-system:rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-queenside",
+      "fenKey": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "c1f4",
+      "expectedByLine": {
+        "london-queenside": "c1f4"
+      },
+      "nextNodeId": "london-system:rnbqkbnr/pp2pppp/8/2pp4/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c1f4",
+          "fenKey": "rnbqkbnr/ppp1pppp/8/3p4/3P1B2/8/PPP1PPPP/RN1QKBNR b KQkq -",
+          "uci": "c7c5",
+          "weight": 1,
+          "lineId": "london-queenside",
+          "nextNodeId": "london-system:rnbqkbnr/pp2pppp/8/2pp4/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bf4: Develop the bishop onto an active diagonal. The Queenside Pressure line shows one way to carry out this plan.",
+        "vi": "Nước Bf4: Đưa tượng c1 ra ngoài chuỗi tốt. Sức ép cánh hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c1",
+          "to": "f4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c1",
+        "f4"
+      ]
+    },
+    {
+      "id": "london-system:rnbqkbnr/pp2pppp/8/2pp4/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-queenside",
+      "fenKey": "rnbqkbnr/pp2pppp/8/2pp4/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq -",
+      "expectedUci": "e2e3",
+      "expectedByLine": {
+        "london-queenside": "e2e3"
+      },
+      "nextNodeId": "london-system:r1bqkbnr/pp2pppp/2n5/2pp4/3P1B2/4P3/PPP2PPP/RN1QKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e2e3",
+          "fenKey": "rnbqkbnr/pp2pppp/8/2pp4/3P1B2/4P3/PPP2PPP/RN1QKBNR b KQkq -",
+          "uci": "b8c6",
+          "weight": 1,
+          "lineId": "london-queenside",
+          "nextNodeId": "london-system:r1bqkbnr/pp2pppp/2n5/2pp4/3P1B2/4P3/PPP2PPP/RN1QKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e3: Use the pawn to contest or reinforce central squares. The Queenside Pressure line shows one way to carry out this plan.",
+        "vi": "Nước e3: Củng cố trung tâm và mở đường cho tượng f1. Sức ép cánh hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e2",
+          "to": "e3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "london-system:r1bqkbnr/pp2pppp/2n5/2pp4/3P1B2/4P3/PPP2PPP/RN1QKBNR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-queenside",
+      "fenKey": "r1bqkbnr/pp2pppp/2n5/2pp4/3P1B2/4P3/PPP2PPP/RN1QKBNR w KQkq -",
+      "expectedUci": "c2c3",
+      "expectedByLine": {
+        "london-queenside": "c2c3"
+      },
+      "nextNodeId": "london-system:r1b1kbnr/pp2pppp/1qn5/2pp4/3P1B2/2P1P3/PP3PPP/RN1QKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c2c3",
+          "fenKey": "r1bqkbnr/pp2pppp/2n5/2pp4/3P1B2/2P1P3/PP3PPP/RN1QKBNR b KQkq -",
+          "uci": "d8b6",
+          "weight": 1,
+          "lineId": "london-queenside",
+          "nextNodeId": "london-system:r1b1kbnr/pp2pppp/1qn5/2pp4/3P1B2/2P1P3/PP3PPP/RN1QKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "c3: Use the pawn to contest or reinforce central squares. The Queenside Pressure line shows one way to carry out this plan.",
+        "vi": "Nước c3: Xây dựng cấu trúc tốt hỗ trợ tượng f4. Sức ép cánh hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c2",
+          "to": "c3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "london-system:r1b1kbnr/pp2pppp/1qn5/2pp4/3P1B2/2P1P3/PP3PPP/RN1QKBNR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-queenside",
+      "fenKey": "r1b1kbnr/pp2pppp/1qn5/2pp4/3P1B2/2P1P3/PP3PPP/RN1QKBNR w KQkq -",
+      "expectedUci": "d1b3",
+      "expectedByLine": {
+        "london-queenside": "d1b3"
+      },
+      "nextNodeId": "london-system:r1b1kbnr/pp2pppp/1qn5/3p4/2pP1B2/1QP1P3/PP3PPP/RN2KBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d1b3",
+          "fenKey": "r1b1kbnr/pp2pppp/1qn5/2pp4/3P1B2/1QP1P3/PP3PPP/RN2KBNR b KQkq -",
+          "uci": "c5c4",
+          "weight": 1,
+          "lineId": "london-queenside",
+          "nextNodeId": "london-system:r1b1kbnr/pp2pppp/1qn5/3p4/2pP1B2/1QP1P3/PP3PPP/RN2KBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Qb3: Improve the piece while keeping the position coordinated. The Queenside Pressure line shows one way to carry out this plan.",
+        "vi": "Nước Qb3: Đưa mã đến ô phát triển tự nhiên. Sức ép cánh hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d1",
+          "to": "b3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d1",
+        "b3"
+      ]
+    },
+    {
+      "id": "london-system:r1b1kbnr/pp2pppp/1qn5/3p4/2pP1B2/1QP1P3/PP3PPP/RN2KBNR w KQkq -",
+      "openingId": "london-system",
+      "lineId": "london-queenside",
+      "fenKey": "r1b1kbnr/pp2pppp/1qn5/3p4/2pP1B2/1QP1P3/PP3PPP/RN2KBNR w KQkq -",
+      "expectedUci": "b3c2",
+      "expectedByLine": {
+        "london-queenside": "b3c2"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b3c2",
+          "fenKey": "r1b1kbnr/pp2pppp/1qn5/3p4/2pP1B2/2P1P3/PPQ2PPP/RN2KBNR b KQkq -",
+          "uci": "c8f5",
+          "weight": 1,
+          "lineId": "london-queenside"
+        }
+      ],
+      "explanation": {
+        "en": "Qc2: Improve the piece while keeping the position coordinated. The Queenside Pressure line shows one way to carry out this plan.",
+        "vi": "Nước Qc2: Tiếp tục hoàn thiện thế trận trước khi mở trung tâm. Sức ép cánh hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b3",
+          "to": "c2",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b3",
+        "c2"
+      ]
+    }
+  ]
+}

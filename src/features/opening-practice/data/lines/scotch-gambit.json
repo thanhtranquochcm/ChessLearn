@@ -1,0 +1,253 @@
+{
+  "id": "scotch-gambit",
+  "openingId": "scotch-game",
+  "name": "Scotch Gambit",
+  "nameVi": "Gambit Scotch",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "scotch-game:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "scotch-game:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "scotch-game",
+      "lineId": "scotch-gambit",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "e2e4",
+      "expectedByLine": {
+        "scotch-gambit": "e2e4"
+      },
+      "nextNodeId": "scotch-game:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "d2d4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "d4 cũng tranh trung tâm tốt, nhưng tạo thành khai cuộc khác."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Tốt biên chưa giúp tranh trung tâm. Hãy ưu tiên e4 và phát triển quân."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "e2e4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+          "uci": "e7e5",
+          "weight": 1,
+          "lineId": "scotch-gambit",
+          "nextNodeId": "scotch-game:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e4: Use the pawn to contest or reinforce central squares. The Scotch Gambit line shows one way to carry out this plan.",
+        "vi": "Nước e4: Chiếm trung tâm và chuẩn bị mở cột d. Gambit Scotch là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e2",
+        "e4"
+      ]
+    },
+    {
+      "id": "scotch-game:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "openingId": "scotch-game",
+      "lineId": "scotch-gambit",
+      "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "expectedUci": "g1f3",
+      "expectedByLine": {
+        "scotch-gambit": "g1f3"
+      },
+      "nextNodeId": "scotch-game:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g1f3",
+          "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -",
+          "uci": "b8c6",
+          "weight": 1,
+          "lineId": "scotch-gambit",
+          "nextNodeId": "scotch-game:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf3: Develop the knight toward the center and increase its influence. The Scotch Gambit line shows one way to carry out this plan.",
+        "vi": "Nước Nf3: Phát triển mã trước khi đẩy tốt trung tâm. Gambit Scotch là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g1",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g1",
+        "f3"
+      ]
+    },
+    {
+      "id": "scotch-game:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "openingId": "scotch-game",
+      "lineId": "scotch-gambit",
+      "fenKey": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "expectedUci": "d2d4",
+      "expectedByLine": {
+        "scotch-gambit": "d2d4"
+      },
+      "nextNodeId": "scotch-game:r1bqkbnr/pppp1ppp/2n5/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d2d4",
+          "fenKey": "r1bqkbnr/pppp1ppp/2n5/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+          "uci": "e5d4",
+          "weight": 1,
+          "lineId": "scotch-gambit",
+          "nextNodeId": "scotch-game:r1bqkbnr/pppp1ppp/2n5/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d4: Use the pawn to contest or reinforce central squares. The Scotch Gambit line shows one way to carry out this plan.",
+        "vi": "Nước d4: Đổi tốt để mở trung tâm sớm. Gambit Scotch là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d2",
+          "to": "d4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d2",
+        "d4"
+      ]
+    },
+    {
+      "id": "scotch-game:r1bqkbnr/pppp1ppp/2n5/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+      "openingId": "scotch-game",
+      "lineId": "scotch-gambit",
+      "fenKey": "r1bqkbnr/pppp1ppp/2n5/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+      "expectedUci": "f1c4",
+      "expectedByLine": {
+        "scotch-gambit": "f1c4"
+      },
+      "nextNodeId": "scotch-game:r1bqkb1r/pppp1ppp/2n2n2/8/2BpP3/5N2/PPP2PPP/RNBQK2R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f1c4",
+          "fenKey": "r1bqkbnr/pppp1ppp/2n5/8/2BpP3/5N2/PPP2PPP/RNBQK2R b KQkq -",
+          "uci": "g8f6",
+          "weight": 1,
+          "lineId": "scotch-gambit",
+          "nextNodeId": "scotch-game:r1bqkb1r/pppp1ppp/2n2n2/8/2BpP3/5N2/PPP2PPP/RNBQK2R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bc4: Develop the bishop onto an active diagonal. The Scotch Gambit line shows one way to carry out this plan.",
+        "vi": "Nước Bc4: Dùng mã lấy lại tốt và chiếm ô trung tâm. Gambit Scotch là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f1",
+          "to": "c4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f1",
+        "c4"
+      ]
+    },
+    {
+      "id": "scotch-game:r1bqkb1r/pppp1ppp/2n2n2/8/2BpP3/5N2/PPP2PPP/RNBQK2R w KQkq -",
+      "openingId": "scotch-game",
+      "lineId": "scotch-gambit",
+      "fenKey": "r1bqkb1r/pppp1ppp/2n2n2/8/2BpP3/5N2/PPP2PPP/RNBQK2R w KQkq -",
+      "expectedUci": "e4e5",
+      "expectedByLine": {
+        "scotch-gambit": "e4e5"
+      },
+      "nextNodeId": "scotch-game:r1bqkb1r/ppp2ppp/2n2n2/3pP3/2Bp4/5N2/PPP2PPP/RNBQK2R w KQkq d6",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e4e5",
+          "fenKey": "r1bqkb1r/pppp1ppp/2n2n2/4P3/2Bp4/5N2/PPP2PPP/RNBQK2R b KQkq -",
+          "uci": "d7d5",
+          "weight": 1,
+          "lineId": "scotch-gambit",
+          "nextNodeId": "scotch-game:r1bqkb1r/ppp2ppp/2n2n2/3pP3/2Bp4/5N2/PPP2PPP/RNBQK2R w KQkq d6"
+        }
+      ],
+      "explanation": {
+        "en": "e5: Use the pawn to contest or reinforce central squares. The Scotch Gambit line shows one way to carry out this plan.",
+        "vi": "Nước e5: Phát triển quân nhẹ, đồng thời bảo vệ trung tâm. Gambit Scotch là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e4",
+          "to": "e5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "id": "scotch-game:r1bqkb1r/ppp2ppp/2n2n2/3pP3/2Bp4/5N2/PPP2PPP/RNBQK2R w KQkq d6",
+      "openingId": "scotch-game",
+      "lineId": "scotch-gambit",
+      "fenKey": "r1bqkb1r/ppp2ppp/2n2n2/3pP3/2Bp4/5N2/PPP2PPP/RNBQK2R w KQkq d6",
+      "expectedUci": "e5f6",
+      "expectedByLine": {
+        "scotch-gambit": "e5f6"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e5f6",
+          "fenKey": "r1bqkb1r/ppp2ppp/2n2P2/3p4/2Bp4/5N2/PPP2PPP/RNBQK2R b KQkq -",
+          "uci": "d5c4",
+          "weight": 1,
+          "lineId": "scotch-gambit"
+        }
+      ],
+      "explanation": {
+        "en": "exf6: Use the pawn to contest or reinforce central squares. The Scotch Gambit line shows one way to carry out this plan.",
+        "vi": "Nước exf6: Chọn cách tiếp tục phát triển thay vì đẩy tốt vô cớ. Gambit Scotch là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e5",
+          "to": "f6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e5",
+        "f6"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": "qg-declined",
+  "openingId": "queens-gambit",
+  "name": "Queen's Gambit Declined",
+  "nameVi": "Từ chối Gambit Hậu",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "queens-gambit:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "queens-gambit:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "queens-gambit",
+      "lineId": "qg-declined",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "d2d4",
+      "expectedByLine": {
+        "qg-declined": "d2d4"
+      },
+      "nextNodeId": "queens-gambit:rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "e2e4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "e4 là nước mở đầu hoàn toàn tốt; nó chỉ dẫn đến khai cuộc khác."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Đi tốt biên trước khi tranh trung tâm nhường không gian cho Đen."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "d2d4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+          "uci": "d7d5",
+          "weight": 1,
+          "lineId": "qg-declined",
+          "nextNodeId": "queens-gambit:rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d4: Use the pawn to contest or reinforce central squares. The Queen's Gambit Declined line shows one way to carry out this plan.",
+        "vi": "Nước d4: Chiếm trung tâm bằng tốt d. Từ chối Gambit Hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d2",
+          "to": "d4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d2",
+        "d4"
+      ]
+    },
+    {
+      "id": "queens-gambit:rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "openingId": "queens-gambit",
+      "lineId": "qg-declined",
+      "fenKey": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "c2c4",
+      "expectedByLine": {
+        "qg-declined": "c2c4"
+      },
+      "nextNodeId": "queens-gambit:rnbqkbnr/ppp2ppp/4p3/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c2c4",
+          "fenKey": "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+          "uci": "e7e6",
+          "weight": 1,
+          "lineId": "qg-declined",
+          "nextNodeId": "queens-gambit:rnbqkbnr/ppp2ppp/4p3/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "c4: Use the pawn to contest or reinforce central squares. The Queen's Gambit Declined line shows one way to carry out this plan.",
+        "vi": "Nước c4: Thách thức trung tâm bằng tốt c. Từ chối Gambit Hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c2",
+          "to": "c4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c2",
+        "c4"
+      ]
+    },
+    {
+      "id": "queens-gambit:rnbqkbnr/ppp2ppp/4p3/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "openingId": "queens-gambit",
+      "lineId": "qg-declined",
+      "fenKey": "rnbqkbnr/ppp2ppp/4p3/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "b1c3",
+      "expectedByLine": {
+        "qg-declined": "b1c3"
+      },
+      "nextNodeId": "queens-gambit:rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b1c3",
+          "fenKey": "rnbqkbnr/ppp2ppp/4p3/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+          "uci": "g8f6",
+          "weight": 1,
+          "lineId": "qg-declined",
+          "nextNodeId": "queens-gambit:rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nc3: Develop the knight toward the center and increase its influence. The Queen's Gambit Declined line shows one way to carry out this plan.",
+        "vi": "Nước Nc3: Phát triển mã và hỗ trợ ô d5. Từ chối Gambit Hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b1",
+          "to": "c3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b1",
+        "c3"
+      ]
+    },
+    {
+      "id": "queens-gambit:rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+      "openingId": "queens-gambit",
+      "lineId": "qg-declined",
+      "fenKey": "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+      "expectedUci": "c1g5",
+      "expectedByLine": {
+        "qg-declined": "c1g5"
+      },
+      "nextNodeId": "queens-gambit:rnbqk2r/ppp1bppp/4pn2/3p2B1/2PP4/2N5/PP2PPPP/R2QKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c1g5",
+          "fenKey": "rnbqkb1r/ppp2ppp/4pn2/3p2B1/2PP4/2N5/PP2PPPP/R2QKBNR b KQkq -",
+          "uci": "f8e7",
+          "weight": 1,
+          "lineId": "qg-declined",
+          "nextNodeId": "queens-gambit:rnbqk2r/ppp1bppp/4pn2/3p2B1/2PP4/2N5/PP2PPPP/R2QKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bg5: Develop the bishop onto an active diagonal. The Queen's Gambit Declined line shows one way to carry out this plan.",
+        "vi": "Nước Bg5: Phát triển tượng để ghim hoặc gây sức ép lên mã. Từ chối Gambit Hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c1",
+          "to": "g5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c1",
+        "g5"
+      ]
+    },
+    {
+      "id": "queens-gambit:rnbqk2r/ppp1bppp/4pn2/3p2B1/2PP4/2N5/PP2PPPP/R2QKBNR w KQkq -",
+      "openingId": "queens-gambit",
+      "lineId": "qg-declined",
+      "fenKey": "rnbqk2r/ppp1bppp/4pn2/3p2B1/2PP4/2N5/PP2PPPP/R2QKBNR w KQkq -",
+      "expectedUci": "e2e3",
+      "expectedByLine": {
+        "qg-declined": "e2e3"
+      },
+      "nextNodeId": "queens-gambit:rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N1P3/PP3PPP/R2QKBNR w KQ -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e2e3",
+          "fenKey": "rnbqk2r/ppp1bppp/4pn2/3p2B1/2PP4/2N1P3/PP3PPP/R2QKBNR b KQkq -",
+          "uci": "e8g8",
+          "weight": 1,
+          "lineId": "qg-declined",
+          "nextNodeId": "queens-gambit:rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N1P3/PP3PPP/R2QKBNR w KQ -"
+        }
+      ],
+      "explanation": {
+        "en": "e3: Use the pawn to contest or reinforce central squares. The Queen's Gambit Declined line shows one way to carry out this plan.",
+        "vi": "Nước e3: Củng cố trung tâm và mở đường nhập thành. Từ chối Gambit Hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e2",
+          "to": "e3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "id": "queens-gambit:rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N1P3/PP3PPP/R2QKBNR w KQ -",
+      "openingId": "queens-gambit",
+      "lineId": "qg-declined",
+      "fenKey": "rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N1P3/PP3PPP/R2QKBNR w KQ -",
+      "expectedUci": "g1f3",
+      "expectedByLine": {
+        "qg-declined": "g1f3"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g1f3",
+          "fenKey": "rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N1PN2/PP3PPP/R2QKB1R b KQ -",
+          "uci": "h7h6",
+          "weight": 1,
+          "lineId": "qg-declined"
+        }
+      ],
+      "explanation": {
+        "en": "Nf3: Develop the knight toward the center and increase its influence. The Queen's Gambit Declined line shows one way to carry out this plan.",
+        "vi": "Nước Nf3: Hoàn tất phát triển quân nhẹ. Từ chối Gambit Hậu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g1",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g1",
+        "f3"
+      ]
+    }
+  ]
+}

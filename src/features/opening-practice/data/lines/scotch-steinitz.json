@@ -1,0 +1,253 @@
+{
+  "id": "scotch-steinitz",
+  "openingId": "scotch-game",
+  "name": "Steinitz Variation",
+  "nameVi": "Biến Steinitz",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "scotch-game:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "scotch-game:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "scotch-game",
+      "lineId": "scotch-steinitz",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "e2e4",
+      "expectedByLine": {
+        "scotch-steinitz": "e2e4"
+      },
+      "nextNodeId": "scotch-game:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "d2d4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "d4 cũng tranh trung tâm tốt, nhưng tạo thành khai cuộc khác."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Tốt biên chưa giúp tranh trung tâm. Hãy ưu tiên e4 và phát triển quân."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "e2e4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+          "uci": "e7e5",
+          "weight": 1,
+          "lineId": "scotch-steinitz",
+          "nextNodeId": "scotch-game:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e4: Use the pawn to contest or reinforce central squares. The Steinitz Variation line shows one way to carry out this plan.",
+        "vi": "Nước e4: Chiếm trung tâm và chuẩn bị mở cột d. Biến Steinitz là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e2",
+        "e4"
+      ]
+    },
+    {
+      "id": "scotch-game:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "openingId": "scotch-game",
+      "lineId": "scotch-steinitz",
+      "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "expectedUci": "g1f3",
+      "expectedByLine": {
+        "scotch-steinitz": "g1f3"
+      },
+      "nextNodeId": "scotch-game:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g1f3",
+          "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -",
+          "uci": "b8c6",
+          "weight": 1,
+          "lineId": "scotch-steinitz",
+          "nextNodeId": "scotch-game:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf3: Develop the knight toward the center and increase its influence. The Steinitz Variation line shows one way to carry out this plan.",
+        "vi": "Nước Nf3: Phát triển mã trước khi đẩy tốt trung tâm. Biến Steinitz là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g1",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g1",
+        "f3"
+      ]
+    },
+    {
+      "id": "scotch-game:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "openingId": "scotch-game",
+      "lineId": "scotch-steinitz",
+      "fenKey": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "expectedUci": "d2d4",
+      "expectedByLine": {
+        "scotch-steinitz": "d2d4"
+      },
+      "nextNodeId": "scotch-game:r1bqkbnr/pppp1ppp/2n5/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d2d4",
+          "fenKey": "r1bqkbnr/pppp1ppp/2n5/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+          "uci": "e5d4",
+          "weight": 1,
+          "lineId": "scotch-steinitz",
+          "nextNodeId": "scotch-game:r1bqkbnr/pppp1ppp/2n5/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d4: Use the pawn to contest or reinforce central squares. The Steinitz Variation line shows one way to carry out this plan.",
+        "vi": "Nước d4: Đổi tốt để mở trung tâm sớm. Biến Steinitz là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d2",
+          "to": "d4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d2",
+        "d4"
+      ]
+    },
+    {
+      "id": "scotch-game:r1bqkbnr/pppp1ppp/2n5/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+      "openingId": "scotch-game",
+      "lineId": "scotch-steinitz",
+      "fenKey": "r1bqkbnr/pppp1ppp/2n5/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+      "expectedUci": "f3d4",
+      "expectedByLine": {
+        "scotch-steinitz": "f3d4"
+      },
+      "nextNodeId": "scotch-game:r1bqkbnr/ppp2ppp/2np4/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f3d4",
+          "fenKey": "r1bqkbnr/pppp1ppp/2n5/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq -",
+          "uci": "d7d6",
+          "weight": 1,
+          "lineId": "scotch-steinitz",
+          "nextNodeId": "scotch-game:r1bqkbnr/ppp2ppp/2np4/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nxd4: Develop the knight toward the center and increase its influence. The Steinitz Variation line shows one way to carry out this plan.",
+        "vi": "Nước Nxd4: Dùng mã lấy lại tốt và chiếm ô trung tâm. Biến Steinitz là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f3",
+          "to": "d4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f3",
+        "d4"
+      ]
+    },
+    {
+      "id": "scotch-game:r1bqkbnr/ppp2ppp/2np4/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq -",
+      "openingId": "scotch-game",
+      "lineId": "scotch-steinitz",
+      "fenKey": "r1bqkbnr/ppp2ppp/2np4/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq -",
+      "expectedUci": "b1c3",
+      "expectedByLine": {
+        "scotch-steinitz": "b1c3"
+      },
+      "nextNodeId": "scotch-game:r2qkbnr/pppb1ppp/2np4/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b1c3",
+          "fenKey": "r1bqkbnr/ppp2ppp/2np4/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq -",
+          "uci": "c8d7",
+          "weight": 1,
+          "lineId": "scotch-steinitz",
+          "nextNodeId": "scotch-game:r2qkbnr/pppb1ppp/2np4/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nc3: Develop the knight toward the center and increase its influence. The Steinitz Variation line shows one way to carry out this plan.",
+        "vi": "Nước Nc3: Phát triển quân nhẹ, đồng thời bảo vệ trung tâm. Biến Steinitz là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b1",
+          "to": "c3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b1",
+        "c3"
+      ]
+    },
+    {
+      "id": "scotch-game:r2qkbnr/pppb1ppp/2np4/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq -",
+      "openingId": "scotch-game",
+      "lineId": "scotch-steinitz",
+      "fenKey": "r2qkbnr/pppb1ppp/2np4/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq -",
+      "expectedUci": "c1e3",
+      "expectedByLine": {
+        "scotch-steinitz": "c1e3"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c1e3",
+          "fenKey": "r2qkbnr/pppb1ppp/2np4/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b KQkq -",
+          "uci": "g8f6",
+          "weight": 1,
+          "lineId": "scotch-steinitz"
+        }
+      ],
+      "explanation": {
+        "en": "Be3: Develop the bishop onto an active diagonal. The Steinitz Variation line shows one way to carry out this plan.",
+        "vi": "Nước Be3: Chọn cách tiếp tục phát triển thay vì đẩy tốt vô cớ. Biến Steinitz là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c1",
+          "to": "e3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c1",
+        "e3"
+      ]
+    }
+  ]
+}

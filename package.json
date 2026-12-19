@@ -1,0 +1,84 @@
+{
+  "name": "tempo-chess",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "desktop:prepare": "npm run build && node scripts/prepare-desktop.mjs",
+    "desktop": "npm run desktop:prepare && electron desktop",
+    "desktop:pack": "npm run desktop:prepare && electron-builder --win nsis",
+    "start": "next start",
+    "test": "tsx --test tests/*.test.ts",
+    "import:puzzles": "tsx scripts/import-puzzles.mts",
+    "validate:openings": "tsx scripts/validate-openings.mts",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2",
+    "chess.js": "1",
+    "next": "16",
+    "react": "19",
+    "react-chessboard": "5",
+    "react-dom": "19",
+    "stockfish": "17.1.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "latest",
+    "@playwright/test": "1",
+    "@types/node": "22",
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "prettier": "3",
+    "sharp": "^0.35.6",
+    "tsx": "4",
+    "typescript": "5"
+  },
+  "build": {
+    "appId": "com.tempochess.desktop",
+    "productName": "Tempo Chess",
+    "directories": {
+      "app": "desktop",
+      "output": "release"
+    },
+    "files": [
+      "main.cjs",
+      "assets/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": ".next/standalone",
+        "to": "tempo-server",
+        "filter": [
+          "**/*",
+          "!.env*"
+        ]
+      }
+    ],
+    "win": {
+      "icon": "desktop/assets/tempo.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "signAndEditExecutable": true
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "Tempo Chess",
+      "runAfterFinish": false,
+      "license": "LICENSE"
+    }
+  }
+}

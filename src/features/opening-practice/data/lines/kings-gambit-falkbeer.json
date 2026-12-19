@@ -1,0 +1,253 @@
+{
+  "id": "kings-gambit-falkbeer",
+  "openingId": "kings-gambit",
+  "name": "Falkbeer Countergambit",
+  "nameVi": "Phản gambit Falkbeer",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "kings-gambit:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "kings-gambit:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "kings-gambit",
+      "lineId": "kings-gambit-falkbeer",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "e2e4",
+      "expectedByLine": {
+        "kings-gambit-falkbeer": "e2e4"
+      },
+      "nextNodeId": "kings-gambit:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "d2d4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "d4 là nước mở trung tâm hợp lý, nhưng không dẫn đến King's Gambit."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Đi tốt biên không tạo được đòn tấn công. Hãy ưu tiên trung tâm và phát triển quân."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "e2e4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+          "uci": "e7e5",
+          "weight": 1,
+          "lineId": "kings-gambit-falkbeer",
+          "nextNodeId": "kings-gambit:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e4: Use the pawn to contest or reinforce central squares. The Falkbeer Countergambit line shows one way to carry out this plan.",
+        "vi": "Nước e4: Chiếm trung tâm để mở đường cho gambit. Phản gambit Falkbeer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e2",
+        "e4"
+      ]
+    },
+    {
+      "id": "kings-gambit:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "openingId": "kings-gambit",
+      "lineId": "kings-gambit-falkbeer",
+      "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "expectedUci": "f2f4",
+      "expectedByLine": {
+        "kings-gambit-falkbeer": "f2f4"
+      },
+      "nextNodeId": "kings-gambit:rnbqkbnr/pppp1ppp/8/8/4Pp2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f2f4",
+          "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4PP2/8/PPPP2PP/RNBQKBNR b KQkq -",
+          "uci": "e5f4",
+          "weight": 1,
+          "lineId": "kings-gambit-falkbeer",
+          "nextNodeId": "kings-gambit:rnbqkbnr/pppp1ppp/8/8/4Pp2/8/PPPP2PP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "f4: Use the pawn to contest or reinforce central squares. The Falkbeer Countergambit line shows one way to carry out this plan.",
+        "vi": "Nước f4: Đẩy tốt f để đổi lợi thế vật chất lấy nhịp phát triển. Phản gambit Falkbeer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f2",
+          "to": "f4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f2",
+        "f4"
+      ]
+    },
+    {
+      "id": "kings-gambit:rnbqkbnr/pppp1ppp/8/8/4Pp2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "openingId": "kings-gambit",
+      "lineId": "kings-gambit-falkbeer",
+      "fenKey": "rnbqkbnr/pppp1ppp/8/8/4Pp2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "expectedUci": "g1f3",
+      "expectedByLine": {
+        "kings-gambit-falkbeer": "g1f3"
+      },
+      "nextNodeId": "kings-gambit:rnbqkbnr/ppp2ppp/3p4/8/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g1f3",
+          "fenKey": "rnbqkbnr/pppp1ppp/8/8/4Pp2/5N2/PPPP2PP/RNBQKB1R b KQkq -",
+          "uci": "d7d6",
+          "weight": 1,
+          "lineId": "kings-gambit-falkbeer",
+          "nextNodeId": "kings-gambit:rnbqkbnr/ppp2ppp/3p4/8/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf3: Develop the knight toward the center and increase its influence. The Falkbeer Countergambit line shows one way to carry out this plan.",
+        "vi": "Nước Nf3: Phát triển mã và chuẩn bị nhập thành nhanh. Phản gambit Falkbeer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g1",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g1",
+        "f3"
+      ]
+    },
+    {
+      "id": "kings-gambit:rnbqkbnr/ppp2ppp/3p4/8/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq -",
+      "openingId": "kings-gambit",
+      "lineId": "kings-gambit-falkbeer",
+      "fenKey": "rnbqkbnr/ppp2ppp/3p4/8/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq -",
+      "expectedUci": "d2d4",
+      "expectedByLine": {
+        "kings-gambit-falkbeer": "d2d4"
+      },
+      "nextNodeId": "kings-gambit:rnbqkbnr/ppp2p1p/3p4/6p1/3PPp2/5N2/PPP3PP/RNBQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d2d4",
+          "fenKey": "rnbqkbnr/ppp2ppp/3p4/8/3PPp2/5N2/PPP3PP/RNBQKB1R b KQkq -",
+          "uci": "g7g5",
+          "weight": 1,
+          "lineId": "kings-gambit-falkbeer",
+          "nextNodeId": "kings-gambit:rnbqkbnr/ppp2p1p/3p4/6p1/3PPp2/5N2/PPP3PP/RNBQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d4: Use the pawn to contest or reinforce central squares. The Falkbeer Countergambit line shows one way to carry out this plan.",
+        "vi": "Nước d4: Mở cột h hoặc d để tạo sức ép. Phản gambit Falkbeer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d2",
+          "to": "d4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d2",
+        "d4"
+      ]
+    },
+    {
+      "id": "kings-gambit:rnbqkbnr/ppp2p1p/3p4/6p1/3PPp2/5N2/PPP3PP/RNBQKB1R w KQkq -",
+      "openingId": "kings-gambit",
+      "lineId": "kings-gambit-falkbeer",
+      "fenKey": "rnbqkbnr/ppp2p1p/3p4/6p1/3PPp2/5N2/PPP3PP/RNBQKB1R w KQkq -",
+      "expectedUci": "h2h4",
+      "expectedByLine": {
+        "kings-gambit-falkbeer": "h2h4"
+      },
+      "nextNodeId": "kings-gambit:rnbqkbnr/ppp2p1p/3p4/8/3PPppP/5N2/PPP3P1/RNBQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "h2h4",
+          "fenKey": "rnbqkbnr/ppp2p1p/3p4/6p1/3PPp1P/5N2/PPP3P1/RNBQKB1R b KQkq -",
+          "uci": "g5g4",
+          "weight": 1,
+          "lineId": "kings-gambit-falkbeer",
+          "nextNodeId": "kings-gambit:rnbqkbnr/ppp2p1p/3p4/8/3PPppP/5N2/PPP3P1/RNBQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "h4: Use the pawn to contest or reinforce central squares. The Falkbeer Countergambit line shows one way to carry out this plan.",
+        "vi": "Nước h4: Đưa quân tấn công đến các ô hoạt động. Phản gambit Falkbeer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "h2",
+          "to": "h4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "h2",
+        "h4"
+      ]
+    },
+    {
+      "id": "kings-gambit:rnbqkbnr/ppp2p1p/3p4/8/3PPppP/5N2/PPP3P1/RNBQKB1R w KQkq -",
+      "openingId": "kings-gambit",
+      "lineId": "kings-gambit-falkbeer",
+      "fenKey": "rnbqkbnr/ppp2p1p/3p4/8/3PPppP/5N2/PPP3P1/RNBQKB1R w KQkq -",
+      "expectedUci": "f3g5",
+      "expectedByLine": {
+        "kings-gambit-falkbeer": "f3g5"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f3g5",
+          "fenKey": "rnbqkbnr/ppp2p1p/3p4/6N1/3PPppP/8/PPP3P1/RNBQKB1R b KQkq -",
+          "uci": "h7h6",
+          "weight": 1,
+          "lineId": "kings-gambit-falkbeer"
+        }
+      ],
+      "explanation": {
+        "en": "Ng5: Develop the knight toward the center and increase its influence. The Falkbeer Countergambit line shows one way to carry out this plan.",
+        "vi": "Nước Ng5: Tiếp tục phát triển và giữ thế chủ động. Phản gambit Falkbeer là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f3",
+          "to": "g5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f3",
+        "g5"
+      ]
+    }
+  ]
+}

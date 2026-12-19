@@ -1,0 +1,253 @@
+{
+  "id": "ruy-exchange",
+  "openingId": "ruy-lopez",
+  "name": "Exchange Variation",
+  "nameVi": "Biến đổi quân",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "ruy-lopez:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "ruy-lopez:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-exchange",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "e2e4",
+      "expectedByLine": {
+        "ruy-exchange": "e2e4"
+      },
+      "nextNodeId": "ruy-lopez:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "d2d4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "d4 là lựa chọn hợp lệ để tranh trung tâm, dù không đi vào cấu trúc Ruy Lopez."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Đi tốt biên trước khi phát triển quân làm mất nhịp. Hãy tranh trung tâm trước."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "e2e4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+          "uci": "e7e5",
+          "weight": 1,
+          "lineId": "ruy-exchange",
+          "nextNodeId": "ruy-lopez:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e4: Use the pawn to contest or reinforce central squares. The Exchange Variation line shows one way to carry out this plan.",
+        "vi": "Nước e4: Chiếm trung tâm bằng tốt e. Biến đổi quân là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e2",
+        "e4"
+      ]
+    },
+    {
+      "id": "ruy-lopez:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-exchange",
+      "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "expectedUci": "g1f3",
+      "expectedByLine": {
+        "ruy-exchange": "g1f3"
+      },
+      "nextNodeId": "ruy-lopez:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g1f3",
+          "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -",
+          "uci": "b8c6",
+          "weight": 1,
+          "lineId": "ruy-exchange",
+          "nextNodeId": "ruy-lopez:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf3: Develop the knight toward the center and increase its influence. The Exchange Variation line shows one way to carry out this plan.",
+        "vi": "Nước Nf3: Phát triển mã và gây sức ép lên tốt e5. Biến đổi quân là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g1",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g1",
+        "f3"
+      ]
+    },
+    {
+      "id": "ruy-lopez:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-exchange",
+      "fenKey": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "expectedUci": "f1b5",
+      "expectedByLine": {
+        "ruy-exchange": "f1b5"
+      },
+      "nextNodeId": "ruy-lopez:r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f1b5",
+          "fenKey": "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq -",
+          "uci": "a7a6",
+          "weight": 1,
+          "lineId": "ruy-exchange",
+          "nextNodeId": "ruy-lopez:r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bb5: Develop the bishop onto an active diagonal. The Exchange Variation line shows one way to carry out this plan.",
+        "vi": "Nước Bb5: Tượng gây áp lực lên mã bảo vệ trung tâm. Biến đổi quân là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f1",
+          "to": "b5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f1",
+        "b5"
+      ]
+    },
+    {
+      "id": "ruy-lopez:r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-exchange",
+      "fenKey": "r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "expectedUci": "b5c6",
+      "expectedByLine": {
+        "ruy-exchange": "b5c6"
+      },
+      "nextNodeId": "ruy-lopez:r1bqkbnr/1pp2ppp/p1p5/4p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b5c6",
+          "fenKey": "r1bqkbnr/1ppp1ppp/p1B5/4p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq -",
+          "uci": "d7c6",
+          "weight": 1,
+          "lineId": "ruy-exchange",
+          "nextNodeId": "ruy-lopez:r1bqkbnr/1pp2ppp/p1p5/4p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bxc6: Develop the bishop onto an active diagonal. The Exchange Variation line shows one way to carry out this plan.",
+        "vi": "Nước Bxc6: Lùi tượng về ô an toàn mà vẫn duy trì sức ép. Biến đổi quân là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b5",
+          "to": "c6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b5",
+        "c6"
+      ]
+    },
+    {
+      "id": "ruy-lopez:r1bqkbnr/1pp2ppp/p1p5/4p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-exchange",
+      "fenKey": "r1bqkbnr/1pp2ppp/p1p5/4p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "expectedUci": "d2d4",
+      "expectedByLine": {
+        "ruy-exchange": "d2d4"
+      },
+      "nextNodeId": "ruy-lopez:r1bqkbnr/1pp2ppp/p1p5/8/3pP3/5N2/PPP2PPP/RNBQK2R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d2d4",
+          "fenKey": "r1bqkbnr/1pp2ppp/p1p5/4p3/3PP3/5N2/PPP2PPP/RNBQK2R b KQkq -",
+          "uci": "e5d4",
+          "weight": 1,
+          "lineId": "ruy-exchange",
+          "nextNodeId": "ruy-lopez:r1bqkbnr/1pp2ppp/p1p5/8/3pP3/5N2/PPP2PPP/RNBQK2R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d4: Use the pawn to contest or reinforce central squares. The Exchange Variation line shows one way to carry out this plan.",
+        "vi": "Nước d4: Nhập thành để kết nối xe và bảo vệ vua. Biến đổi quân là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d2",
+          "to": "d4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d2",
+        "d4"
+      ]
+    },
+    {
+      "id": "ruy-lopez:r1bqkbnr/1pp2ppp/p1p5/8/3pP3/5N2/PPP2PPP/RNBQK2R w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-exchange",
+      "fenKey": "r1bqkbnr/1pp2ppp/p1p5/8/3pP3/5N2/PPP2PPP/RNBQK2R w KQkq -",
+      "expectedUci": "d1d4",
+      "expectedByLine": {
+        "ruy-exchange": "d1d4"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d1d4",
+          "fenKey": "r1bqkbnr/1pp2ppp/p1p5/8/3QP3/5N2/PPP2PPP/RNB1K2R b KQkq -",
+          "uci": "d8d4",
+          "weight": 1,
+          "lineId": "ruy-exchange"
+        }
+      ],
+      "explanation": {
+        "en": "Qxd4: Improve the piece while keeping the position coordinated. The Exchange Variation line shows one way to carry out this plan.",
+        "vi": "Nước Qxd4: Chuẩn bị củng cố trung tâm bằng xe và tốt cánh hậu. Biến đổi quân là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d1",
+          "to": "d4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d1",
+        "d4"
+      ]
+    }
+  ]
+}

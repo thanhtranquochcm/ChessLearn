@@ -1,0 +1,245 @@
+{
+  "id": "caro-classical",
+  "openingId": "caro-kann",
+  "name": "Classical",
+  "nameVi": "Classical",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+  "rootNodeId": "caro-kann:rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+  "nodes": [
+    {
+      "id": "caro-kann:rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "openingId": "caro-kann",
+      "lineId": "caro-classical",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "expectedUci": "c7c6",
+      "expectedByLine": {
+        "caro-classical": "c7c6"
+      },
+      "nextNodeId": "caro-kann:rnbqkbnr/pp1ppppp/2p5/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "e7e6",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "...e6 là cách phòng thủ chắc chắn, nhưng hình thành French Defense."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a7a6",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "...a6 không tranh trung tâm. Hãy chuẩn bị ...d5 bằng ...c6."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "c7c6",
+          "fenKey": "rnbqkbnr/pp1ppppp/2p5/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+          "uci": "d2d4",
+          "weight": 1,
+          "lineId": "caro-classical",
+          "nextNodeId": "caro-kann:rnbqkbnr/pp1ppppp/2p5/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "c6: Use the pawn to contest or reinforce central squares. The Classical line shows one way to carry out this plan.",
+        "vi": "Nước c6: Hỗ trợ ...d5 mà không khóa tượng c8. Classical là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c7",
+          "to": "c6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c7",
+        "c6"
+      ]
+    },
+    {
+      "id": "caro-kann:rnbqkbnr/pp1ppppp/2p5/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "openingId": "caro-kann",
+      "lineId": "caro-classical",
+      "fenKey": "rnbqkbnr/pp1ppppp/2p5/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "expectedUci": "d7d5",
+      "expectedByLine": {
+        "caro-classical": "d7d5"
+      },
+      "nextNodeId": "caro-kann:rnbqkbnr/pp2pppp/2p5/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d7d5",
+          "fenKey": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+          "uci": "b1c3",
+          "weight": 1,
+          "lineId": "caro-classical",
+          "nextNodeId": "caro-kann:rnbqkbnr/pp2pppp/2p5/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d5: Use the pawn to contest or reinforce central squares. The Classical line shows one way to carry out this plan.",
+        "vi": "Nước d5: Thách thức tốt trung tâm của Trắng. Classical là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d7",
+          "to": "d5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d7",
+        "d5"
+      ]
+    },
+    {
+      "id": "caro-kann:rnbqkbnr/pp2pppp/2p5/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq -",
+      "openingId": "caro-kann",
+      "lineId": "caro-classical",
+      "fenKey": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq -",
+      "expectedUci": "d5e4",
+      "expectedByLine": {
+        "caro-classical": "d5e4"
+      },
+      "nextNodeId": "caro-kann:rnbqkbnr/pp2pppp/2p5/8/3PN3/8/PPP2PPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d5e4",
+          "fenKey": "rnbqkbnr/pp2pppp/2p5/8/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+          "uci": "c3e4",
+          "weight": 1,
+          "lineId": "caro-classical",
+          "nextNodeId": "caro-kann:rnbqkbnr/pp2pppp/2p5/8/3PN3/8/PPP2PPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "dxe4: Use the pawn to contest or reinforce central squares. The Classical line shows one way to carry out this plan.",
+        "vi": "Nước dxe4: Phát triển quân nhẹ và giữ cấu trúc tốt vững. Classical là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d5",
+          "to": "e4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d5",
+        "e4"
+      ]
+    },
+    {
+      "id": "caro-kann:rnbqkbnr/pp2pppp/2p5/8/3PN3/8/PPP2PPP/R1BQKBNR b KQkq -",
+      "openingId": "caro-kann",
+      "lineId": "caro-classical",
+      "fenKey": "rnbqkbnr/pp2pppp/2p5/8/3PN3/8/PPP2PPP/R1BQKBNR b KQkq -",
+      "expectedUci": "c8f5",
+      "expectedByLine": {
+        "caro-classical": "c8f5"
+      },
+      "nextNodeId": "caro-kann:rn1qkbnr/pp2pppp/2p5/5b2/3P4/6N1/PPP2PPP/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c8f5",
+          "fenKey": "rn1qkbnr/pp2pppp/2p5/5b2/3PN3/8/PPP2PPP/R1BQKBNR w KQkq -",
+          "uci": "e4g3",
+          "weight": 1,
+          "lineId": "caro-classical",
+          "nextNodeId": "caro-kann:rn1qkbnr/pp2pppp/2p5/5b2/3P4/6N1/PPP2PPP/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bf5: Develop the bishop onto an active diagonal. The Classical line shows one way to carry out this plan.",
+        "vi": "Nước Bf5: Đưa tượng ra ngoài chuỗi tốt trước khi đóng vị trí. Classical là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c8",
+          "to": "f5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c8",
+        "f5"
+      ]
+    },
+    {
+      "id": "caro-kann:rn1qkbnr/pp2pppp/2p5/5b2/3P4/6N1/PPP2PPP/R1BQKBNR b KQkq -",
+      "openingId": "caro-kann",
+      "lineId": "caro-classical",
+      "fenKey": "rn1qkbnr/pp2pppp/2p5/5b2/3P4/6N1/PPP2PPP/R1BQKBNR b KQkq -",
+      "expectedUci": "f5g6",
+      "expectedByLine": {
+        "caro-classical": "f5g6"
+      },
+      "nextNodeId": "caro-kann:rn1qkbnr/pp2pppp/2p3b1/8/3P3P/6N1/PPP2PP1/R1BQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f5g6",
+          "fenKey": "rn1qkbnr/pp2pppp/2p3b1/8/3P4/6N1/PPP2PPP/R1BQKBNR w KQkq -",
+          "uci": "h2h4",
+          "weight": 1,
+          "lineId": "caro-classical",
+          "nextNodeId": "caro-kann:rn1qkbnr/pp2pppp/2p3b1/8/3P3P/6N1/PPP2PP1/R1BQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bg6: Develop the bishop onto an active diagonal. The Classical line shows one way to carry out this plan.",
+        "vi": "Nước Bg6: Tạo sức ép lên trung tâm bằng ...c5 hoặc ...e6. Classical là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f5",
+          "to": "g6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f5",
+        "g6"
+      ]
+    },
+    {
+      "id": "caro-kann:rn1qkbnr/pp2pppp/2p3b1/8/3P3P/6N1/PPP2PP1/R1BQKBNR b KQkq -",
+      "openingId": "caro-kann",
+      "lineId": "caro-classical",
+      "fenKey": "rn1qkbnr/pp2pppp/2p3b1/8/3P3P/6N1/PPP2PP1/R1BQKBNR b KQkq -",
+      "expectedUci": "h7h6",
+      "expectedByLine": {
+        "caro-classical": "h7h6"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [],
+      "explanation": {
+        "en": "h6: Use the pawn to contest or reinforce central squares. The Classical line shows one way to carry out this plan.",
+        "vi": "Nước h6: Hoàn tất phát triển trước khi đổi quân. Classical là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "h7",
+          "to": "h6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "h7",
+        "h6"
+      ]
+    }
+  ]
+}

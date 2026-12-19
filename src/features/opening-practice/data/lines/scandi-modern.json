@@ -1,0 +1,245 @@
+{
+  "id": "scandi-modern",
+  "openingId": "scandinavian-defense",
+  "name": "Modern System",
+  "nameVi": "Hệ thống hiện đại",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+  "rootNodeId": "scandinavian-defense:rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+  "nodes": [
+    {
+      "id": "scandinavian-defense:rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "openingId": "scandinavian-defense",
+      "lineId": "scandi-modern",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "expectedUci": "d7d5",
+      "expectedByLine": {
+        "scandi-modern": "d7d5"
+      },
+      "nextNodeId": "scandinavian-defense:rnbqkbnr/ppp1pppp/8/3P4/8/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "c7c6",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "...c6 vẫn là nước hợp lệ, nhưng tạo cấu trúc Caro-Kann thay vì Scandinavian."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a7a6",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "...a6 bỏ lỡ cơ hội thách thức tốt e4 ngay lập tức."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "d7d5",
+          "fenKey": "rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+          "uci": "e4d5",
+          "weight": 1,
+          "lineId": "scandi-modern",
+          "nextNodeId": "scandinavian-defense:rnbqkbnr/ppp1pppp/8/3P4/8/8/PPPP1PPP/RNBQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d5: Use the pawn to contest or reinforce central squares. The Modern System line shows one way to carry out this plan.",
+        "vi": "Nước d5: Thách thức tốt e4 ngay bằng ...d5. Hệ thống hiện đại là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d7",
+          "to": "d5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d7",
+        "d5"
+      ]
+    },
+    {
+      "id": "scandinavian-defense:rnbqkbnr/ppp1pppp/8/3P4/8/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "openingId": "scandinavian-defense",
+      "lineId": "scandi-modern",
+      "fenKey": "rnbqkbnr/ppp1pppp/8/3P4/8/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "expectedUci": "g8f6",
+      "expectedByLine": {
+        "scandi-modern": "g8f6"
+      },
+      "nextNodeId": "scandinavian-defense:rnbqkb1r/ppp1pppp/5n2/3P4/3P4/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g8f6",
+          "fenKey": "rnbqkb1r/ppp1pppp/5n2/3P4/8/8/PPPP1PPP/RNBQKBNR w KQkq -",
+          "uci": "d2d4",
+          "weight": 1,
+          "lineId": "scandi-modern",
+          "nextNodeId": "scandinavian-defense:rnbqkb1r/ppp1pppp/5n2/3P4/3P4/8/PPP2PPP/RNBQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf6: Develop the knight toward the center and increase its influence. The Modern System line shows one way to carry out this plan.",
+        "vi": "Nước Nf6: Dùng hậu hoặc mã để lấy lại tốt trung tâm. Hệ thống hiện đại là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g8",
+          "to": "f6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g8",
+        "f6"
+      ]
+    },
+    {
+      "id": "scandinavian-defense:rnbqkb1r/ppp1pppp/5n2/3P4/3P4/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "openingId": "scandinavian-defense",
+      "lineId": "scandi-modern",
+      "fenKey": "rnbqkb1r/ppp1pppp/5n2/3P4/3P4/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "expectedUci": "f6d5",
+      "expectedByLine": {
+        "scandi-modern": "f6d5"
+      },
+      "nextNodeId": "scandinavian-defense:rnbqkb1r/ppp1pppp/8/3n4/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f6d5",
+          "fenKey": "rnbqkb1r/ppp1pppp/8/3n4/3P4/8/PPP2PPP/RNBQKBNR w KQkq -",
+          "uci": "g1f3",
+          "weight": 1,
+          "lineId": "scandi-modern",
+          "nextNodeId": "scandinavian-defense:rnbqkb1r/ppp1pppp/8/3n4/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nxd5: Develop the knight toward the center and increase its influence. The Modern System line shows one way to carry out this plan.",
+        "vi": "Nước Nxd5: Phát triển mã và gây sức ép lên trung tâm. Hệ thống hiện đại là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f6",
+          "to": "d5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f6",
+        "d5"
+      ]
+    },
+    {
+      "id": "scandinavian-defense:rnbqkb1r/ppp1pppp/8/3n4/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "openingId": "scandinavian-defense",
+      "lineId": "scandi-modern",
+      "fenKey": "rnbqkb1r/ppp1pppp/8/3n4/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "expectedUci": "g7g6",
+      "expectedByLine": {
+        "scandi-modern": "g7g6"
+      },
+      "nextNodeId": "scandinavian-defense:rnbqkb1r/ppp1pp1p/6p1/3n4/2PP4/5N2/PP3PPP/RNBQKB1R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g7g6",
+          "fenKey": "rnbqkb1r/ppp1pp1p/6p1/3n4/3P4/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+          "uci": "c2c4",
+          "weight": 1,
+          "lineId": "scandi-modern",
+          "nextNodeId": "scandinavian-defense:rnbqkb1r/ppp1pp1p/6p1/3n4/2PP4/5N2/PP3PPP/RNBQKB1R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "g6: Use the pawn to contest or reinforce central squares. The Modern System line shows one way to carry out this plan.",
+        "vi": "Nước g6: Chiếm không gian hoặc phát triển quân nhẹ. Hệ thống hiện đại là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g7",
+          "to": "g6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g7",
+        "g6"
+      ]
+    },
+    {
+      "id": "scandinavian-defense:rnbqkb1r/ppp1pp1p/6p1/3n4/2PP4/5N2/PP3PPP/RNBQKB1R b KQkq -",
+      "openingId": "scandinavian-defense",
+      "lineId": "scandi-modern",
+      "fenKey": "rnbqkb1r/ppp1pp1p/6p1/3n4/2PP4/5N2/PP3PPP/RNBQKB1R b KQkq -",
+      "expectedUci": "d5b6",
+      "expectedByLine": {
+        "scandi-modern": "d5b6"
+      },
+      "nextNodeId": "scandinavian-defense:rnbqkb1r/ppp1pp1p/1n4p1/8/2PP4/2N2N2/PP3PPP/R1BQKB1R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d5b6",
+          "fenKey": "rnbqkb1r/ppp1pp1p/1n4p1/8/2PP4/5N2/PP3PPP/RNBQKB1R w KQkq -",
+          "uci": "b1c3",
+          "weight": 1,
+          "lineId": "scandi-modern",
+          "nextNodeId": "scandinavian-defense:rnbqkb1r/ppp1pp1p/1n4p1/8/2PP4/2N2N2/PP3PPP/R1BQKB1R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nb6: Develop the knight toward the center and increase its influence. The Modern System line shows one way to carry out this plan.",
+        "vi": "Nước Nb6: Tạo cấu trúc tốt chắc chắn. Hệ thống hiện đại là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d5",
+          "to": "b6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d5",
+        "b6"
+      ]
+    },
+    {
+      "id": "scandinavian-defense:rnbqkb1r/ppp1pp1p/1n4p1/8/2PP4/2N2N2/PP3PPP/R1BQKB1R b KQkq -",
+      "openingId": "scandinavian-defense",
+      "lineId": "scandi-modern",
+      "fenKey": "rnbqkb1r/ppp1pp1p/1n4p1/8/2PP4/2N2N2/PP3PPP/R1BQKB1R b KQkq -",
+      "expectedUci": "f8g7",
+      "expectedByLine": {
+        "scandi-modern": "f8g7"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [],
+      "explanation": {
+        "en": "Bg7: Develop the bishop onto an active diagonal. The Modern System line shows one way to carry out this plan.",
+        "vi": "Nước Bg7: Hoàn tất phát triển và chuẩn bị nhập thành. Hệ thống hiện đại là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f8",
+          "to": "g7",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f8",
+        "g7"
+      ]
+    }
+  ]
+}

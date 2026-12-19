@@ -1,0 +1,245 @@
+{
+  "id": "scandi-icelandic",
+  "openingId": "scandinavian-defense",
+  "name": "Solid System",
+  "nameVi": "Hệ thống chắc chắn",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+  "rootNodeId": "scandinavian-defense:rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+  "nodes": [
+    {
+      "id": "scandinavian-defense:rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "openingId": "scandinavian-defense",
+      "lineId": "scandi-icelandic",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "expectedUci": "d7d5",
+      "expectedByLine": {
+        "scandi-icelandic": "d7d5"
+      },
+      "nextNodeId": "scandinavian-defense:rnbqkbnr/ppp1pppp/8/3P4/8/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "c7c6",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "...c6 vẫn là nước hợp lệ, nhưng tạo cấu trúc Caro-Kann thay vì Scandinavian."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a7a6",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "...a6 bỏ lỡ cơ hội thách thức tốt e4 ngay lập tức."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "d7d5",
+          "fenKey": "rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+          "uci": "e4d5",
+          "weight": 1,
+          "lineId": "scandi-icelandic",
+          "nextNodeId": "scandinavian-defense:rnbqkbnr/ppp1pppp/8/3P4/8/8/PPPP1PPP/RNBQKBNR b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d5: Use the pawn to contest or reinforce central squares. The Solid System line shows one way to carry out this plan.",
+        "vi": "Nước d5: Thách thức tốt e4 ngay bằng ...d5. Hệ thống chắc chắn là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d7",
+          "to": "d5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d7",
+        "d5"
+      ]
+    },
+    {
+      "id": "scandinavian-defense:rnbqkbnr/ppp1pppp/8/3P4/8/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "openingId": "scandinavian-defense",
+      "lineId": "scandi-icelandic",
+      "fenKey": "rnbqkbnr/ppp1pppp/8/3P4/8/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "expectedUci": "d8d5",
+      "expectedByLine": {
+        "scandi-icelandic": "d8d5"
+      },
+      "nextNodeId": "scandinavian-defense:rnb1kbnr/ppp1pppp/8/3q4/8/5N2/PPPP1PPP/RNBQKB1R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d8d5",
+          "fenKey": "rnb1kbnr/ppp1pppp/8/3q4/8/8/PPPP1PPP/RNBQKBNR w KQkq -",
+          "uci": "g1f3",
+          "weight": 1,
+          "lineId": "scandi-icelandic",
+          "nextNodeId": "scandinavian-defense:rnb1kbnr/ppp1pppp/8/3q4/8/5N2/PPPP1PPP/RNBQKB1R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Qxd5: Improve the piece while keeping the position coordinated. The Solid System line shows one way to carry out this plan.",
+        "vi": "Nước Qxd5: Dùng hậu hoặc mã để lấy lại tốt trung tâm. Hệ thống chắc chắn là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d8",
+          "to": "d5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d8",
+        "d5"
+      ]
+    },
+    {
+      "id": "scandinavian-defense:rnb1kbnr/ppp1pppp/8/3q4/8/5N2/PPPP1PPP/RNBQKB1R b KQkq -",
+      "openingId": "scandinavian-defense",
+      "lineId": "scandi-icelandic",
+      "fenKey": "rnb1kbnr/ppp1pppp/8/3q4/8/5N2/PPPP1PPP/RNBQKB1R b KQkq -",
+      "expectedUci": "g8f6",
+      "expectedByLine": {
+        "scandi-icelandic": "g8f6"
+      },
+      "nextNodeId": "scandinavian-defense:rnb1kb1r/ppp1pppp/5n2/3q4/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g8f6",
+          "fenKey": "rnb1kb1r/ppp1pppp/5n2/3q4/8/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+          "uci": "d2d4",
+          "weight": 1,
+          "lineId": "scandi-icelandic",
+          "nextNodeId": "scandinavian-defense:rnb1kb1r/ppp1pppp/5n2/3q4/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf6: Develop the knight toward the center and increase its influence. The Solid System line shows one way to carry out this plan.",
+        "vi": "Nước Nf6: Phát triển mã và gây sức ép lên trung tâm. Hệ thống chắc chắn là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g8",
+          "to": "f6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g8",
+        "f6"
+      ]
+    },
+    {
+      "id": "scandinavian-defense:rnb1kb1r/ppp1pppp/5n2/3q4/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "openingId": "scandinavian-defense",
+      "lineId": "scandi-icelandic",
+      "fenKey": "rnb1kb1r/ppp1pppp/5n2/3q4/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "expectedUci": "c8g4",
+      "expectedByLine": {
+        "scandi-icelandic": "c8g4"
+      },
+      "nextNodeId": "scandinavian-defense:rn2kb1r/ppp1pppp/5n2/3q4/3P2b1/5N2/PPP1BPPP/RNBQK2R b KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c8g4",
+          "fenKey": "rn2kb1r/ppp1pppp/5n2/3q4/3P2b1/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+          "uci": "f1e2",
+          "weight": 1,
+          "lineId": "scandi-icelandic",
+          "nextNodeId": "scandinavian-defense:rn2kb1r/ppp1pppp/5n2/3q4/3P2b1/5N2/PPP1BPPP/RNBQK2R b KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bg4: Develop the bishop onto an active diagonal. The Solid System line shows one way to carry out this plan.",
+        "vi": "Nước Bg4: Chiếm không gian hoặc phát triển quân nhẹ. Hệ thống chắc chắn là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c8",
+          "to": "g4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c8",
+        "g4"
+      ]
+    },
+    {
+      "id": "scandinavian-defense:rn2kb1r/ppp1pppp/5n2/3q4/3P2b1/5N2/PPP1BPPP/RNBQK2R b KQkq -",
+      "openingId": "scandinavian-defense",
+      "lineId": "scandi-icelandic",
+      "fenKey": "rn2kb1r/ppp1pppp/5n2/3q4/3P2b1/5N2/PPP1BPPP/RNBQK2R b KQkq -",
+      "expectedUci": "b8c6",
+      "expectedByLine": {
+        "scandi-icelandic": "b8c6"
+      },
+      "nextNodeId": "scandinavian-defense:r3kb1r/ppp1pppp/2n2n2/3q4/3P2b1/5N2/PPP1BPPP/RNBQ1RK1 b kq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b8c6",
+          "fenKey": "r3kb1r/ppp1pppp/2n2n2/3q4/3P2b1/5N2/PPP1BPPP/RNBQK2R w KQkq -",
+          "uci": "e1g1",
+          "weight": 1,
+          "lineId": "scandi-icelandic",
+          "nextNodeId": "scandinavian-defense:r3kb1r/ppp1pppp/2n2n2/3q4/3P2b1/5N2/PPP1BPPP/RNBQ1RK1 b kq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nc6: Develop the knight toward the center and increase its influence. The Solid System line shows one way to carry out this plan.",
+        "vi": "Nước Nc6: Tạo cấu trúc tốt chắc chắn. Hệ thống chắc chắn là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b8",
+          "to": "c6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b8",
+        "c6"
+      ]
+    },
+    {
+      "id": "scandinavian-defense:r3kb1r/ppp1pppp/2n2n2/3q4/3P2b1/5N2/PPP1BPPP/RNBQ1RK1 b kq -",
+      "openingId": "scandinavian-defense",
+      "lineId": "scandi-icelandic",
+      "fenKey": "r3kb1r/ppp1pppp/2n2n2/3q4/3P2b1/5N2/PPP1BPPP/RNBQ1RK1 b kq -",
+      "expectedUci": "g4f3",
+      "expectedByLine": {
+        "scandi-icelandic": "g4f3"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [],
+      "explanation": {
+        "en": "Bxf3: Develop the bishop onto an active diagonal. The Solid System line shows one way to carry out this plan.",
+        "vi": "Nước Bxf3: Hoàn tất phát triển và chuẩn bị nhập thành. Hệ thống chắc chắn là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g4",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g4",
+        "f3"
+      ]
+    }
+  ]
+}

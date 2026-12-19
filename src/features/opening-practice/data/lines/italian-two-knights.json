@@ -1,0 +1,253 @@
+{
+  "id": "italian-two-knights",
+  "openingId": "italian-game",
+  "name": "Two Knights",
+  "nameVi": "Hai Mã",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "italian-game:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "italian-game:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "italian-game",
+      "lineId": "italian-two-knights",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "e2e4",
+      "expectedByLine": {
+        "italian-two-knights": "e2e4"
+      },
+      "nextNodeId": "italian-game:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "d2d4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "Đẩy d4 cũng là cách tranh trung tâm hợp lý, nhưng sẽ chuyển sang cấu trúc khác."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Đi tốt biên quá sớm khiến bạn nhường trung tâm. Hãy ưu tiên phát triển quân và kiểm soát e4."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "e2e4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+          "uci": "e7e5",
+          "weight": 1,
+          "lineId": "italian-two-knights",
+          "nextNodeId": "italian-game:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e4: Use the pawn to contest or reinforce central squares. The Two Knights line shows one way to carry out this plan.",
+        "vi": "Nước e4: Chiếm trung tâm và mở đường cho tượng cùng hậu. Hai Mã là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e2",
+        "e4"
+      ]
+    },
+    {
+      "id": "italian-game:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "openingId": "italian-game",
+      "lineId": "italian-two-knights",
+      "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "expectedUci": "g1f3",
+      "expectedByLine": {
+        "italian-two-knights": "g1f3"
+      },
+      "nextNodeId": "italian-game:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g1f3",
+          "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -",
+          "uci": "b8c6",
+          "weight": 1,
+          "lineId": "italian-two-knights",
+          "nextNodeId": "italian-game:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf3: Develop the knight toward the center and increase its influence. The Two Knights line shows one way to carry out this plan.",
+        "vi": "Nước Nf3: Phát triển mã để kiểm soát các ô trung tâm. Hai Mã là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g1",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g1",
+        "f3"
+      ]
+    },
+    {
+      "id": "italian-game:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "openingId": "italian-game",
+      "lineId": "italian-two-knights",
+      "fenKey": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "expectedUci": "f1c4",
+      "expectedByLine": {
+        "italian-two-knights": "f1c4"
+      },
+      "nextNodeId": "italian-game:r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f1c4",
+          "fenKey": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq -",
+          "uci": "g8f6",
+          "weight": 1,
+          "lineId": "italian-two-knights",
+          "nextNodeId": "italian-game:r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bc4: Develop the bishop onto an active diagonal. The Two Knights line shows one way to carry out this plan.",
+        "vi": "Nước Bc4: Đưa tượng ra đường chéo hướng về f7. Hai Mã là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f1",
+          "to": "c4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f1",
+        "c4"
+      ]
+    },
+    {
+      "id": "italian-game:r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "openingId": "italian-game",
+      "lineId": "italian-two-knights",
+      "fenKey": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "expectedUci": "d2d3",
+      "expectedByLine": {
+        "italian-two-knights": "d2d3"
+      },
+      "nextNodeId": "italian-game:r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/3P1N2/PPP2PPP/RNBQK2R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d2d3",
+          "fenKey": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/3P1N2/PPP2PPP/RNBQK2R b KQkq -",
+          "uci": "f8c5",
+          "weight": 1,
+          "lineId": "italian-two-knights",
+          "nextNodeId": "italian-game:r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/3P1N2/PPP2PPP/RNBQK2R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "d3: Use the pawn to contest or reinforce central squares. The Two Knights line shows one way to carry out this plan.",
+        "vi": "Nước d3: Chuẩn bị phá trung tâm bằng d4 khi quân đã sẵn sàng. Hai Mã là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d2",
+          "to": "d3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d2",
+        "d3"
+      ]
+    },
+    {
+      "id": "italian-game:r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/3P1N2/PPP2PPP/RNBQK2R w KQkq -",
+      "openingId": "italian-game",
+      "lineId": "italian-two-knights",
+      "fenKey": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/3P1N2/PPP2PPP/RNBQK2R w KQkq -",
+      "expectedUci": "c2c3",
+      "expectedByLine": {
+        "italian-two-knights": "c2c3"
+      },
+      "nextNodeId": "italian-game:r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c2c3",
+          "fenKey": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R b KQkq -",
+          "uci": "d7d6",
+          "weight": 1,
+          "lineId": "italian-two-knights",
+          "nextNodeId": "italian-game:r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "c3: Use the pawn to contest or reinforce central squares. The Two Knights line shows one way to carry out this plan.",
+        "vi": "Nước c3: Mở vị trí để các quân nhẹ hoạt động hiệu quả. Hai Mã là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c2",
+          "to": "c3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "italian-game:r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R w KQkq -",
+      "openingId": "italian-game",
+      "lineId": "italian-two-knights",
+      "fenKey": "r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R w KQkq -",
+      "expectedUci": "e1g1",
+      "expectedByLine": {
+        "italian-two-knights": "e1g1"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e1g1",
+          "fenKey": "r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQ1RK1 b kq -",
+          "uci": "e8g8",
+          "weight": 1,
+          "lineId": "italian-two-knights"
+        }
+      ],
+      "explanation": {
+        "en": "O-O: O-O secures the king and connects the rooks.",
+        "vi": "Nước O-O: Hoàn tất phát triển và giữ vua an toàn. Hai Mã là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e1",
+          "to": "g1",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e1",
+        "g1"
+      ]
+    }
+  ]
+}

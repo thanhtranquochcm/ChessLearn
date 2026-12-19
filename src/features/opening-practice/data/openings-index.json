@@ -1,0 +1,227 @@
+[
+  {
+    "id": "italian-game",
+    "name": "Italian Game",
+    "nameVi": "Khai cuộc Ý",
+    "side": "white",
+    "difficulty": "beginner",
+    "eco": "C50–C59",
+    "summary": "Develop the bishop quickly, control the center, and prepare to castle.",
+    "summaryVi": "Phát triển nhanh tượng, kiểm soát trung tâm và chuẩn bị nhập thành.",
+    "lineIds": [
+      "italian-classical",
+      "italian-two-knights",
+      "italian-evans-gambit"
+    ]
+  },
+  {
+    "id": "ruy-lopez",
+    "name": "Ruy Lopez",
+    "nameVi": "Khai cuộc Ruy Lopez",
+    "side": "white",
+    "difficulty": "intermediate",
+    "eco": "C60–C99",
+    "summary": "Pressure the c6-knight and build a durable central position.",
+    "summaryVi": "Gây sức ép lên mã c6 và xây dựng trung tâm bền vững.",
+    "lineIds": [
+      "ruy-morphy-defense",
+      "ruy-exchange",
+      "ruy-berlin"
+    ]
+  },
+  {
+    "id": "scotch-game",
+    "name": "Scotch Game",
+    "nameVi": "Khai cuộc Scotch",
+    "side": "white",
+    "difficulty": "beginner",
+    "eco": "C45",
+    "summary": "Open the center early to gain initiative and room for your pieces.",
+    "summaryVi": "Mở trung tâm sớm để tạo thế chủ động và không gian cho quân.",
+    "lineIds": [
+      "scotch-main-line",
+      "scotch-gambit",
+      "scotch-steinitz"
+    ]
+  },
+  {
+    "id": "queens-gambit",
+    "name": "Queen's Gambit",
+    "nameVi": "Gambit Hậu",
+    "side": "white",
+    "difficulty": "beginner",
+    "eco": "D30–D69",
+    "summary": "Use the c-pawn to contest the d4–e4 center.",
+    "summaryVi": "Dùng tốt c để tranh quyền kiểm soát trung tâm d4–e4.",
+    "lineIds": [
+      "qg-declined",
+      "qg-slav",
+      "qg-accepted"
+    ]
+  },
+  {
+    "id": "london-system",
+    "name": "London System",
+    "nameVi": "Hệ thống London",
+    "side": "white",
+    "difficulty": "beginner",
+    "eco": "D00–D09",
+    "summary": "Develop the c1-bishop to f4 and build a reliable setup.",
+    "summaryVi": "Phát triển tượng lên f4 và xây dựng hệ thống chắc chắn.",
+    "lineIds": [
+      "london-classical",
+      "london-kings-indian",
+      "london-queenside"
+    ]
+  },
+  {
+    "id": "vienna-game",
+    "name": "Vienna Game",
+    "nameVi": "Khai cuộc Vienna",
+    "side": "white",
+    "difficulty": "intermediate",
+    "eco": "C25–C29",
+    "summary": "Develop the knight to c3 and keep the option of supporting an f-pawn advance.",
+    "summaryVi": "Phát triển mã c3 linh hoạt và có thể hỗ trợ đòn f-pawn.",
+    "lineIds": [
+      "vienna-falkbeer",
+      "vienna-two-knights",
+      "vienna-fianchetto"
+    ]
+  },
+  {
+    "id": "english-opening",
+    "name": "English Opening",
+    "nameVi": "Khai cuộc Anh",
+    "side": "white",
+    "difficulty": "intermediate",
+    "eco": "A10–A39",
+    "summary": "Control d5 from the flank and keep a flexible route into the middlegame.",
+    "summaryVi": "Kiểm soát ô d5 từ cánh và chuyển thế linh hoạt vào trung cuộc.",
+    "lineIds": [
+      "english-symmetrical",
+      "english-reversed-sicilian",
+      "english-queens-indian"
+    ]
+  },
+  {
+    "id": "kings-gambit",
+    "name": "King's Gambit",
+    "nameVi": "Gambit Vua",
+    "side": "white",
+    "difficulty": "advanced",
+    "eco": "C30–C39",
+    "summary": "Offer the f-pawn to open the f-file and gain development tempi.",
+    "summaryVi": "Hy sinh tốt f để mở cột f và giành nhịp phát triển.",
+    "lineIds": [
+      "kings-gambit-kings-knight",
+      "kings-gambit-bishops",
+      "kings-gambit-falkbeer"
+    ]
+  },
+  {
+    "id": "sicilian-defense",
+    "name": "Sicilian Defense",
+    "nameVi": "Phòng thủ Sicilian",
+    "side": "black",
+    "difficulty": "intermediate",
+    "eco": "B20–B99",
+    "summary": "Counterattack on the queenside and create an unbalanced game from the start.",
+    "summaryVi": "Phản công cánh hậu và tạo thế bất đối xứng ngay từ đầu.",
+    "lineIds": [
+      "sicilian-najdorf",
+      "sicilian-dragon",
+      "sicilian-sveshnikov"
+    ]
+  },
+  {
+    "id": "french-defense",
+    "name": "French Defense",
+    "nameVi": "Phòng thủ Pháp",
+    "side": "black",
+    "difficulty": "beginner",
+    "eco": "C00–C19",
+    "summary": "Build a central pawn chain and prepare the ...c5 counterattack.",
+    "summaryVi": "Xây dựng chuỗi tốt trung tâm và phản công bằng ...c5.",
+    "lineIds": [
+      "french-classical",
+      "french-advance",
+      "french-winawer"
+    ]
+  },
+  {
+    "id": "caro-kann",
+    "name": "Caro-Kann Defense",
+    "nameVi": "Phòng thủ Caro-Kann",
+    "side": "black",
+    "difficulty": "beginner",
+    "eco": "B10–B19",
+    "summary": "Support ...d5 with ...c6 and develop into a solid position.",
+    "summaryVi": "Hỗ trợ ...d5 bằng tốt c6 và phát triển thế trận vững chắc.",
+    "lineIds": [
+      "caro-classical",
+      "caro-advance",
+      "caro-exchange"
+    ]
+  },
+  {
+    "id": "scandinavian-defense",
+    "name": "Scandinavian Defense",
+    "nameVi": "Phòng thủ Scandinavian",
+    "side": "black",
+    "difficulty": "beginner",
+    "eco": "B01",
+    "summary": "Challenge the center immediately with ...d5.",
+    "summaryVi": "Thách thức trung tâm ngay lập tức bằng ...d5.",
+    "lineIds": [
+      "scandi-queen",
+      "scandi-modern",
+      "scandi-icelandic"
+    ]
+  },
+  {
+    "id": "kings-indian-defense",
+    "name": "King's Indian Defense",
+    "nameVi": "Phòng thủ Ấn Độ của Vua",
+    "side": "black",
+    "difficulty": "intermediate",
+    "eco": "E60–E99",
+    "summary": "Let White occupy the center, then prepare ...e5 or ...c5.",
+    "summaryVi": "Cho đối thủ chiếm trung tâm rồi chuẩn bị phản công bằng ...e5 hoặc ...c5.",
+    "lineIds": [
+      "kid-classical",
+      "kid-samisch",
+      "kid-four-pawns"
+    ]
+  },
+  {
+    "id": "nimzo-indian-defense",
+    "name": "Nimzo-Indian Defense",
+    "nameVi": "Phòng thủ Nimzo-Ấn Độ",
+    "side": "black",
+    "difficulty": "advanced",
+    "eco": "E20–E59",
+    "summary": "Pin the c3-knight and trade the bishop pair for structural targets.",
+    "summaryVi": "Ghim mã c3 và đổi lợi thế cặp tượng lấy cấu trúc tốt của Trắng.",
+    "lineIds": [
+      "nimzo-classical",
+      "nimzo-rubinstein",
+      "nimzo-4qc2"
+    ]
+  },
+  {
+    "id": "slav-defense",
+    "name": "Slav Defense",
+    "nameVi": "Phòng thủ Slav",
+    "side": "black",
+    "difficulty": "intermediate",
+    "eco": "D10–D19",
+    "summary": "Support d5 with ...c6 while keeping the c8-bishop free to develop.",
+    "summaryVi": "Bảo vệ tốt d5 bằng ...c6 mà vẫn mở đường phát triển tượng c8.",
+    "lineIds": [
+      "slav-main-line",
+      "slav-semi-slav",
+      "slav-exchange"
+    ]
+  }
+]

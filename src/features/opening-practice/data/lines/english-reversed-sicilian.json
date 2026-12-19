@@ -1,0 +1,253 @@
+{
+  "id": "english-reversed-sicilian",
+  "openingId": "english-opening",
+  "name": "Reversed Sicilian",
+  "nameVi": "Sicilian đảo màu",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "english-opening:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "english-opening:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-reversed-sicilian",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "c2c4",
+      "expectedByLine": {
+        "english-reversed-sicilian": "c2c4"
+      },
+      "nextNodeId": "english-opening:rnbqkbnr/pppp1ppp/8/4p3/2P5/8/PP1PPPPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "d2d4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "d4 là lựa chọn trung tâm mạnh, nhưng không còn là English Opening."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Tốt biên chưa giúp kiểm soát d5. Hãy phát triển thế trận từ trung tâm hoặc cánh."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "c2c4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/2P5/8/PP1PPPPP/RNBQKBNR b KQkq -",
+          "uci": "e7e5",
+          "weight": 1,
+          "lineId": "english-reversed-sicilian",
+          "nextNodeId": "english-opening:rnbqkbnr/pppp1ppp/8/4p3/2P5/8/PP1PPPPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "c4: Use the pawn to contest or reinforce central squares. The Reversed Sicilian line shows one way to carry out this plan.",
+        "vi": "Nước c4: Kiểm soát d5 từ cánh thay vì chiếm trung tâm ngay. Sicilian đảo màu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c2",
+          "to": "c4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c2",
+        "c4"
+      ]
+    },
+    {
+      "id": "english-opening:rnbqkbnr/pppp1ppp/8/4p3/2P5/8/PP1PPPPP/RNBQKBNR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-reversed-sicilian",
+      "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/2P5/8/PP1PPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "b1c3",
+      "expectedByLine": {
+        "english-reversed-sicilian": "b1c3"
+      },
+      "nextNodeId": "english-opening:rnbqkb1r/pppp1ppp/5n2/4p3/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b1c3",
+          "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/2P5/2N5/PP1PPPPP/R1BQKBNR b KQkq -",
+          "uci": "g8f6",
+          "weight": 1,
+          "lineId": "english-reversed-sicilian",
+          "nextNodeId": "english-opening:rnbqkb1r/pppp1ppp/5n2/4p3/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nc3: Develop the knight toward the center and increase its influence. The Reversed Sicilian line shows one way to carry out this plan.",
+        "vi": "Nước Nc3: Phát triển mã để tăng sức ép lên trung tâm. Sicilian đảo màu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b1",
+          "to": "c3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b1",
+        "c3"
+      ]
+    },
+    {
+      "id": "english-opening:rnbqkb1r/pppp1ppp/5n2/4p3/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-reversed-sicilian",
+      "fenKey": "rnbqkb1r/pppp1ppp/5n2/4p3/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq -",
+      "expectedUci": "g2g3",
+      "expectedByLine": {
+        "english-reversed-sicilian": "g2g3"
+      },
+      "nextNodeId": "english-opening:rnbqkb1r/ppp2ppp/5n2/3pp3/2P5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g2g3",
+          "fenKey": "rnbqkb1r/pppp1ppp/5n2/4p3/2P5/2N3P1/PP1PPP1P/R1BQKBNR b KQkq -",
+          "uci": "d7d5",
+          "weight": 1,
+          "lineId": "english-reversed-sicilian",
+          "nextNodeId": "english-opening:rnbqkb1r/ppp2ppp/5n2/3pp3/2P5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "g3: Use the pawn to contest or reinforce central squares. The Reversed Sicilian line shows one way to carry out this plan.",
+        "vi": "Nước g3: Chuẩn bị fianchetto và kiểm soát đường chéo dài. Sicilian đảo màu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g2",
+          "to": "g3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g2",
+        "g3"
+      ]
+    },
+    {
+      "id": "english-opening:rnbqkb1r/ppp2ppp/5n2/3pp3/2P5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-reversed-sicilian",
+      "fenKey": "rnbqkb1r/ppp2ppp/5n2/3pp3/2P5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq -",
+      "expectedUci": "c4d5",
+      "expectedByLine": {
+        "english-reversed-sicilian": "c4d5"
+      },
+      "nextNodeId": "english-opening:rnbqkb1r/ppp2ppp/8/3np3/8/2N3P1/PP1PPP1P/R1BQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "c4d5",
+          "fenKey": "rnbqkb1r/ppp2ppp/5n2/3Pp3/8/2N3P1/PP1PPP1P/R1BQKBNR b KQkq -",
+          "uci": "f6d5",
+          "weight": 1,
+          "lineId": "english-reversed-sicilian",
+          "nextNodeId": "english-opening:rnbqkb1r/ppp2ppp/8/3np3/8/2N3P1/PP1PPP1P/R1BQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "cxd5: Use the pawn to contest or reinforce central squares. The Reversed Sicilian line shows one way to carry out this plan.",
+        "vi": "Nước cxd5: Mở cột c hoặc d để quân hoạt động. Sicilian đảo màu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c4",
+          "to": "d5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c4",
+        "d5"
+      ]
+    },
+    {
+      "id": "english-opening:rnbqkb1r/ppp2ppp/8/3np3/8/2N3P1/PP1PPP1P/R1BQKBNR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-reversed-sicilian",
+      "fenKey": "rnbqkb1r/ppp2ppp/8/3np3/8/2N3P1/PP1PPP1P/R1BQKBNR w KQkq -",
+      "expectedUci": "f1g2",
+      "expectedByLine": {
+        "english-reversed-sicilian": "f1g2"
+      },
+      "nextNodeId": "english-opening:rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f1g2",
+          "fenKey": "rnbqkb1r/ppp2ppp/8/3np3/8/2N3P1/PP1PPPBP/R1BQK1NR b KQkq -",
+          "uci": "d5b6",
+          "weight": 1,
+          "lineId": "english-reversed-sicilian",
+          "nextNodeId": "english-opening:rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bg2: Develop the bishop onto an active diagonal. The Reversed Sicilian line shows one way to carry out this plan.",
+        "vi": "Nước Bg2: Đưa tượng lên đường chéo dài. Sicilian đảo màu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f1",
+          "to": "g2",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f1",
+        "g2"
+      ]
+    },
+    {
+      "id": "english-opening:rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-reversed-sicilian",
+      "fenKey": "rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq -",
+      "expectedUci": "g1f3",
+      "expectedByLine": {
+        "english-reversed-sicilian": "g1f3"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g1f3",
+          "fenKey": "rnbqkb1r/ppp2ppp/1n6/4p3/8/2N2NP1/PP1PPPBP/R1BQK2R b KQkq -",
+          "uci": "b8c6",
+          "weight": 1,
+          "lineId": "english-reversed-sicilian"
+        }
+      ],
+      "explanation": {
+        "en": "Nf3: Develop the knight toward the center and increase its influence. The Reversed Sicilian line shows one way to carry out this plan.",
+        "vi": "Nước Nf3: Hoàn thiện phát triển và giữ các lựa chọn linh hoạt. Sicilian đảo màu là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g1",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g1",
+        "f3"
+      ]
+    }
+  ]
+}

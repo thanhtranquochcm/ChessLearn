@@ -1,0 +1,253 @@
+{
+  "id": "english-symmetrical",
+  "openingId": "english-opening",
+  "name": "Symmetrical",
+  "nameVi": "Đối xứng",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "english-opening:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "english-opening:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-symmetrical",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "c2c4",
+      "expectedByLine": {
+        "english-symmetrical": "c2c4"
+      },
+      "nextNodeId": "english-opening:rnbqkbnr/pp1ppppp/8/2p5/2P5/8/PP1PPPPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "d2d4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "d4 là lựa chọn trung tâm mạnh, nhưng không còn là English Opening."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Tốt biên chưa giúp kiểm soát d5. Hãy phát triển thế trận từ trung tâm hoặc cánh."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "c2c4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/2P5/8/PP1PPPPP/RNBQKBNR b KQkq -",
+          "uci": "c7c5",
+          "weight": 1,
+          "lineId": "english-symmetrical",
+          "nextNodeId": "english-opening:rnbqkbnr/pp1ppppp/8/2p5/2P5/8/PP1PPPPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "c4: Use the pawn to contest or reinforce central squares. The Symmetrical line shows one way to carry out this plan.",
+        "vi": "Nước c4: Kiểm soát d5 từ cánh thay vì chiếm trung tâm ngay. Đối xứng là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "c2",
+          "to": "c4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "c2",
+        "c4"
+      ]
+    },
+    {
+      "id": "english-opening:rnbqkbnr/pp1ppppp/8/2p5/2P5/8/PP1PPPPP/RNBQKBNR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-symmetrical",
+      "fenKey": "rnbqkbnr/pp1ppppp/8/2p5/2P5/8/PP1PPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "b1c3",
+      "expectedByLine": {
+        "english-symmetrical": "b1c3"
+      },
+      "nextNodeId": "english-opening:r1bqkbnr/pp1ppppp/2n5/2p5/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b1c3",
+          "fenKey": "rnbqkbnr/pp1ppppp/8/2p5/2P5/2N5/PP1PPPPP/R1BQKBNR b KQkq -",
+          "uci": "b8c6",
+          "weight": 1,
+          "lineId": "english-symmetrical",
+          "nextNodeId": "english-opening:r1bqkbnr/pp1ppppp/2n5/2p5/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nc3: Develop the knight toward the center and increase its influence. The Symmetrical line shows one way to carry out this plan.",
+        "vi": "Nước Nc3: Phát triển mã để tăng sức ép lên trung tâm. Đối xứng là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b1",
+          "to": "c3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b1",
+        "c3"
+      ]
+    },
+    {
+      "id": "english-opening:r1bqkbnr/pp1ppppp/2n5/2p5/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-symmetrical",
+      "fenKey": "r1bqkbnr/pp1ppppp/2n5/2p5/2P5/2N5/PP1PPPPP/R1BQKBNR w KQkq -",
+      "expectedUci": "g2g3",
+      "expectedByLine": {
+        "english-symmetrical": "g2g3"
+      },
+      "nextNodeId": "english-opening:r1bqkbnr/pp1ppp1p/2n3p1/2p5/2P5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g2g3",
+          "fenKey": "r1bqkbnr/pp1ppppp/2n5/2p5/2P5/2N3P1/PP1PPP1P/R1BQKBNR b KQkq -",
+          "uci": "g7g6",
+          "weight": 1,
+          "lineId": "english-symmetrical",
+          "nextNodeId": "english-opening:r1bqkbnr/pp1ppp1p/2n3p1/2p5/2P5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "g3: Use the pawn to contest or reinforce central squares. The Symmetrical line shows one way to carry out this plan.",
+        "vi": "Nước g3: Chuẩn bị fianchetto và kiểm soát đường chéo dài. Đối xứng là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g2",
+          "to": "g3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g2",
+        "g3"
+      ]
+    },
+    {
+      "id": "english-opening:r1bqkbnr/pp1ppp1p/2n3p1/2p5/2P5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-symmetrical",
+      "fenKey": "r1bqkbnr/pp1ppp1p/2n3p1/2p5/2P5/2N3P1/PP1PPP1P/R1BQKBNR w KQkq -",
+      "expectedUci": "f1g2",
+      "expectedByLine": {
+        "english-symmetrical": "f1g2"
+      },
+      "nextNodeId": "english-opening:r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f1g2",
+          "fenKey": "r1bqkbnr/pp1ppp1p/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR b KQkq -",
+          "uci": "f8g7",
+          "weight": 1,
+          "lineId": "english-symmetrical",
+          "nextNodeId": "english-opening:r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bg2: Develop the bishop onto an active diagonal. The Symmetrical line shows one way to carry out this plan.",
+        "vi": "Nước Bg2: Mở cột c hoặc d để quân hoạt động. Đối xứng là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f1",
+          "to": "g2",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f1",
+        "g2"
+      ]
+    },
+    {
+      "id": "english-opening:r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-symmetrical",
+      "fenKey": "r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq -",
+      "expectedUci": "g1f3",
+      "expectedByLine": {
+        "english-symmetrical": "g1f3"
+      },
+      "nextNodeId": "english-opening:r1bqk2r/pp1pppbp/2n2np1/2p5/2P5/2N2NP1/PP1PPPBP/R1BQK2R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g1f3",
+          "fenKey": "r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N2NP1/PP1PPPBP/R1BQK2R b KQkq -",
+          "uci": "g8f6",
+          "weight": 1,
+          "lineId": "english-symmetrical",
+          "nextNodeId": "english-opening:r1bqk2r/pp1pppbp/2n2np1/2p5/2P5/2N2NP1/PP1PPPBP/R1BQK2R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf3: Develop the knight toward the center and increase its influence. The Symmetrical line shows one way to carry out this plan.",
+        "vi": "Nước Nf3: Đưa tượng lên đường chéo dài. Đối xứng là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g1",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g1",
+        "f3"
+      ]
+    },
+    {
+      "id": "english-opening:r1bqk2r/pp1pppbp/2n2np1/2p5/2P5/2N2NP1/PP1PPPBP/R1BQK2R w KQkq -",
+      "openingId": "english-opening",
+      "lineId": "english-symmetrical",
+      "fenKey": "r1bqk2r/pp1pppbp/2n2np1/2p5/2P5/2N2NP1/PP1PPPBP/R1BQK2R w KQkq -",
+      "expectedUci": "e1g1",
+      "expectedByLine": {
+        "english-symmetrical": "e1g1"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e1g1",
+          "fenKey": "r1bqk2r/pp1pppbp/2n2np1/2p5/2P5/2N2NP1/PP1PPPBP/R1BQ1RK1 b kq -",
+          "uci": "e8g8",
+          "weight": 1,
+          "lineId": "english-symmetrical"
+        }
+      ],
+      "explanation": {
+        "en": "O-O: O-O secures the king and connects the rooks.",
+        "vi": "Nước O-O: Hoàn thiện phát triển và giữ các lựa chọn linh hoạt. Đối xứng là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e1",
+          "to": "g1",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e1",
+        "g1"
+      ]
+    }
+  ]
+}

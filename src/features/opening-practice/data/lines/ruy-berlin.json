@@ -1,0 +1,253 @@
+{
+  "id": "ruy-berlin",
+  "openingId": "ruy-lopez",
+  "name": "Berlin Defense",
+  "nameVi": "Phòng thủ Berlin",
+  "fullMoves": 6,
+  "startingFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "rootNodeId": "ruy-lopez:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+  "nodes": [
+    {
+      "id": "ruy-lopez:rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-berlin",
+      "fenKey": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -",
+      "expectedUci": "e2e4",
+      "expectedByLine": {
+        "ruy-berlin": "e2e4"
+      },
+      "nextNodeId": "ruy-lopez:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "acceptedAlternatives": [
+        {
+          "uci": "d2d4",
+          "feedback": {
+            "en": "This is a sound legal move, but it leads to a different opening structure.",
+            "vi": "d4 là lựa chọn hợp lệ để tranh trung tâm, dù không đi vào cấu trúc Ruy Lopez."
+          }
+        }
+      ],
+      "commonMistakes": [
+        {
+          "uci": "a2a3",
+          "explanation": {
+            "en": "This flank pawn does little to contest the center. Develop a piece or challenge the center first.",
+            "vi": "Đi tốt biên trước khi phát triển quân làm mất nhịp. Hãy tranh trung tâm trước."
+          }
+        }
+      ],
+      "opponentReplies": [
+        {
+          "afterUci": "e2e4",
+          "fenKey": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+          "uci": "e7e5",
+          "weight": 1,
+          "lineId": "ruy-berlin",
+          "nextNodeId": "ruy-lopez:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "e4: Use the pawn to contest or reinforce central squares. The Berlin Defense line shows one way to carry out this plan.",
+        "vi": "Nước e4: Chiếm trung tâm bằng tốt e. Phòng thủ Berlin là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e2",
+        "e4"
+      ]
+    },
+    {
+      "id": "ruy-lopez:rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-berlin",
+      "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "expectedUci": "g1f3",
+      "expectedByLine": {
+        "ruy-berlin": "g1f3"
+      },
+      "nextNodeId": "ruy-lopez:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "g1f3",
+          "fenKey": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -",
+          "uci": "b8c6",
+          "weight": 1,
+          "lineId": "ruy-berlin",
+          "nextNodeId": "ruy-lopez:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Nf3: Develop the knight toward the center and increase its influence. The Berlin Defense line shows one way to carry out this plan.",
+        "vi": "Nước Nf3: Phát triển mã và gây sức ép lên tốt e5. Phòng thủ Berlin là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "g1",
+          "to": "f3",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "g1",
+        "f3"
+      ]
+    },
+    {
+      "id": "ruy-lopez:r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-berlin",
+      "fenKey": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "expectedUci": "f1b5",
+      "expectedByLine": {
+        "ruy-berlin": "f1b5"
+      },
+      "nextNodeId": "ruy-lopez:r1bqkb1r/pppp1ppp/2n2n2/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "f1b5",
+          "fenKey": "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq -",
+          "uci": "g8f6",
+          "weight": 1,
+          "lineId": "ruy-berlin",
+          "nextNodeId": "ruy-lopez:r1bqkb1r/pppp1ppp/2n2n2/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -"
+        }
+      ],
+      "explanation": {
+        "en": "Bb5: Develop the bishop onto an active diagonal. The Berlin Defense line shows one way to carry out this plan.",
+        "vi": "Nước Bb5: Tượng gây áp lực lên mã bảo vệ trung tâm. Phòng thủ Berlin là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "f1",
+          "to": "b5",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "f1",
+        "b5"
+      ]
+    },
+    {
+      "id": "ruy-lopez:r1bqkb1r/pppp1ppp/2n2n2/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-berlin",
+      "fenKey": "r1bqkb1r/pppp1ppp/2n2n2/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "expectedUci": "e1g1",
+      "expectedByLine": {
+        "ruy-berlin": "e1g1"
+      },
+      "nextNodeId": "ruy-lopez:r1bqkb1r/pppp1ppp/2n5/1B2p3/4n3/5N2/PPPP1PPP/RNBQ1RK1 w kq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "e1g1",
+          "fenKey": "r1bqkb1r/pppp1ppp/2n2n2/1B2p3/4P3/5N2/PPPP1PPP/RNBQ1RK1 b kq -",
+          "uci": "f6e4",
+          "weight": 1,
+          "lineId": "ruy-berlin",
+          "nextNodeId": "ruy-lopez:r1bqkb1r/pppp1ppp/2n5/1B2p3/4n3/5N2/PPPP1PPP/RNBQ1RK1 w kq -"
+        }
+      ],
+      "explanation": {
+        "en": "O-O: O-O secures the king and connects the rooks.",
+        "vi": "Nước O-O: Lùi tượng về ô an toàn mà vẫn duy trì sức ép. Phòng thủ Berlin là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "e1",
+          "to": "g1",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "e1",
+        "g1"
+      ]
+    },
+    {
+      "id": "ruy-lopez:r1bqkb1r/pppp1ppp/2n5/1B2p3/4n3/5N2/PPPP1PPP/RNBQ1RK1 w kq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-berlin",
+      "fenKey": "r1bqkb1r/pppp1ppp/2n5/1B2p3/4n3/5N2/PPPP1PPP/RNBQ1RK1 w kq -",
+      "expectedUci": "d2d4",
+      "expectedByLine": {
+        "ruy-berlin": "d2d4"
+      },
+      "nextNodeId": "ruy-lopez:r1bqkb1r/pppp1ppp/2nn4/1B2p3/3P4/5N2/PPP2PPP/RNBQ1RK1 w kq -",
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "d2d4",
+          "fenKey": "r1bqkb1r/pppp1ppp/2n5/1B2p3/3Pn3/5N2/PPP2PPP/RNBQ1RK1 b kq -",
+          "uci": "e4d6",
+          "weight": 1,
+          "lineId": "ruy-berlin",
+          "nextNodeId": "ruy-lopez:r1bqkb1r/pppp1ppp/2nn4/1B2p3/3P4/5N2/PPP2PPP/RNBQ1RK1 w kq -"
+        }
+      ],
+      "explanation": {
+        "en": "d4: Use the pawn to contest or reinforce central squares. The Berlin Defense line shows one way to carry out this plan.",
+        "vi": "Nước d4: Nhập thành để kết nối xe và bảo vệ vua. Phòng thủ Berlin là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "d2",
+          "to": "d4",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "d2",
+        "d4"
+      ]
+    },
+    {
+      "id": "ruy-lopez:r1bqkb1r/pppp1ppp/2nn4/1B2p3/3P4/5N2/PPP2PPP/RNBQ1RK1 w kq -",
+      "openingId": "ruy-lopez",
+      "lineId": "ruy-berlin",
+      "fenKey": "r1bqkb1r/pppp1ppp/2nn4/1B2p3/3P4/5N2/PPP2PPP/RNBQ1RK1 w kq -",
+      "expectedUci": "b5c6",
+      "expectedByLine": {
+        "ruy-berlin": "b5c6"
+      },
+      "acceptedAlternatives": [],
+      "commonMistakes": [],
+      "opponentReplies": [
+        {
+          "afterUci": "b5c6",
+          "fenKey": "r1bqkb1r/pppp1ppp/2Bn4/4p3/3P4/5N2/PPP2PPP/RNBQ1RK1 b kq -",
+          "uci": "d7c6",
+          "weight": 1,
+          "lineId": "ruy-berlin"
+        }
+      ],
+      "explanation": {
+        "en": "Bxc6: Develop the bishop onto an active diagonal. The Berlin Defense line shows one way to carry out this plan.",
+        "vi": "Nước Bxc6: Chuẩn bị củng cố trung tâm bằng xe và tốt cánh hậu. Phòng thủ Berlin là một cách tiếp tục phổ biến."
+      },
+      "arrows": [
+        {
+          "from": "b5",
+          "to": "c6",
+          "color": "#d9a84e"
+        }
+      ],
+      "highlights": [
+        "b5",
+        "c6"
+      ]
+    }
+  ]
+}
