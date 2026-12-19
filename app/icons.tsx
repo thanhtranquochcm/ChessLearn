@@ -12,6 +12,8 @@ const paths = {
   arrow: "M4 12h16m-6-6 6 6-6 6",
   list: "M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1",
   flip: "M3 8h17l-4-4M21 16H4l4 4",
+  sound: "M11 5 6 9H3v6h3l5 4ZM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13",
+  muted: "M11 5 6 9H3v6h3l5 4ZM16 9l5 5M21 9l-5 5",
   check: "m5 12 5 5L20 7",
   board: "M3 3h18v18H3ZM9 3v18M15 3v18M3 9h18M3 15h18",
 };

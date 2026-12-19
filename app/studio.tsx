@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { User } from "@supabase/supabase-js";
 import { Chessboard } from "react-chessboard";
 import { DEFAULT_POSITION, type Square } from "chess.js";
@@ -18,6 +18,7 @@ import {
   engineDifficulties,
   type EngineDifficulty,
 } from "../lib/engine";
+import { playMoveSound, type MoveSound } from "../lib/move-sound";
 import { Account, db } from "./account";
 import { SectionMenu } from "./navigation";
 import { Icon, Knight } from "./icons";
@@ -126,6 +127,20 @@ function Practice({
     [failed, fail] = useState(false),
     [promotion, promote] = useState(""),
     [resigned, resign] = useState(false);
+  const [sound, setSound] = useState(true);
+  const [notice, setNotice] = useState<{
+    id: number;
+    move: string;
+    actor: "you" | "opponent";
+    check: boolean;
+    mate: boolean;
+    turn: "w" | "b";
+  } | null>(null);
+  const noticeTimer = useRef<ReturnType<typeof setTimeout> | undefined>(
+    undefined,
+  );
+  const noticeId = useRef(0);
+  const announced = useRef("");
   const current = lesson?.steps[Math.min(index, lesson.steps.length - 1)],
     bot = !lesson && !puzzle;
   const lessonCopy = lesson ? lessonTranslations[lesson.id] : undefined;
@@ -174,6 +189,71 @@ function Practice({
     thinking = bot && !done && game.turn() === "b";
   const locked =
     !ready || loading || done || thinking || (!!lesson && !current?.move);
+  const history = game.history({ verbose: true });
+  function toggleSound() {
+    setSound((on) => {
+      const next = !on;
+      try {
+        localStorage.setItem("tempo-move-sound", next ? "on" : "off");
+      } catch {}
+      return next;
+    });
+  }
+  function announce(
+    move: string,
+    actor: "you" | "opponent",
+    board: ReturnType<typeof position>,
+  ) {
+    const mate = board.isCheckmate();
+    const check = !mate && board.isCheck();
+    const flags = board.history({ verbose: true }).at(-1)?.flags ?? "";
+    setNotice({
+      id: ++noticeId.current,
+      move,
+      actor,
+      check,
+      mate,
+      turn: board.turn(),
+    });
+    clearTimeout(noticeTimer.current);
+    noticeTimer.current = setTimeout(() => setNotice(null), 2600);
+    if (sound) {
+      const kind: MoveSound = mate
+        ? "mate"
+        : check
+          ? "check"
+          : flags.includes("c") || flags.includes("e")
+            ? "capture"
+            : "move";
+      playMoveSound(kind);
+    }
+  }
+  useEffect(() => {
+    try {
+      setSound(localStorage.getItem("tempo-move-sound") !== "off");
+    } catch {}
+  }, []);
+  useEffect(() => {
+    setNotice(null);
+    announced.current = "";
+  }, [lesson?.id, puzzle?.id]);
+  useEffect(() => () => clearTimeout(noticeTimer.current), []);
+  useEffect(() => {
+    // Lessons advance to a new position immediately, so their move notice is
+    // raised by submit() instead of from the board history.
+    if (lesson) return;
+    if (history.length === 0) {
+      setNotice(null);
+      announced.current = "";
+      return;
+    }
+    const last = history[history.length - 1];
+    const signature = `${puzzle?.id ?? "bot"}:${history.length}:${last.san}`;
+    if (announced.current === signature) return;
+    announced.current = signature;
+    const solver = puzzle ? puzzle.fen.split(" ")[1] : "w";
+    announce(last.san, last.color === solver ? "you" : "opponent", game);
+  }, [history.length, lesson, puzzle, sound]);
   useEffect(() => {
     if (!user_id || !db) return;
     let live = true;
@@ -264,6 +344,12 @@ function Practice({
         say(t("legalLessonMove", { hint: lessonHint ?? lesson.hint }));
         return false;
       }
+      const after = position(fen, line);
+      announce(
+        after.history({ verbose: true }).at(-1)?.san ?? move,
+        "you",
+        after,
+      );
       update(line);
       advance();
     } else if (puzzle) {
@@ -284,7 +370,11 @@ function Practice({
     return true;
   }
   const styles: Record<string, React.CSSProperties> = {};
-  const lastMove = puzzle && (moves.at(-1) ?? puzzle.setup);
+  const lastMove = puzzle
+    ? (moves.at(-1) ?? puzzle.setup)
+    : history.length > 0
+      ? history[history.length - 1].from + history[history.length - 1].to
+      : undefined;
   if (lastMove) {
     for (const square of [lastMove.slice(0, 2), lastMove.slice(2, 4)])
       styles[square] = { boxShadow: "inset 0 0 0 80px #f1c44d66" };
@@ -434,9 +524,47 @@ function Practice({
                 }}
               />
             </div>
+            {notice && (!done || notice.mate) && (
+              <div
+                key={notice.id}
+                className={
+                  "board-notice" +
+                  (notice.mate ? " mate" : notice.check ? " check" : "")
+                }
+                role="status"
+                aria-live="polite"
+              >
+                <span className="board-notice-mark" aria-hidden="true">
+                  {notice.mate ? "×" : notice.check ? "!" : "•"}
+                </span>
+                <span className="board-notice-text">
+                  <strong>
+                    {notice.actor === "you"
+                      ? t("youPlayed", { move: notice.move })
+                      : t("opponentPlayed", {
+                          side: bot ? "Stockfish" : t("opponent"),
+                          move: notice.move,
+                        })}
+                  </strong>
+                  <span>
+                    {notice.mate
+                      ? t("checkmate")
+                      : (notice.check ? t("checkNotice") + " · " : "") +
+                        (notice.turn === "w"
+                          ? t("whiteToMove")
+                          : t("blackToMove"))}
+                  </span>
+                </span>
+              </div>
+            )}
             <div className="board-controls">
               <span className="turn">
-                <i className={game.turn() === "b" ? "black" : ""} />
+                <i
+                  className={
+                    (game.turn() === "b" ? "black" : "") +
+                    (notice ? " pulse" : "")
+                  }
+                />
                 {done
                   ? t("finished")
                   : lesson && !current?.move
@@ -445,14 +573,25 @@ function Practice({
                       ? t("whiteToMove")
                       : t("blackToMove")}
               </span>
-              <button
-                aria-pressed={flipped}
-                className="subtle"
-                onClick={() => setFlipped(!flipped)}
-              >
-                <Icon name="flip" />
-                {t("flipBoard")}
-              </button>
+              <div className="board-actions">
+                <button
+                  aria-pressed={sound}
+                  aria-label={t("moveSound")}
+                  className="subtle"
+                  title={t("moveSound")}
+                  onClick={toggleSound}
+                >
+                  <Icon name={sound ? "sound" : "muted"} />
+                </button>
+                <button
+                  aria-pressed={flipped}
+                  className="subtle"
+                  onClick={() => setFlipped(!flipped)}
+                >
+                  <Icon name="flip" />
+                  {t("flipBoard")}
+                </button>
+              </div>
             </div>
           </section>
           <aside className="coach-panel" aria-label={t("practiceInstructions")}>
