@@ -190,8 +190,10 @@ footer a {
 }
 
 .practice-layout {
+  container-name: practice;
+  container-type: inline-size;
   display: grid;
-  grid-template-columns: 272px minmax(0, 1fr);
+  grid-template-columns: clamp(240px, 15vw, 272px) minmax(0, 1fr);
   align-items: start;
   max-width: 1920px;
   min-height: calc(100vh - 74px);
@@ -620,8 +622,8 @@ footer a {
   min-width: 0;
   width: 100%;
   margin-inline: auto;
-  max-width: 1270px;
-  padding: 16px clamp(20px, 3vw, 46px) 24px;
+  max-width: 1460px;
+  padding: 16px clamp(20px, 2vw, 40px) 24px;
 }
 .location {
   display: flex;
@@ -671,7 +673,7 @@ footer a {
 }
 .practice-body {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(290px, 0.78fr);
+  grid-template-columns: minmax(0, 1fr) minmax(320px, min(38%, 440px));
   align-items: start;
   gap: clamp(18px, 2.4vw, 34px);
 }
@@ -681,7 +683,7 @@ footer a {
 }
 .board {
   aspect-ratio: 1;
-  width: min(100%, 720px);
+  width: min(100%, 800px);
   margin: 0 auto;
   overflow: hidden;
   border: 1px solid rgb(25 56 45 / 10%);
@@ -697,7 +699,7 @@ footer a {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  width: min(100%, 720px);
+  width: min(100%, 800px);
   margin: 13px auto 0;
 }
 .turn {
@@ -736,7 +738,7 @@ footer a {
   display: flex;
   align-items: center;
   gap: 10px;
-  width: min(100%, 720px);
+  width: min(100%, 800px);
   margin: 13px auto 0;
   padding: 8px 12px;
   border: 1px solid #dce2d8;
@@ -1118,14 +1120,25 @@ dialog form [role="status"] {
     grid-template-columns: 240px minmax(0, 1fr);
   }
   .practice-workspace {
-    padding-inline: 22px;
+    padding-inline: clamp(20px, 2vw, 26px);
   }
   .practice-body {
-    grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.86fr);
+    grid-template-columns: minmax(0, 1fr) minmax(280px, min(40%, 380px));
     gap: 20px;
   }
   .coach-card {
     padding: 21px;
+  }
+}
+@container practice (max-width: 839px) {
+  .practice-body {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .practice-stage,
+  .coach-panel {
+    width: min(100%, 720px);
+    margin-inline: auto;
   }
 }
 @media (max-width: 1079px) {
