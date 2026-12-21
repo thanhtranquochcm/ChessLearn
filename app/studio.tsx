@@ -144,14 +144,22 @@ function Practice({
   const current = lesson?.steps[Math.min(index, lesson.steps.length - 1)],
     bot = !lesson && !puzzle;
   const lessonCopy = lesson ? lessonTranslations[lesson.id] : undefined;
-  const lessonTitle = lessonCopy && locale === "vi" ? lessonCopy.title : lesson?.title;
-  const lessonChapter = lessonCopy && locale === "vi" ? lessonCopy.chapter : lesson?.chapter;
-  const lessonHint = lessonCopy && locale === "vi" ? lessonCopy.hint : lesson?.hint;
-  const lessonWhy = lessonCopy && locale === "vi" ? lessonCopy.why : lesson?.why;
-  const lessonStepText = lessonCopy && locale === "vi"
-    ? index === 0 ? lessonCopy.text : lessonCopy.task
-    : current?.text;
-  const puzzleTitle = puzzle && locale === "vi" ? puzzle.titleVi : puzzle?.title;
+  const lessonTitle =
+    lessonCopy && locale === "vi" ? lessonCopy.title : lesson?.title;
+  const lessonChapter =
+    lessonCopy && locale === "vi" ? lessonCopy.chapter : lesson?.chapter;
+  const lessonHint =
+    lessonCopy && locale === "vi" ? lessonCopy.hint : lesson?.hint;
+  const lessonWhy =
+    lessonCopy && locale === "vi" ? lessonCopy.why : lesson?.why;
+  const lessonStepText =
+    lessonCopy && locale === "vi"
+      ? index === 0
+        ? lessonCopy.text
+        : lessonCopy.task
+      : current?.text;
+  const puzzleTitle =
+    puzzle && locale === "vi" ? puzzle.titleVi : puzzle?.title;
   const puzzleHint = puzzle && locale === "vi" ? puzzle.hintVi : puzzle?.hint;
   useEffect(() => {
     try {
@@ -471,7 +479,7 @@ function Practice({
           {!bot && (
             <nav className="pager" aria-label={mode + " navigation"}>
               {previous ? (
-                  <a href={previous} aria-label={t("previousMode", { mode })}>
+                <a href={previous} aria-label={t("previousMode", { mode })}>
                   <Icon name="left" />
                 </a>
               ) : (
@@ -577,7 +585,7 @@ function Practice({
                 <button
                   aria-pressed={sound}
                   aria-label={t("moveSound")}
-                  className="subtle"
+                  className="subtle sound-toggle-button"
                   title={t("moveSound")}
                   onClick={toggleSound}
                 >
@@ -585,7 +593,7 @@ function Practice({
                 </button>
                 <button
                   aria-pressed={flipped}
-                  className="subtle"
+                  className="subtle flip-board-button"
                   onClick={() => setFlipped(!flipped)}
                 >
                   <Icon name="flip" />
@@ -611,7 +619,10 @@ function Practice({
                   aria-valuetext={
                     done
                       ? t("complete")
-                      : t("stepOf", { step: index + 1, count: lesson.steps.length })
+                      : t("stepOf", {
+                          step: index + 1,
+                          count: lesson.steps.length,
+                        })
                   }
                 >
                   {lesson.steps.map((_, i) => (
@@ -631,38 +642,40 @@ function Practice({
                     ? "Loading…"
                     : done
                       ? lesson
-                         ? t("lessonComplete")
+                        ? t("lessonComplete")
                         : puzzle
                           ? game.isCheckmate()
-                             ? t("checkmatePuzzleSolved")
-                             : t("puzzleSolved")
+                            ? t("checkmatePuzzleSolved")
+                            : t("puzzleSolved")
                           : (resigned
-                               ? t("youResigned")
-                               : game.isCheckmate()
-                                 ? t("checkmate")
-                                 : t("draw")) +
+                              ? t("youResigned")
+                              : game.isCheckmate()
+                                ? t("checkmate")
+                                : t("draw")) +
                             " · " +
                             end
                       : (lessonStepText ??
                         (puzzle
-                           ? (black ? t("black") : t("white")) +
-                             " " + t("toMove") + ". " +
-                             (puzzle.theme === "mate"
-                               ? puzzle.sourceId && moves.length === 0
-                                 ? t("findCheckmate")
-                                 : t("mateIn", { count: remaining })
-                               : remaining === 1
-                                 ? t("findBestMove")
-                                 : t("findBestLine", { count: remaining }))
-                           : failed
-                             ? t("engineUnavailable")
-                             : thinking
-                               ? t("stockfishThinking")
-                               : game.isCheck()
-                                 ? t("checkWhiteToMove")
-                                 : t("youPlayWhite")))}
+                          ? (black ? t("black") : t("white")) +
+                            " " +
+                            t("toMove") +
+                            ". " +
+                            (puzzle.theme === "mate"
+                              ? puzzle.sourceId && moves.length === 0
+                                ? t("findCheckmate")
+                                : t("mateIn", { count: remaining })
+                              : remaining === 1
+                                ? t("findBestMove")
+                                : t("findBestLine", { count: remaining }))
+                          : failed
+                            ? t("engineUnavailable")
+                            : thinking
+                              ? t("stockfishThinking")
+                              : game.isCheck()
+                                ? t("checkWhiteToMove")
+                                : t("youPlayWhite")))}
                 </p>
-                 {lesson && done && <p className="why">{lessonWhy}</p>}
+                {lesson && done && <p className="why">{lessonWhy}</p>}
                 {note && <p className="feedback">{note}</p>}
                 {game.history().length > 0 && (
                   <div className="history">{game.history().join("  ")}</div>
@@ -691,8 +704,8 @@ function Practice({
                   >
                     <input
                       name="move"
-                       aria-label={t("moveInput")}
-                       placeholder={lesson || puzzle ? t("fromTo") : "e2e4"}
+                      aria-label={t("moveInput")}
+                      placeholder={lesson || puzzle ? t("fromTo") : "e2e4"}
                       required
                       maxLength={5}
                     />
@@ -703,18 +716,22 @@ function Practice({
               {lesson && !locked && current?.move && (
                 <div className="study-tools">
                   <details>
-                     <summary>{t("showHint")}</summary>
-                     <p>{lessonHint}</p>
+                    <summary>{t("showHint")}</summary>
+                    <p>{lessonHint}</p>
                     <details>
-                       <summary>{t("revealMove")}</summary>
+                      <summary>{t("revealMove")}</summary>
                       <p>
-                         {t("move")} {current.move}. {lessonWhy}
+                        {t("move")} {current.move}. {lessonWhy}
                       </p>
                     </details>
                   </details>
                   <details>
-                     <summary>{t("reviewIdea")}</summary>
-                     <p>{lessonCopy && locale === "vi" ? lessonCopy.text : lesson.steps[0].text}</p>
+                    <summary>{t("reviewIdea")}</summary>
+                    <p>
+                      {lessonCopy && locale === "vi"
+                        ? lessonCopy.text
+                        : lesson.steps[0].text}
+                    </p>
                   </details>
                 </div>
               )}
@@ -731,20 +748,22 @@ function Practice({
                   ))}
                 </div>
               )}
-               {failed && <button onClick={() => fail(false)}>{t("retry")}</button>}
+              {failed && (
+                <button onClick={() => fail(false)}>{t("retry")}</button>
+              )}
               {puzzle && !done && (
                 <div className="study-tools" key={moves.length}>
                   <details>
-                       <summary>{t("showHint")}</summary>
+                    <summary>{t("showHint")}</summary>
                     <p>
-                       {puzzleHint}{" "}
+                      {puzzleHint}{" "}
                       {puzzle.sourceId &&
                         "Look at the piece on " +
                           solution[moves.length].slice(0, 2) +
                           "."}
                     </p>
                     <details>
-                       <summary>{t("revealMove")}</summary>
+                      <summary>{t("revealMove")}</summary>
                       <p>Play {solution[moves.length]}.</p>
                     </details>
                   </details>
@@ -759,7 +778,7 @@ function Practice({
                     play(moves, true);
                   }}
                 >
-                   {locale === "vi" ? "Xin thua" : "Resign"}
+                  {locale === "vi" ? "Xin thua" : "Resign"}
                 </button>
               )}
               {(bot || moves.length > 0 || done) && (
@@ -775,7 +794,7 @@ function Practice({
                     resign(false);
                   }}
                 >
-                   {bot ? t("newGame") : t("restart")}
+                  {bot ? t("newGame") : t("restart")}
                 </button>
               )}
               <div role="status">{saved}</div>
@@ -795,12 +814,14 @@ function Practice({
                 <Icon name="board" />
                 <div>
                   <strong>
-                     {lesson && !current?.move ? t("boardGuide") : t("makingAMove")}
+                    {lesson && !current?.move
+                      ? t("boardGuide")
+                      : t("makingAMove")}
                   </strong>
                   <p>
                     {lesson && !current?.move
-                       ? t("unlockBoard")
-                       : t("moveInstructions")}
+                      ? t("unlockBoard")
+                      : t("moveInstructions")}
                   </p>
                 </div>
               </div>

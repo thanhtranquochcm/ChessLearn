@@ -32,13 +32,18 @@
   box-sizing: border-box;
 }
 html {
+  height: 100%;
   min-width: 320px;
   scroll-behavior: smooth;
 }
 body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
   margin: 0;
   min-width: 320px;
-  min-height: 100vh;
+  overflow: hidden;
   background: var(--paper);
 }
 a {
@@ -78,6 +83,7 @@ button {
 }
 
 .topbar {
+  flex: 0 0 auto;
   position: sticky;
   z-index: 12;
   top: 0;
@@ -173,6 +179,7 @@ button {
   background: var(--green-pale);
 }
 footer {
+  flex: 0 0 auto;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -187,22 +194,26 @@ footer a {
   color: var(--green);
   text-decoration: underline;
   text-underline-offset: 2px;
+  overflow-wrap: anywhere;
 }
 
 .practice-layout {
+  flex: 1 1 0;
   container-name: practice;
   container-type: inline-size;
   display: grid;
   grid-template-columns: clamp(240px, 15vw, 272px) minmax(0, 1fr);
-  align-items: start;
+  align-items: stretch;
   max-width: 1920px;
-  min-height: calc(100vh - 74px);
+  width: 100%;
+  min-height: 0;
   margin: 0 auto;
 }
 .sidebar {
   position: sticky;
-  top: 74px;
-  height: calc(100vh - 74px);
+  top: 0;
+  min-height: 0;
+  height: 100%;
   overflow: hidden;
   border-right: 1px solid var(--line);
   background: #f8f8f2;
@@ -244,6 +255,7 @@ footer a {
 }
 .resume-lesson {
   display: flex;
+  min-width: 0;
   align-items: flex-start;
   gap: 8px;
   margin: -4px 0 12px;
@@ -254,6 +266,7 @@ footer a {
   font-size: 12px;
   font-weight: 700;
   line-height: 1.4;
+  overflow-wrap: anywhere;
 }
 .resume-lesson:hover {
   background: #dcebdd;
@@ -619,11 +632,15 @@ footer a {
   display: none;
 }
 .practice-workspace {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  min-height: 0;
+  height: 100%;
   min-width: 0;
   width: 100%;
   margin-inline: auto;
   max-width: 1460px;
-  padding: 16px clamp(20px, 2vw, 40px) 24px;
+  padding: clamp(10px, 1.4vh, 16px) clamp(20px, 2vw, 40px);
 }
 .location {
   display: flex;
@@ -634,6 +651,10 @@ footer a {
   color: var(--muted);
   font-size: 12px;
   font-weight: 650;
+}
+.location > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 .pager {
   display: flex;
@@ -672,18 +693,24 @@ footer a {
   height: 18px;
 }
 .practice-body {
+  min-height: 0;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(320px, min(38%, 440px));
-  align-items: start;
+  align-items: stretch;
   gap: clamp(18px, 2.4vw, 34px);
 }
 .practice-stage {
   min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   scroll-margin-top: 115px;
 }
 .board {
   aspect-ratio: 1;
-  width: min(100%, 800px);
+  width: min(100%, 800px, max(280px, calc(100dvh - 340px)));
+  flex: 0 1 auto;
   margin: 0 auto;
   overflow: hidden;
   border: 1px solid rgb(25 56 45 / 10%);
@@ -700,9 +727,11 @@ footer a {
   justify-content: space-between;
   gap: 12px;
   width: min(100%, 800px);
+  flex: 0 0 auto;
   margin: 13px auto 0;
 }
 .turn {
+  min-width: 0;
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -730,15 +759,23 @@ footer a {
   align-items: center;
   gap: 8px;
 }
-.board-actions .subtle {
+.board-actions .sound-toggle-button {
   width: 42px;
   padding: 0;
+  flex: 0 0 42px;
+}
+.board-actions .flip-board-button {
+  min-width: 96px;
+  padding-inline: 12px;
+  white-space: nowrap;
 }
 .board-notice {
   display: flex;
   align-items: center;
   gap: 10px;
   width: min(100%, 800px);
+  min-width: 0;
+  flex: 0 0 auto;
   margin: 13px auto 0;
   padding: 8px 12px;
   border: 1px solid #dce2d8;
@@ -762,6 +799,8 @@ footer a {
   line-height: 1;
 }
 .board-notice-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -809,6 +848,8 @@ footer a {
 }
 .subtle {
   display: inline-flex;
+  min-width: 0;
+  max-width: 100%;
   align-items: center;
   justify-content: center;
   gap: 8px;
@@ -820,6 +861,7 @@ footer a {
   color: var(--ink-soft);
   font-size: 12px;
   font-weight: 640;
+  overflow-wrap: anywhere;
   cursor: pointer;
 }
 .subtle:hover {
@@ -833,8 +875,13 @@ footer a {
 }
 .coach-panel {
   min-width: 0;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 .coach-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
   padding: clamp(20px, 2.3vw, 30px);
   border: 1px solid var(--line);
   border-radius: 18px;
@@ -843,6 +890,8 @@ footer a {
 }
 .coach-heading {
   display: flex;
+  min-width: 0;
+  overflow-wrap: anywhere;
   align-items: center;
   gap: 9px;
   color: var(--green);
@@ -874,6 +923,7 @@ footer a {
   background: #8fbaa0;
 }
 .coach-card h1 {
+  overflow-wrap: anywhere;
   margin: 13px 0 11px;
   color: var(--ink);
   font-size: clamp(22px, 2.1vw, 30px);
@@ -884,6 +934,7 @@ footer a {
   margin-top: 0;
 }
 .coach-card p {
+  overflow-wrap: anywhere;
   margin: 0 0 13px;
   color: var(--ink-soft);
   font-size: 15px;
@@ -964,8 +1015,12 @@ footer a {
 }
 .coach-card > button:not(.plain),
 .coach-card form > button {
+  min-width: 0;
+  max-width: 100%;
   flex-shrink: 0;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: center;
 }
 .coach-card button svg,
 .action svg {
@@ -1091,6 +1146,12 @@ dialog form {
   display: grid;
   gap: 12px;
 }
+dialog form button {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
 dialog h2 {
   margin: 0 0 5px;
   font-size: 21px;
@@ -1130,6 +1191,31 @@ dialog form [role="status"] {
     padding: 21px;
   }
 }
+@media (max-width: 980px), (max-height: 680px) {
+  body {
+    height: auto;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+  .practice-layout {
+    flex: 0 0 auto;
+    min-height: calc(100dvh - 130px);
+  }
+  .practice-workspace {
+    height: auto;
+  }
+  .opening-page {
+    display: block;
+    flex: 0 0 auto;
+    min-height: 0;
+    overflow: visible;
+    padding-block: 24px 44px;
+  }
+  .opening-layout {
+    height: auto;
+  }
+}
 @container practice (max-width: 839px) {
   .practice-body {
     grid-template-columns: minmax(0, 1fr);
@@ -1144,11 +1230,11 @@ dialog form [role="status"] {
 @media (max-width: 1079px) {
   .practice-layout {
     grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
     align-content: start;
     align-items: center;
     gap: 15px;
-    padding: 16px clamp(18px, 3vw, 32px) 30px;
-    min-height: calc(100dvh - 74px);
+    padding: 8px clamp(18px, 3vw, 32px) 12px;
   }
   .sidebar {
     display: none;
@@ -1232,6 +1318,7 @@ dialog form [role="status"] {
   .practice-body {
     grid-area: 2 / 1 / auto / -1;
     grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+    align-items: stretch;
     gap: 20px;
   }
 }
@@ -1330,6 +1417,14 @@ dialog form [role="status"] {
   .board-controls {
     margin-top: 10px;
   }
+  .board-actions .sound-toggle-button {
+    width: 40px;
+    flex-basis: 40px;
+  }
+  .board-actions .flip-board-button {
+    min-width: 90px;
+    padding-inline: 9px;
+  }
   .turn {
     font-size: 11px;
   }
@@ -1424,16 +1519,23 @@ dialog form [role="status"] {
   color: white;
 }
 .opening-page {
+  display: grid;
+  flex: 1 1 0;
+  grid-template-rows: auto auto minmax(0, 1fr);
+  gap: clamp(8px, 1vh, 14px);
+  min-height: 0;
   width: min(1500px, calc(100% - 48px));
   margin: 0 auto;
-  padding: 48px 0 80px;
+  overflow: hidden;
+  padding: clamp(12px, 1.6vh, 20px) 0;
 }
 .opening-hero {
   display: flex;
   align-items: end;
   justify-content: space-between;
   gap: 24px;
-  margin-bottom: 28px;
+  min-width: 0;
+  margin-bottom: 0;
 }
 .opening-hero h1 {
   margin: 7px 0 8px;
@@ -1448,6 +1550,7 @@ dialog form [role="status"] {
   color: var(--ink-soft);
   font-size: 17px;
   line-height: 1.6;
+  overflow-wrap: anywhere;
 }
 .opening-due-card {
   display: grid;
@@ -1467,8 +1570,9 @@ dialog form [role="status"] {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-bottom: 19px;
-  padding: 13px;
+  min-width: 0;
+  margin-bottom: 0;
+  padding: 10px;
   border: 1px solid var(--line);
   border-radius: 15px;
   background: var(--surface);
@@ -1484,6 +1588,8 @@ dialog form [role="status"] {
 }
 .opening-filters select,
 .opening-controls select {
+  min-width: 0;
+  max-width: 100%;
   min-height: 39px;
   padding: 0 28px 0 10px;
   border: 1px solid var(--line);
@@ -1494,13 +1600,16 @@ dialog form [role="status"] {
 }
 .opening-layout {
   display: grid;
-  grid-template-columns: minmax(285px, 0.7fr) minmax(0, 1.65fr);
-  gap: 18px;
-  align-items: start;
+  grid-template-columns: minmax(260px, min(28%, 360px)) minmax(0, 1fr);
+  gap: 16px;
+  min-height: 0;
+  height: 100%;
+  align-items: stretch;
 }
 .opening-catalog,
 .opening-practice-panel {
   min-width: 0;
+  min-height: 0;
   padding: 18px;
   border: 1px solid var(--line);
   border-radius: 18px;
@@ -1510,8 +1619,9 @@ dialog form [role="status"] {
 .opening-catalog {
   display: grid;
   gap: 8px;
-  max-height: 760px;
-  overflow: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 .opening-card-list {
   display: grid;
@@ -1525,13 +1635,17 @@ dialog form [role="status"] {
 }
 .opening-catalog-header h2,
 .opening-panel-heading h2 {
+  min-width: 0;
   margin: 0;
   color: var(--ink);
   letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
 }
 .opening-catalog-header span {
+  min-width: 0;
   color: var(--muted);
   font-size: 12px;
+  overflow-wrap: anywhere;
 }
 .opening-card {
   display: grid;
@@ -1544,7 +1658,10 @@ dialog form [role="status"] {
   color: var(--ink);
   text-align: left;
   cursor: pointer;
-  transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease,
+    transform 0.15s ease;
 }
 .opening-card:hover,
 .opening-card.selected {
@@ -1555,12 +1672,22 @@ dialog form [role="status"] {
 .opening-card-top,
 .opening-card-bottom {
   display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
 }
 .opening-card-top strong {
+  flex: 1 1 120px;
+  min-width: 0;
   font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.opening-card-top small,
+.opening-card-bottom small {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 .opening-card small {
   color: var(--muted);
@@ -1590,26 +1717,36 @@ dialog form [role="status"] {
 }
 .opening-practice-panel {
   min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
 }
 .opening-panel-heading {
   display: flex;
   align-items: start;
   justify-content: space-between;
   gap: 20px;
+  min-width: 0;
   padding: 4px 3px 20px;
   border-bottom: 1px solid var(--line);
+}
+.opening-panel-heading > div {
+  min-width: 0;
+  flex: 1 1 auto;
 }
 .opening-panel-heading p {
   max-width: 680px;
   margin: 7px 0 0;
   color: var(--ink-soft);
   line-height: 1.55;
+  overflow-wrap: anywhere;
 }
 .opening-controls {
   display: flex;
   flex-wrap: wrap;
   align-items: end;
   gap: 10px;
+  min-width: 0;
   padding: 17px 3px;
 }
 .opening-controls label:first-child {
@@ -1626,13 +1763,46 @@ dialog form [role="status"] {
   display: grid;
   grid-template-columns: minmax(300px, 0.96fr) minmax(260px, 0.75fr);
   gap: 22px;
-  align-items: start;
+  min-height: 0;
+  align-items: stretch;
   padding-top: 4px;
+}
+.opening-page:has(.opening-board-layout) {
+  grid-template-rows: minmax(0, 1fr);
+  padding-block: 8px;
+}
+.opening-page:has(.opening-board-layout) > .opening-hero,
+.opening-page:has(.opening-board-layout) > .opening-filters {
+  display: none;
+}
+.opening-page:has(.opening-board-layout) .opening-panel-heading {
+  gap: 12px;
+  padding-bottom: 10px;
+}
+.opening-page:has(.opening-board-layout) .opening-panel-heading p {
+  display: none;
+}
+.opening-page:has(.opening-board-layout) .opening-controls {
+  gap: 8px;
+  padding-block: 8px;
+}
+.opening-page:has(.opening-board-layout) .opening-coach-card h4 {
+  margin-top: 12px;
+}
+.opening-page:has(.opening-board-layout) .opening-stats {
+  margin-block: 10px 8px;
+}
+.opening-page:has(.opening-board-layout) .opening-history {
+  margin-top: 10px;
 }
 .opening-board-column {
   min-width: 0;
+  min-height: 0;
 }
 .opening-board {
+  width: min(100%, 620px, max(280px, calc(100dvh - 380px)));
+  aspect-ratio: 1;
+  margin-inline: auto;
   overflow: hidden;
   border: 5px solid #264e3d;
   border-radius: 10px;
@@ -1642,7 +1812,9 @@ dialog form [role="status"] {
   width: 100%;
 }
 .opening-coach-card {
-  padding: 22px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: clamp(14px, 1.8vh, 22px);
   border: 1px solid #e1e9dc;
   border-radius: 16px;
   background: #f6f8f1;
@@ -1652,6 +1824,7 @@ dialog form [role="status"] {
   color: var(--ink);
   font-size: 22px;
   letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
 }
 .opening-coach-card h4 {
   margin: 23px 0 5px;
@@ -1659,14 +1832,17 @@ dialog form [role="status"] {
   font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.08em;
+  overflow-wrap: anywhere;
 }
 .opening-coach-card p {
   margin: 0;
   color: var(--ink-soft);
   font-size: 14px;
   line-height: 1.65;
+  overflow-wrap: anywhere;
 }
 .opening-stats {
+  min-width: 0;
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -1675,6 +1851,8 @@ dialog form [role="status"] {
   font-size: 11px;
 }
 .opening-stats span {
+  min-width: 0;
+  overflow-wrap: anywhere;
   padding: 5px 8px;
   border-radius: 7px;
   background: white;
@@ -1691,6 +1869,7 @@ dialog form [role="status"] {
   cursor: pointer;
 }
 .opening-history {
+  min-width: 0;
   margin-top: 18px;
   padding-top: 12px;
   border-top: 1px solid #dfe8dd;
@@ -1767,6 +1946,12 @@ dialog form [role="status"] {
   }
   .opening-panel-heading {
     display: grid;
+  }
+  .opening-page:has(.opening-board-layout) .opening-panel-heading {
+    display: flex;
+  }
+  .opening-page:has(.opening-board-layout) .opening-controls {
+    display: flex;
   }
   .opening-controls {
     display: grid;

@@ -1,5 +1,83 @@
 import { test, expect } from "@playwright/test";
 import { lessons } from "../lib/content";
+import { puzzles } from "../lib/puzzles";
+
+async function viewportOverflow(page: import("@playwright/test").Page) {
+  return page.evaluate(() => {
+    const textSelectors = [
+      ".primary-link",
+      ".account-area > small",
+      ".account-area > button",
+      ".location > span",
+      ".resume-lesson",
+      ".menu-head h2",
+      ".chapter > summary",
+      ".lesson-link",
+      ".puzzle-link",
+      ".board-actions button",
+      ".board-notice-text",
+      ".coach-card h1",
+      ".coach-card p",
+      ".coach-card button",
+      ".opening-hero h1",
+      ".opening-hero p",
+      ".opening-due-card",
+      ".opening-card-top strong",
+      ".opening-card-top small",
+      ".opening-panel-heading h2",
+      ".opening-panel-heading p",
+      ".opening-controls label",
+      ".opening-coach-card h3",
+      ".opening-coach-card p",
+      ".opening-stats span",
+      ".opening-history",
+      "footer a",
+    ].join(",");
+    const textOverflow = Array.from(document.querySelectorAll(textSelectors))
+      .filter((element) => {
+        const style = getComputedStyle(element);
+        return (
+          element.clientWidth > 0 &&
+          element.scrollWidth > element.clientWidth + 1 &&
+          !["hidden", "clip", "auto", "scroll"].includes(style.overflowX)
+        );
+      })
+      .map((element) => ({
+        selector:
+          element.tagName.toLowerCase() +
+          (typeof element.className === "string" && element.className
+            ? "." + element.className.trim().replace(/\s+/g, ".")
+            : ""),
+        text: (element.textContent ?? "").trim().slice(0, 100),
+        clientWidth: element.clientWidth,
+        scrollWidth: element.scrollWidth,
+      }));
+    const footer = document.querySelector("footer")?.getBoundingClientRect();
+    const practiceLayout = document
+      .querySelector(".practice-layout")
+      ?.getBoundingClientRect();
+    const board = document
+      .querySelector(".board, .opening-board")
+      ?.getBoundingClientRect();
+    return {
+      viewportWidth: innerWidth,
+      viewportHeight: innerHeight,
+      documentWidth: document.documentElement.scrollWidth,
+      documentHeight: document.documentElement.scrollHeight,
+      footerBottom: footer ? Math.round(footer.bottom) : null,
+      footerTop: footer ? Math.round(footer.top) : null,
+      practiceWidth: practiceLayout ? Math.round(practiceLayout.width) : null,
+      boardRight: board ? Math.round(board.right) : null,
+      boardBottom: board ? Math.round(board.bottom) : null,
+      boardFitsAboveFooter:
+        !board ||
+        !footer ||
+        (board.right <= innerWidth + 1 && board.bottom <= footer.top + 1),
+      textOverflow,
+    };
+  });
+}
+
 test("all guided lessons can be completed", async ({ page }) => {
   test.setTimeout(90000);
   await page.goto("/?lesson=promote");
@@ -63,3 +141,72 @@ for (const width of [1280, 375])
     ).toBe(width);
     await page.close();
   });
+
+test("desktop layouts fit the viewport and keep text inside its boxes", async ({
+  browser,
+}) => {
+  test.setTimeout(90000);
+  const viewports = [
+    { width: 1280, height: 720 },
+    { width: 1366, height: 768 },
+    { width: 1440, height: 900 },
+  ];
+  const routes = [
+    "/?lesson=squares",
+    `/?puzzle=${puzzles[0].id}`,
+    "/?play=bot",
+    "/openings",
+  ];
+
+  for (const viewport of viewports) {
+    const context = await browser.newContext({ viewport });
+    const page = await context.newPage();
+    try {
+      for (const route of routes) {
+        await page.goto(route);
+        await page.locator(".locale-switch button").nth(0).click();
+        if (route === "/openings")
+          await page.getByRole("button", { name: "Practice opening" }).click();
+        if (route === routes[0]) {
+          await expect(page.locator(".flip-board-button")).toHaveCSS(
+            "white-space",
+            "nowrap",
+          );
+          await expect(page.locator(".flip-board-button")).toHaveCSS(
+            "min-width",
+            "96px",
+          );
+        }
+        for (const localeIndex of [0, 1]) {
+          const metrics = await viewportOverflow(page);
+          expect(metrics.documentWidth).toBeLessThanOrEqual(
+            metrics.viewportWidth + 1,
+          );
+          expect(metrics.documentHeight).toBeLessThanOrEqual(
+            metrics.viewportHeight + 1,
+          );
+          expect(metrics.footerBottom).toBeLessThanOrEqual(
+            metrics.viewportHeight + 1,
+          );
+          if (route !== "/openings")
+            expect(metrics.practiceWidth).toBeGreaterThanOrEqual(
+              metrics.viewportWidth - 1,
+            );
+          expect(
+            metrics.boardFitsAboveFooter,
+            JSON.stringify({ route, viewport, metrics }),
+          ).toBe(true);
+          expect(
+            metrics.textOverflow,
+            JSON.stringify(metrics.textOverflow),
+          ).toEqual([]);
+
+          if (localeIndex === 0)
+            await page.locator(".locale-switch button").nth(1).click();
+        }
+      }
+    } finally {
+      await context.close();
+    }
+  }
+});
