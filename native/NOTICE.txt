@@ -1,0 +1,23 @@
+Tempo Chess 2 — Windows test build
+
+Tempo Chess is free software under GNU GPL version 3 or later, without warranty.
+See Tempo-GPL.txt and source/tempo.zip. Build instructions are in native/README.md
+in that archive. The source includes the original bilingual learning content,
+the build-time catalog generator, pinned dependency lists and build scripts.
+
+This application runs the unmodified official Stockfish 17.1 x86-64 Windows
+engine as a separate UCI process. See Stockfish-GPL.txt, Stockfish-AUTHORS.txt
+and source/stockfish-17.1.zip (including both evaluation networks and build files).
+https://github.com/official-stockfish/Stockfish/releases/tag/sf_17.1
+
+Chess rules: Shakmaty 0.30.3, GPL-3.0-or-later (source/shakmaty.zip).
+Chess piece SVGs: Colin M.L. Burnett, GPL-2.0-or-later, distributed here
+under GPLv3. The original SVG files are included in the Tempo source archive.
+https://github.com/lichess-org/lila/blob/5b44d719ec5913dd62aa965f4b8d21e60a00c2c1/COPYING.md
+Rated tactics: Lichess open puzzle database, CC0, https://database.lichess.org/#puzzles
+Inter, JetBrains Mono and Source Serif 4: SIL Open Font License 1.1.
+See the accompanying OFL texts and Rust-dependencies.txt for additional credits.
+
+The Windows build includes Microsoft's x64 Visual C++ runtime (vcruntime140.dll)
+from the Visual Studio redistributable directory. It is covered by Microsoft's
+redistribution terms. https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files

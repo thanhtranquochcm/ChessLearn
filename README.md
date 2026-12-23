@@ -1,5 +1,7 @@
 # Tempo Chess
 
+The [native Tempo Chess 2 Windows test build](native/README.md) uses Rust and GPUI. Its build, installer, learner profiles and verification workflow are separate from the Electron application below.
+
 Chess lessons, tactical puzzles, opening practice, and games against Stockfish in a Windows desktop app. Guest practice works offline.
 
 ## Install

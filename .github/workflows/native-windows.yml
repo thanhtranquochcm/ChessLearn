@@ -1,0 +1,58 @@
+name: Native Windows verification
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'native/**'
+      - 'lib/**'
+      - 'src/features/opening-practice/**'
+      - 'desktop/**'
+      - 'scripts/test-native-migration.mjs'
+      - 'package*.json'
+      - '.github/workflows/native-windows.yml'
+  push:
+    branches: ['native/**']
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-2025
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      CARGO_TERM_COLOR: never
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.x
+          cache: npm
+      - name: Install build tools
+        run: |
+          rustup toolchain install stable --profile minimal --component rustfmt --component clippy
+          if ($LASTEXITCODE) { throw 'Rust setup failed' }
+          if (!(Test-Path "${env:ProgramFiles(x86)}\NSIS\makensis.exe")) { choco install nsis --yes --no-progress }
+      - run: npm ci
+      - run: npm run validate:openings
+      - run: npm test
+      - run: node --check desktop/main.cjs
+      - run: node --check scripts/test-native-migration.mjs
+      - run: node --check native/catalog-test.mjs
+      - name: Check, test and package native release build
+        run: ./native/package.ps1
+      - name: Test installation, sources, reinstall and removal
+        run: ./native/test-installer.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tempo-windows-x64-test-build
+          path: |
+            native/dist/Tempo-Chess-*-win-x64.exe
+            native/dist/Tempo-Chess-*-win-x64.exe.sha256
+          if-no-files-found: error
+          retention-days: 7
