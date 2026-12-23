@@ -137,6 +137,28 @@ function createWindow() {
   void mainWindow.loadURL(appUrl).catch(console.error);
 }
 
+// Explicit, one-way migration. Never copy Chromium's account or session data.
+async function exportTraining() {
+  try {
+    if (!mainWindow || new URL(mainWindow.webContents.getURL()).origin !== appUrl) return;
+    const { filePath } = await dialog.showSaveDialog(mainWindow, {
+      defaultPath: "tempo-guest.json", filters: [{ name: "Tempo guest progress", extensions: ["json"] }],
+    });
+    if (!filePath) return;
+    const snapshot = await mainWindow.webContents.executeJavaScript(`({
+      format: 'tempo-local', version: 1,
+      'tempo-last-lesson-v1': localStorage.getItem('tempo-last-lesson-v1'),
+      'tempo-locale-v1': localStorage.getItem('tempo-locale-v1'),
+      'tempo-play-difficulty': localStorage.getItem('tempo-play-difficulty'),
+      'tempo-move-sound': localStorage.getItem('tempo-move-sound'),
+      'tempo-opening-srs-v1': JSON.parse(localStorage.getItem('tempo-opening-srs-v1') || '{}')
+    })`);
+    writeFileSync(filePath, JSON.stringify(snapshot), { encoding: "utf8", flag: "wx" });
+  } catch (error) {
+    dialog.showErrorBox("Could not export progress. Choose a new file.", error.message);
+  }
+}
+
 if (!app.requestSingleInstanceLock()) {
   app.quit();
 } else {
@@ -149,6 +171,7 @@ if (!app.requestSingleInstanceLock()) {
     try {
       Menu.setApplicationMenu(Menu.buildFromTemplate([
         { label: "Tempo", submenu: [
+          { label: "Export guest progress…", click: exportTraining },
           { label: "About Tempo Chess", click: () => dialog.showMessageBox({ type: "info", title: "Tempo Chess", message: `Tempo Chess ${app.getVersion()}`, detail: "Lessons, puzzles and Stockfish practice.\nGPL-3.0-or-later. License and source links are available in the app footer." }) },
           { type: "separator" },
           { role: "quit" },
