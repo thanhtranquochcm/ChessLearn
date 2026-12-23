@@ -20,6 +20,9 @@ env:
 jobs:
   release:
     name: Build Windows installer
+    # Prerelease tags (such as v2.0.0-beta.2) belong to the native app and do
+    # not build the Electron installer.
+    if: ${{ github.event_name == 'workflow_dispatch' || !contains(github.ref_name, '-') }}
     runs-on: windows-latest
     timeout-minutes: 30
     permissions:
